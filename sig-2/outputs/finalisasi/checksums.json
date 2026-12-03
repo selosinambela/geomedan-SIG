@@ -1,0 +1,16 @@
+{
+  "assets/finalisasi.js": "f0c459ffb138a6707f955d92182e44362255f28a363b3422afe026c6a6d661ce",
+  "data/references/imagery_screening.json": "64aaf8708ac73f9c9206bfdb8a959d77ad086672247904130450206284cb5152",
+  "docs/FINALISASI.md": "c34e7075ab3ec351d8d95b2247d2f035f24047251f338c6f8d3b14cb9845666d",
+  "outputs/finalisasi/indeks_entitas.csv": "d9065748067b79ac816fc2a0637c57a3f613aec641d3d321d5a10fb6980ebc4b",
+  "outputs/finalisasi/kelompok_area.geojson": "adb89b382783ccc09ca49430f9658693cbeac91c8360fb5f8d72fae185afbcfc",
+  "outputs/finalisasi/kelompok_titik.geojson": "8e7907221b0923591c05019690c97f1ff50e762342e21ae93c8807c18cd0b1f9",
+  "outputs/finalisasi/keputusan_pasangan.csv": "b27088aa2910de62b879d6a6375a39015625528faf7e8210fd67062dad5b3453",
+  "outputs/finalisasi/klasifikasi_sampel_100.csv": "7ba2fdbe8d759294a8cb8481631ae0d408d972e8992be3e2882a365f23c0a01c",
+  "outputs/finalisasi/koreksi_label_institusi.csv": "84df9559217a1f4ceace11e4f2a4ba3474e083c46f560c42e78357a3fad8394d",
+  "outputs/finalisasi/label_registri.geojson": "ae9369b507888a329658e7ef0dd0d0a0b180c88f437333a5da509056b5a51e3c",
+  "outputs/finalisasi/lampiran_final.pdf": "841afd52869e2d6b576fb517d76ec469c2c23927349d723639c3bec2af6b51e9",
+  "outputs/finalisasi/metadata.json": "ae6c3bb0083741ff9b8671e358079470b9b9931090a0bca737fa0c88fb7e1cc8",
+  "outputs/laporan_final.pdf": "2972a788e1ad4f22083606638bbb0c4eaaba111966276bd2b0e2372f0a6cb40d",
+  "qgis/GeoMedan-Final.qgz": "eec33c43dbd2f50a48721a226980998d28478a5f9dd6488e22f70f21c9ab9390"
+}

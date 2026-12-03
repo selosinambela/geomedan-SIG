@@ -1,0 +1,1567 @@
+{
+  "utc": "2026-12-03T05:52:07.880291+00:00",
+  "crs": "EPSG:4326",
+  "purpose": "Uji akses, isi raster dan metadata di lokasi uji; bukan verifikasi titik homolog.",
+  "records": [
+    {
+      "site": "pusat",
+      "coordinates": [
+        98.675,
+        3.595
+      ],
+      "source": "FU_2011_KotaMedan",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer?f=pjson",
+      "metadata_sha256": "182ff037c311e45750bd01f1eb65a3ba382743943517a8aa6338c93cd0900e3f",
+      "source_description": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+      "pixel_size_deg": 2.2457882102987866e-06,
+      "inside_service_extent": true,
+      "export": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/exportImage?bbox=98.674000%2C3.594000%2C98.676000%2C3.596000&bboxSR=4326&imageSR=4326&size=512%2C512&format=png&f=image",
+        "sha256": "607f98036aeacbf139b8d06d9437b87ba30e1d9b316f62da892f38605e8024b4",
+        "bytes": 437511,
+        "value": {
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "opaque_pixels": 262144,
+          "unique_rgb_values_per_channel": [
+            233,
+            217,
+            218
+          ]
+        }
+      },
+      "iteminfo": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/info/iteminfo?f=pjson",
+        "sha256": "029c236cc310a2f9b2db298745f8063b9a341a934ef51f5748836b4a404bc291",
+        "bytes": 786,
+        "value": {
+          "culture": "en-US",
+          "name": "FU_2011_KotaMedan",
+          "guid": "",
+          "catalogPath": "",
+          "snippet": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "description": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "summary": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "title": "FU_2011_KotaMedan",
+          "tags": [
+            "fotoudara",
+            "medan",
+            "2011"
+          ],
+          "type": "Image Service",
+          "typeKeywords": [
+            "Data",
+            "Service",
+            "Image Service",
+            "ArcGIS Server"
+          ],
+          "thumbnail": "thumbnail/thumbnail.png",
+          "url": "https://geoservices.big.go.id/raster/admin/IMAGERY/FU_2011_KotaMedan/ImageServer",
+          "spatialReference": "GCS_WGS_1984",
+          "accessInformation": "Badan Informasi Geospasial",
+          "licenseInfo": ""
+        }
+      },
+      "identify": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/identify?geometry=98.675%2C3.595&geometryType=esriGeometryPoint&returnGeometry=false&returnCatalogItems=true&f=pjson",
+        "sha256": "f8e47fcade80ad95fd194ba105be6787eac0dba4ce20ec6b2345cfd674971311",
+        "bytes": 3015,
+        "value": {
+          "objectId": 0,
+          "name": "Pixel",
+          "value": "53, 64, 70",
+          "location": {
+            "x": 98.675,
+            "y": 3.595,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "properties": {
+            "Values": [
+              "53 64 70",
+              "62 69 65",
+              "74 77 83",
+              "79 85 75",
+              "63 84 74"
+            ]
+          },
+          "catalogItems": {
+            "objectIdFieldName": "OBJECTID",
+            "features": [
+              {
+                "attributes": {
+                  "OBJECTID": 20,
+                  "Name": "0619-6128",
+                  "MinPS": 0,
+                  "MaxPS": 5.389891704716431e-05,
+                  "LowPS": 2.2457882102988035e-06,
+                  "HighPS": 1.7966305682390428e-05,
+                  "Category": 1,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.68749947598211,
+                  "CenterY": 3.6041671567184954,
+                  "ZOrder": null,
+                  "Shape_Length": 0.1688898979581481,
+                  "Shape_Area": 0.0017827373309075175
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 67,
+                  "Name": "Ov_i02_L03_R00000153_C000003F1.tif",
+                  "MinPS": 2.2457882102988e-05,
+                  "MaxPS": 0.0001616967511415111,
+                  "LowPS": 5.389891704717127e-05,
+                  "HighPS": 5.389891704717127e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.62906348806777,
+                  "CenterY": 3.645146682103472,
+                  "ZOrder": null,
+                  "Shape_Length": 1.080151923748372,
+                  "Shape_Area": 0.036262804766116034
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 72,
+                  "Name": "Ov_i02_L04_R00000071_C00000150.tif",
+                  "MinPS": 0.000161696751141511,
+                  "MaxPS": 0.0004850902534245415,
+                  "LowPS": 0.00016169675114151107,
+                  "HighPS": 0.00016169675114151107,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.64847894015345,
+                  "CenterY": 3.6540168146580543,
+                  "ZOrder": null,
+                  "Shape_Length": 1.149361338275289,
+                  "Shape_Area": 0.04431230837018795
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 73,
+                  "Name": "Ov_i02_L05_R00000025_C00000070.tif",
+                  "MinPS": 0.000485090253424541,
+                  "MaxPS": 0.001455270760273625,
+                  "LowPS": 0.0004850902534245415,
+                  "HighPS": 0.0004850902534245415,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.6482227789676,
+                  "CenterY": 3.617700293287323,
+                  "ZOrder": null,
+                  "Shape_Length": 1.3359037635158901,
+                  "Shape_Area": 0.059400463181271575
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 74,
+                  "Name": "Ov_i02_L06_R0000000C_C00000025.tif",
+                  "MinPS": 0.00145527076027362,
+                  "MaxPS": 0.07276353801368124,
+                  "LowPS": 0.0014552707602736247,
+                  "HighPS": 0.0014552707602736247,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.6482227789676,
+                  "CenterY": 3.617700293287323,
+                  "ZOrder": null,
+                  "Shape_Length": 1.3359037635158901,
+                  "Shape_Area": 0.059400463181271575
+                }
+              }
+            ]
+          },
+          "catalogItemVisibilities": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "site": "pusat",
+      "coordinates": [
+        98.675,
+        3.595
+      ],
+      "source": "CTSRT_2019_SUMUT2",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer?f=pjson",
+      "metadata_sha256": "f177c81c300bb570277b549d1473d6bca0f961060cac2b41e74c40bbf218597e",
+      "source_description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+      "pixel_size_deg": 4.627777777777772e-06,
+      "inside_service_extent": true,
+      "export": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/exportImage?bbox=98.674000%2C3.594000%2C98.676000%2C3.596000&bboxSR=4326&imageSR=4326&size=512%2C512&format=png&f=image",
+        "sha256": "8e5df529d7694d0d85fbb18af3a2a5e405810300bea3af223280ece491b8239a",
+        "bytes": 315390,
+        "value": {
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "opaque_pixels": 262144,
+          "unique_rgb_values_per_channel": [
+            125,
+            102,
+            78
+          ]
+        }
+      },
+      "iteminfo": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/info/iteminfo?f=pjson",
+        "sha256": "1b186791141de29bfe5aaac0de914b66a684603c46a3a51ae43ceb0ecd67aede",
+        "bytes": 943,
+        "value": {
+          "culture": "en-US",
+          "name": "CTSRT_2019_SUMUT2",
+          "guid": "",
+          "catalogPath": "",
+          "snippet": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "summary": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "title": "CTSRT_2019_SUMUT2",
+          "tags": [
+            "CSRT"
+          ],
+          "type": "Image Service",
+          "typeKeywords": [
+            "Data",
+            "Service",
+            "Image Service",
+            "ArcGIS Server"
+          ],
+          "thumbnail": "thumbnail/thumbnail.png",
+          "url": "https://geoservices.big.go.id/raster/admin/IMAGERY/CTSRT_2019_SUMUT2/ImageServer",
+          "spatialReference": "GCS_WGS_1984",
+          "accessInformation": "Badan Informasi Geospasial",
+          "licenseInfo": ""
+        }
+      },
+      "identify": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/identify?geometry=98.675%2C3.595&geometryType=esriGeometryPoint&returnGeometry=false&returnCatalogItems=true&f=pjson",
+        "sha256": "7fcd0f546c395b864e0cc053ca58d8c21bc73e9dacb993b66c6c0ef81dcd9947",
+        "bytes": 4663,
+        "value": {
+          "objectId": 0,
+          "name": "Pixel",
+          "value": "388, 486, 561",
+          "location": {
+            "x": 98.675,
+            "y": 3.595,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "properties": {
+            "Values": [
+              "388 486 561",
+              "516 598 663",
+              "410 504 578",
+              "319 436 534",
+              "368 480 571",
+              "384 489 578",
+              "386 492 580",
+              "404 500 586"
+            ]
+          },
+          "catalogItems": {
+            "objectIdFieldName": "OBJECTID",
+            "features": [
+              {
+                "attributes": {
+                  "OBJECTID": 5555,
+                  "Name": "0619-6128A",
+                  "MinPS": 0,
+                  "MaxPS": 2.776666666662827e-05,
+                  "LowPS": 4.62777777777777e-06,
+                  "HighPS": 9.25555555555554e-06,
+                  "Category": 1,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.67708143650006,
+                  "CenterY": 3.5937518975000557,
+                  "ZOrder": null,
+                  "Shape_Length": 0.0842255559999785,
+                  "Shape_Area": 0.0004433715177190946
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7099,
+                  "Name": "Ov_i02_L02_R00000292_C000007A8.tif",
+                  "MinPS": 2.77666666666283e-05,
+                  "MaxPS": 8.329999999999681e-05,
+                  "LowPS": 2.7766666666666653e-05,
+                  "HighPS": 2.7766666666666653e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.71514276600007,
+                  "CenterY": 3.6158745435000412,
+                  "ZOrder": null,
+                  "Shape_Length": 0.5686613340001259,
+                  "Shape_Area": 0.020210982049175166
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7185,
+                  "Name": "Ov_i02_L03_R000000DB_C0000028D.tif",
+                  "MinPS": 8.32999999999968e-05,
+                  "MaxPS": 0.0002498999999999953,
+                  "LowPS": 8.329999999999987e-05,
+                  "HighPS": 8.329999999999987e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.69752819272969,
+                  "CenterY": 3.5912053198047014,
+                  "ZOrder": null,
+                  "Shape_Length": 1.7893122479998738,
+                  "Shape_Area": 0.15713020075367493
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7211,
+                  "Name": "Ov_i02_L04_R00000049_C000000D9.tif",
+                  "MinPS": 0.000249899999999995,
+                  "MaxPS": 0.0007496999999999962,
+                  "LowPS": 0.0002498999999999996,
+                  "HighPS": 0.0002498999999999996,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.2975017037932,
+                  "CenterY": 3.934561119657952,
+                  "ZOrder": null,
+                  "Shape_Length": 5.124318475999871,
+                  "Shape_Area": 0.6867795588335474
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7222,
+                  "Name": "Ov_i02_L05_R00000018_C00000048.tif",
+                  "MinPS": 0.000749699999999996,
+                  "MaxPS": 0.002249099999999988,
+                  "LowPS": 0.0007496999999999962,
+                  "HighPS": 0.0007496999999999962,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.47896074895884,
+                  "CenterY": 3.2160515915575223,
+                  "ZOrder": null,
+                  "Shape_Length": 13.967132111999945,
+                  "Shape_Area": 2.0451492519812677
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7231,
+                  "Name": "Ov_i02_L06_R00000008_C00000018.tif",
+                  "MinPS": 0.00224909999999999,
+                  "MaxPS": 0.022490999999999883,
+                  "LowPS": 0.0022490999999999883,
+                  "HighPS": 0.0022490999999999883,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.47896074895884,
+                  "CenterY": 3.2160515915575223,
+                  "ZOrder": null,
+                  "Shape_Length": 13.967132111999945,
+                  "Shape_Area": 2.0451492519812677
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7232,
+                  "Name": "Ov_i02_L07_R00000002_C00000008.tif",
+                  "MinPS": 0.00674729999999998,
+                  "MaxPS": 0.02024189999999995,
+                  "LowPS": 0.006747299999999978,
+                  "HighPS": 0.006747299999999978,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.44664577697117,
+                  "CenterY": 2.476480467050581,
+                  "ZOrder": null,
+                  "Shape_Length": 36.03013609199911,
+                  "Shape_Area": 2.9957604265152136
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7240,
+                  "Name": "Ov_i02_L08_R00000000_C00000002.tif",
+                  "MinPS": 0.0202419,
+                  "MaxPS": 1.012094999999997,
+                  "LowPS": 0.020241899999999948,
+                  "HighPS": 0.020241899999999948,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.44664577697117,
+                  "CenterY": 2.476480467050581,
+                  "ZOrder": null,
+                  "Shape_Length": 36.03013609199911,
+                  "Shape_Area": 2.9957604265152136
+                }
+              }
+            ]
+          },
+          "catalogItemVisibilities": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "site": "pusat",
+      "coordinates": [
+        98.675,
+        3.595
+      ],
+      "source": "CTSRT_2019_SUMUT1",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT1/ImageServer?f=pjson",
+      "metadata_sha256": "a9c87e5cfb6561221cffdc944f985baf6a7ee685090d43869c8ecde5b5ab3002",
+      "source_description": "Data ini adalah hasil mosaik citra tegak satelit penginderaan jauh resolusi sangat tinggi (resolusi spasial kurang dari 1 meter) hasil perekaman tahun 2013 - 2019 wilayah Sumatera Utara.",
+      "pixel_size_deg": 4.611111111111091e-06,
+      "inside_service_extent": false
+    },
+    {
+      "site": "pusat",
+      "coordinates": [
+        98.675,
+        3.595
+      ],
+      "source": "CTSRT_2018_SUMATERA",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2018_SUMATERA/ImageServer?f=pjson",
+      "metadata_sha256": "a879a983cbc11a3c5bbd064513510de58f318094319ef640db5d82f922b9b015",
+      "source_description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi tahun perekaman 2013-2018 sebagian wilayah Sumatera.",
+      "pixel_size_deg": 4.6277777777777695e-06,
+      "inside_service_extent": false
+    },
+    {
+      "site": "utara",
+      "coordinates": [
+        98.683,
+        3.772
+      ],
+      "source": "FU_2011_KotaMedan",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer?f=pjson",
+      "metadata_sha256": "182ff037c311e45750bd01f1eb65a3ba382743943517a8aa6338c93cd0900e3f",
+      "source_description": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+      "pixel_size_deg": 2.2457882102987866e-06,
+      "inside_service_extent": true,
+      "export": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/exportImage?bbox=98.682000%2C3.771000%2C98.684000%2C3.773000&bboxSR=4326&imageSR=4326&size=512%2C512&format=png&f=image",
+        "sha256": "ae6e8a0e300d5e2e40535f579ab2c779c929641e46b31d66798cb5fb95aecafb",
+        "bytes": 495791,
+        "value": {
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "opaque_pixels": 262144,
+          "unique_rgb_values_per_channel": [
+            218,
+            214,
+            202
+          ]
+        }
+      },
+      "iteminfo": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/info/iteminfo?f=pjson",
+        "sha256": "029c236cc310a2f9b2db298745f8063b9a341a934ef51f5748836b4a404bc291",
+        "bytes": 786,
+        "value": {
+          "culture": "en-US",
+          "name": "FU_2011_KotaMedan",
+          "guid": "",
+          "catalogPath": "",
+          "snippet": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "description": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "summary": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "title": "FU_2011_KotaMedan",
+          "tags": [
+            "fotoudara",
+            "medan",
+            "2011"
+          ],
+          "type": "Image Service",
+          "typeKeywords": [
+            "Data",
+            "Service",
+            "Image Service",
+            "ArcGIS Server"
+          ],
+          "thumbnail": "thumbnail/thumbnail.png",
+          "url": "https://geoservices.big.go.id/raster/admin/IMAGERY/FU_2011_KotaMedan/ImageServer",
+          "spatialReference": "GCS_WGS_1984",
+          "accessInformation": "Badan Informasi Geospasial",
+          "licenseInfo": ""
+        }
+      },
+      "identify": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/identify?geometry=98.683%2C3.772&geometryType=esriGeometryPoint&returnGeometry=false&returnCatalogItems=true&f=pjson",
+        "sha256": "3e47adc76dc82dd3f719673df30c390cce252db58619d4eccfef0d343104990e",
+        "bytes": 4117,
+        "value": {
+          "objectId": 0,
+          "name": "Pixel",
+          "value": "88, 89, 87",
+          "location": {
+            "x": 98.683,
+            "y": 3.772,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "properties": {
+            "Values": [
+              "88 89 87",
+              "89 95 91",
+              "91 98 92",
+              "109 88 101",
+              "110 106 112",
+              "109 102 97",
+              "106 109 103"
+            ]
+          },
+          "catalogItems": {
+            "objectIdFieldName": "OBJECTID",
+            "features": [
+              {
+                "attributes": {
+                  "OBJECTID": 32,
+                  "Name": "0619-6322",
+                  "MinPS": 0,
+                  "MaxPS": 2.2457882102988037e-05,
+                  "LowPS": 2.2457882102988035e-06,
+                  "HighPS": 2.2457882102988035e-06,
+                  "Category": 1,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.68749962403736,
+                  "CenterY": 3.770834250610546,
+                  "ZOrder": null,
+                  "Shape_Length": 0.16889179789850675,
+                  "Shape_Area": 0.0017827774825584176
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 51,
+                  "Name": "Ov_i02_L01_R00000BF2_C00002380.tif",
+                  "MinPS": 5.988768560796756e-06,
+                  "MaxPS": 1.796630568238596e-05,
+                  "LowPS": 5.988768560796756e-06,
+                  "HighPS": 5.988768560796756e-06,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.6760888083162,
+                  "CenterY": 3.7789276068790114,
+                  "ZOrder": null,
+                  "Shape_Length": 0.11342239616528084,
+                  "Shape_Area": 0.0007983018825188042
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 61,
+                  "Name": "Ov_i02_L02_R000003FB_C00000BD5.tif",
+                  "MinPS": 1.7966305682386e-05,
+                  "MaxPS": 5.389891704716431e-05,
+                  "LowPS": 1.7966305682390306e-05,
+                  "HighPS": 1.7966305682390306e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.67693167080996,
+                  "CenterY": 3.771847746167263,
+                  "ZOrder": null,
+                  "Shape_Length": 0.3679822002807395,
+                  "Shape_Area": 0.004873401229523702
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 67,
+                  "Name": "Ov_i02_L03_R00000153_C000003F1.tif",
+                  "MinPS": 2.2457882102988e-05,
+                  "MaxPS": 0.0001616967511415111,
+                  "LowPS": 5.389891704717127e-05,
+                  "HighPS": 5.389891704717127e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.62906348806777,
+                  "CenterY": 3.645146682103472,
+                  "ZOrder": null,
+                  "Shape_Length": 1.080151923748372,
+                  "Shape_Area": 0.036262804766116034
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 72,
+                  "Name": "Ov_i02_L04_R00000071_C00000150.tif",
+                  "MinPS": 0.000161696751141511,
+                  "MaxPS": 0.0004850902534245415,
+                  "LowPS": 0.00016169675114151107,
+                  "HighPS": 0.00016169675114151107,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.64847894015345,
+                  "CenterY": 3.6540168146580543,
+                  "ZOrder": null,
+                  "Shape_Length": 1.149361338275289,
+                  "Shape_Area": 0.04431230837018795
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 73,
+                  "Name": "Ov_i02_L05_R00000025_C00000070.tif",
+                  "MinPS": 0.000485090253424541,
+                  "MaxPS": 0.001455270760273625,
+                  "LowPS": 0.0004850902534245415,
+                  "HighPS": 0.0004850902534245415,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.6482227789676,
+                  "CenterY": 3.617700293287323,
+                  "ZOrder": null,
+                  "Shape_Length": 1.3359037635158901,
+                  "Shape_Area": 0.059400463181271575
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 74,
+                  "Name": "Ov_i02_L06_R0000000C_C00000025.tif",
+                  "MinPS": 0.00145527076027362,
+                  "MaxPS": 0.07276353801368124,
+                  "LowPS": 0.0014552707602736247,
+                  "HighPS": 0.0014552707602736247,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.6482227789676,
+                  "CenterY": 3.617700293287323,
+                  "ZOrder": null,
+                  "Shape_Length": 1.3359037635158901,
+                  "Shape_Area": 0.059400463181271575
+                }
+              }
+            ]
+          },
+          "catalogItemVisibilities": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "site": "utara",
+      "coordinates": [
+        98.683,
+        3.772
+      ],
+      "source": "CTSRT_2019_SUMUT2",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer?f=pjson",
+      "metadata_sha256": "f177c81c300bb570277b549d1473d6bca0f961060cac2b41e74c40bbf218597e",
+      "source_description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+      "pixel_size_deg": 4.627777777777772e-06,
+      "inside_service_extent": true,
+      "export": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/exportImage?bbox=98.682000%2C3.771000%2C98.684000%2C3.773000&bboxSR=4326&imageSR=4326&size=512%2C512&format=png&f=image",
+        "sha256": "72f1d1336f1f7637994b87fc1ef6e4397184147f353f9acf14b4d2ff17c54185",
+        "bytes": 318116,
+        "value": {
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "opaque_pixels": 262144,
+          "unique_rgb_values_per_channel": [
+            172,
+            169,
+            154
+          ]
+        }
+      },
+      "iteminfo": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/info/iteminfo?f=pjson",
+        "sha256": "1b186791141de29bfe5aaac0de914b66a684603c46a3a51ae43ceb0ecd67aede",
+        "bytes": 943,
+        "value": {
+          "culture": "en-US",
+          "name": "CTSRT_2019_SUMUT2",
+          "guid": "",
+          "catalogPath": "",
+          "snippet": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "summary": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "title": "CTSRT_2019_SUMUT2",
+          "tags": [
+            "CSRT"
+          ],
+          "type": "Image Service",
+          "typeKeywords": [
+            "Data",
+            "Service",
+            "Image Service",
+            "ArcGIS Server"
+          ],
+          "thumbnail": "thumbnail/thumbnail.png",
+          "url": "https://geoservices.big.go.id/raster/admin/IMAGERY/CTSRT_2019_SUMUT2/ImageServer",
+          "spatialReference": "GCS_WGS_1984",
+          "accessInformation": "Badan Informasi Geospasial",
+          "licenseInfo": ""
+        }
+      },
+      "identify": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/identify?geometry=98.683%2C3.772&geometryType=esriGeometryPoint&returnGeometry=false&returnCatalogItems=true&f=pjson",
+        "sha256": "2b04c3e95a123f7d4356d81453cd2bdacf7a868d598ceaed681a97eb22e57b4d",
+        "bytes": 4640,
+        "value": {
+          "objectId": 0,
+          "name": "Pixel",
+          "value": "449, 486, 600",
+          "location": {
+            "x": 98.683,
+            "y": 3.772,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "properties": {
+            "Values": [
+              "449 486 600",
+              "381 454 540",
+              "398 451 537",
+              "417 499 582",
+              "461 524 605",
+              "451 522 609",
+              "438 513 597",
+              "349 448 533"
+            ]
+          },
+          "catalogItems": {
+            "objectIdFieldName": "OBJECTID",
+            "features": [
+              {
+                "attributes": {
+                  "OBJECTID": 5882,
+                  "Name": "0619-6322C",
+                  "MinPS": 0,
+                  "MaxPS": 2.776666666662827e-05,
+                  "LowPS": 4.62777777777777e-06,
+                  "HighPS": 9.25555555555554e-06,
+                  "Category": 1,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.67708143650006,
+                  "CenterY": 3.7812518975000557,
+                  "ZOrder": null,
+                  "Shape_Length": 0.0842255559999785,
+                  "Shape_Area": 0.0004433715177190946
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7107,
+                  "Name": "Ov_i02_L02_R00000293_C000007A8.tif",
+                  "MinPS": 0,
+                  "MaxPS": 8.329999999999681e-05,
+                  "LowPS": 2.7766666666666653e-05,
+                  "HighPS": 2.7766666666666653e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.69904457339996,
+                  "CenterY": 3.7422146644748215,
+                  "ZOrder": null,
+                  "Shape_Length": 0.6103254580000339,
+                  "Shape_Area": 0.01283556301038965
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7185,
+                  "Name": "Ov_i02_L03_R000000DB_C0000028D.tif",
+                  "MinPS": 8.32999999999968e-05,
+                  "MaxPS": 0.0002498999999999953,
+                  "LowPS": 8.329999999999987e-05,
+                  "HighPS": 8.329999999999987e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.69752819272969,
+                  "CenterY": 3.5912053198047014,
+                  "ZOrder": null,
+                  "Shape_Length": 1.7893122479998738,
+                  "Shape_Area": 0.15713020075367493
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7211,
+                  "Name": "Ov_i02_L04_R00000049_C000000D9.tif",
+                  "MinPS": 0.000249899999999995,
+                  "MaxPS": 0.0007496999999999962,
+                  "LowPS": 0.0002498999999999996,
+                  "HighPS": 0.0002498999999999996,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.2975017037932,
+                  "CenterY": 3.934561119657952,
+                  "ZOrder": null,
+                  "Shape_Length": 5.124318475999871,
+                  "Shape_Area": 0.6867795588335474
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7222,
+                  "Name": "Ov_i02_L05_R00000018_C00000048.tif",
+                  "MinPS": 0.000749699999999996,
+                  "MaxPS": 0.002249099999999988,
+                  "LowPS": 0.0007496999999999962,
+                  "HighPS": 0.0007496999999999962,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.47896074895884,
+                  "CenterY": 3.2160515915575223,
+                  "ZOrder": null,
+                  "Shape_Length": 13.967132111999945,
+                  "Shape_Area": 2.0451492519812677
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7231,
+                  "Name": "Ov_i02_L06_R00000008_C00000018.tif",
+                  "MinPS": 0.00224909999999999,
+                  "MaxPS": 0.022490999999999883,
+                  "LowPS": 0.0022490999999999883,
+                  "HighPS": 0.0022490999999999883,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.47896074895884,
+                  "CenterY": 3.2160515915575223,
+                  "ZOrder": null,
+                  "Shape_Length": 13.967132111999945,
+                  "Shape_Area": 2.0451492519812677
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7232,
+                  "Name": "Ov_i02_L07_R00000002_C00000008.tif",
+                  "MinPS": 0.00674729999999998,
+                  "MaxPS": 0.02024189999999995,
+                  "LowPS": 0.006747299999999978,
+                  "HighPS": 0.006747299999999978,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.44664577697117,
+                  "CenterY": 2.476480467050581,
+                  "ZOrder": null,
+                  "Shape_Length": 36.03013609199911,
+                  "Shape_Area": 2.9957604265152136
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7240,
+                  "Name": "Ov_i02_L08_R00000000_C00000002.tif",
+                  "MinPS": 0.0202419,
+                  "MaxPS": 1.012094999999997,
+                  "LowPS": 0.020241899999999948,
+                  "HighPS": 0.020241899999999948,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.44664577697117,
+                  "CenterY": 2.476480467050581,
+                  "ZOrder": null,
+                  "Shape_Length": 36.03013609199911,
+                  "Shape_Area": 2.9957604265152136
+                }
+              }
+            ]
+          },
+          "catalogItemVisibilities": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "site": "utara",
+      "coordinates": [
+        98.683,
+        3.772
+      ],
+      "source": "CTSRT_2019_SUMUT1",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT1/ImageServer?f=pjson",
+      "metadata_sha256": "a9c87e5cfb6561221cffdc944f985baf6a7ee685090d43869c8ecde5b5ab3002",
+      "source_description": "Data ini adalah hasil mosaik citra tegak satelit penginderaan jauh resolusi sangat tinggi (resolusi spasial kurang dari 1 meter) hasil perekaman tahun 2013 - 2019 wilayah Sumatera Utara.",
+      "pixel_size_deg": 4.611111111111091e-06,
+      "inside_service_extent": false
+    },
+    {
+      "site": "utara",
+      "coordinates": [
+        98.683,
+        3.772
+      ],
+      "source": "CTSRT_2018_SUMATERA",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2018_SUMATERA/ImageServer?f=pjson",
+      "metadata_sha256": "a879a983cbc11a3c5bbd064513510de58f318094319ef640db5d82f922b9b015",
+      "source_description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi tahun perekaman 2013-2018 sebagian wilayah Sumatera.",
+      "pixel_size_deg": 4.6277777777777695e-06,
+      "inside_service_extent": false
+    },
+    {
+      "site": "selatan",
+      "coordinates": [
+        98.675,
+        3.505
+      ],
+      "source": "FU_2011_KotaMedan",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer?f=pjson",
+      "metadata_sha256": "182ff037c311e45750bd01f1eb65a3ba382743943517a8aa6338c93cd0900e3f",
+      "source_description": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+      "pixel_size_deg": 2.2457882102987866e-06,
+      "inside_service_extent": true,
+      "export": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/exportImage?bbox=98.674000%2C3.504000%2C98.676000%2C3.506000&bboxSR=4326&imageSR=4326&size=512%2C512&format=png&f=image",
+        "sha256": "79f2227b8fc516e1003a9ed7bf7eea3dd68e8a3a90bd763a870ed75233a24a38",
+        "bytes": 484894,
+        "value": {
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "opaque_pixels": 262144,
+          "unique_rgb_values_per_channel": [
+            234,
+            220,
+            219
+          ]
+        }
+      },
+      "iteminfo": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/info/iteminfo?f=pjson",
+        "sha256": "029c236cc310a2f9b2db298745f8063b9a341a934ef51f5748836b4a404bc291",
+        "bytes": 786,
+        "value": {
+          "culture": "en-US",
+          "name": "FU_2011_KotaMedan",
+          "guid": "",
+          "catalogPath": "",
+          "snippet": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "description": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "summary": "Foto udara ini merupakan hasil pemotretan tahun 2011 wilayah Kota Medan.",
+          "title": "FU_2011_KotaMedan",
+          "tags": [
+            "fotoudara",
+            "medan",
+            "2011"
+          ],
+          "type": "Image Service",
+          "typeKeywords": [
+            "Data",
+            "Service",
+            "Image Service",
+            "ArcGIS Server"
+          ],
+          "thumbnail": "thumbnail/thumbnail.png",
+          "url": "https://geoservices.big.go.id/raster/admin/IMAGERY/FU_2011_KotaMedan/ImageServer",
+          "spatialReference": "GCS_WGS_1984",
+          "accessInformation": "Badan Informasi Geospasial",
+          "licenseInfo": ""
+        }
+      },
+      "identify": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/FU_2011_KotaMedan/ImageServer/identify?geometry=98.675%2C3.505&geometryType=esriGeometryPoint&returnGeometry=false&returnCatalogItems=true&f=pjson",
+        "sha256": "72fc22e4dd16d7882cd1ce69c563d6c9f91f0edce1286b11f829c5bcfe33cfac",
+        "bytes": 3021,
+        "value": {
+          "objectId": 0,
+          "name": "Pixel",
+          "value": "104, 87, 78",
+          "location": {
+            "x": 98.675,
+            "y": 3.505,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "properties": {
+            "Values": [
+              "104 87 78",
+              "78 80 77",
+              "69 83 74",
+              "80 92 87",
+              "75 91 83"
+            ]
+          },
+          "catalogItems": {
+            "objectIdFieldName": "OBJECTID",
+            "features": [
+              {
+                "attributes": {
+                  "OBJECTID": 14,
+                  "Name": "0619-6122",
+                  "MinPS": 0,
+                  "MaxPS": 5.389891704716431e-05,
+                  "LowPS": 2.2457882102988035e-06,
+                  "HighPS": 1.7966305682390428e-05,
+                  "Category": 1,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.68750003061244,
+                  "CenterY": 3.520833611214437,
+                  "ZOrder": null,
+                  "Shape_Length": 0.16889145950309623,
+                  "Shape_Area": 0.001782770294928612
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 65,
+                  "Name": "Ov_i02_L03_R00000152_C000003F1.tif",
+                  "MinPS": 5.38989170471643e-05,
+                  "MaxPS": 0.0001616967511415111,
+                  "LowPS": 5.3898917047171156e-05,
+                  "HighPS": 5.3898917047171156e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.63801481522347,
+                  "CenterY": 3.509501690293484,
+                  "ZOrder": null,
+                  "Shape_Length": 0.7145877702807745,
+                  "Shape_Area": 0.013634803074172152
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 71,
+                  "Name": "Ov_i02_L04_R00000070_C00000150.tif",
+                  "MinPS": 0.000161696751141511,
+                  "MaxPS": 0.0004850902534245415,
+                  "LowPS": 0.0001616967511415111,
+                  "HighPS": 0.0001616967511415111,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.64747046077353,
+                  "CenterY": 3.5110425267116496,
+                  "ZOrder": null,
+                  "Shape_Length": 0.7709855492406174,
+                  "Shape_Area": 0.01508815481143805
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 73,
+                  "Name": "Ov_i02_L05_R00000025_C00000070.tif",
+                  "MinPS": 0.000485090253424541,
+                  "MaxPS": 0.001455270760273625,
+                  "LowPS": 0.0004850902534245415,
+                  "HighPS": 0.0004850902534245415,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.6482227789676,
+                  "CenterY": 3.617700293287323,
+                  "ZOrder": null,
+                  "Shape_Length": 1.3359037635158901,
+                  "Shape_Area": 0.059400463181271575
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 74,
+                  "Name": "Ov_i02_L06_R0000000C_C00000025.tif",
+                  "MinPS": 0.00145527076027362,
+                  "MaxPS": 0.07276353801368124,
+                  "LowPS": 0.0014552707602736247,
+                  "HighPS": 0.0014552707602736247,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.6482227789676,
+                  "CenterY": 3.617700293287323,
+                  "ZOrder": null,
+                  "Shape_Length": 1.3359037635158901,
+                  "Shape_Area": 0.059400463181271575
+                }
+              }
+            ]
+          },
+          "catalogItemVisibilities": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "site": "selatan",
+      "coordinates": [
+        98.675,
+        3.505
+      ],
+      "source": "CTSRT_2019_SUMUT2",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer?f=pjson",
+      "metadata_sha256": "f177c81c300bb570277b549d1473d6bca0f961060cac2b41e74c40bbf218597e",
+      "source_description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+      "pixel_size_deg": 4.627777777777772e-06,
+      "inside_service_extent": true,
+      "export": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/exportImage?bbox=98.674000%2C3.504000%2C98.676000%2C3.506000&bboxSR=4326&imageSR=4326&size=512%2C512&format=png&f=image",
+        "sha256": "afebb9d9a150732edb47d2cca46cb989fdda99819eb7abb3fff1df10fcb2b5d3",
+        "bytes": 246402,
+        "value": {
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "opaque_pixels": 262144,
+          "unique_rgb_values_per_channel": [
+            132,
+            126,
+            95
+          ]
+        }
+      },
+      "iteminfo": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/info/iteminfo?f=pjson",
+        "sha256": "1b186791141de29bfe5aaac0de914b66a684603c46a3a51ae43ceb0ecd67aede",
+        "bytes": 943,
+        "value": {
+          "culture": "en-US",
+          "name": "CTSRT_2019_SUMUT2",
+          "guid": "",
+          "catalogPath": "",
+          "snippet": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "summary": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi Tahun 2013-2019 sebagian Wilayah Provinsi Sumatera Utara",
+          "title": "CTSRT_2019_SUMUT2",
+          "tags": [
+            "CSRT"
+          ],
+          "type": "Image Service",
+          "typeKeywords": [
+            "Data",
+            "Service",
+            "Image Service",
+            "ArcGIS Server"
+          ],
+          "thumbnail": "thumbnail/thumbnail.png",
+          "url": "https://geoservices.big.go.id/raster/admin/IMAGERY/CTSRT_2019_SUMUT2/ImageServer",
+          "spatialReference": "GCS_WGS_1984",
+          "accessInformation": "Badan Informasi Geospasial",
+          "licenseInfo": ""
+        }
+      },
+      "identify": {
+        "url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT2/ImageServer/identify?geometry=98.675%2C3.505&geometryType=esriGeometryPoint&returnGeometry=false&returnCatalogItems=true&f=pjson",
+        "sha256": "61260e412a5d3cf10d0e68811065142068843ba645b13d2b8f99024ee591b222",
+        "bytes": 4662,
+        "value": {
+          "objectId": 0,
+          "name": "Pixel",
+          "value": "187, 329, 409",
+          "location": {
+            "x": 98.675,
+            "y": 3.505,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "properties": {
+            "Values": [
+              "187 329 409",
+              "197 345 427",
+              "189 339 425",
+              "197 344 430",
+              "196 356 432",
+              "208 359 437",
+              "252 387 465",
+              "270 391 476"
+            ]
+          },
+          "catalogItems": {
+            "objectIdFieldName": "OBJECTID",
+            "features": [
+              {
+                "attributes": {
+                  "OBJECTID": 5366,
+                  "Name": "0619-6122A",
+                  "MinPS": 0,
+                  "MaxPS": 2.776666666662827e-05,
+                  "LowPS": 4.62777777777777e-06,
+                  "HighPS": 9.25555555555554e-06,
+                  "Category": 1,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.67708143650006,
+                  "CenterY": 3.510418563500053,
+                  "ZOrder": null,
+                  "Shape_Length": 0.08422555599986481,
+                  "Shape_Area": 0.0004433715177178977
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7091,
+                  "Name": "Ov_i02_L02_R00000291_C000007A8.tif",
+                  "MinPS": 2.77666666666283e-05,
+                  "MaxPS": 8.329999999999681e-05,
+                  "LowPS": 2.7766666666666595e-05,
+                  "HighPS": 2.7766666666666595e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.71514276600007,
+                  "CenterY": 3.473709210000038,
+                  "ZOrder": null,
+                  "Shape_Length": 0.568661335999991,
+                  "Shape_Area": 0.02021098219133092
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7185,
+                  "Name": "Ov_i02_L03_R000000DB_C0000028D.tif",
+                  "MinPS": 8.32999999999968e-05,
+                  "MaxPS": 0.0002498999999999953,
+                  "LowPS": 8.329999999999987e-05,
+                  "HighPS": 8.329999999999987e-05,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.69752819272969,
+                  "CenterY": 3.5912053198047014,
+                  "ZOrder": null,
+                  "Shape_Length": 1.7893122479998738,
+                  "Shape_Area": 0.15713020075367493
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7211,
+                  "Name": "Ov_i02_L04_R00000049_C000000D9.tif",
+                  "MinPS": 0.000249899999999995,
+                  "MaxPS": 0.0007496999999999962,
+                  "LowPS": 0.0002498999999999996,
+                  "HighPS": 0.0002498999999999996,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.2975017037932,
+                  "CenterY": 3.934561119657952,
+                  "ZOrder": null,
+                  "Shape_Length": 5.124318475999871,
+                  "Shape_Area": 0.6867795588335474
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7222,
+                  "Name": "Ov_i02_L05_R00000018_C00000048.tif",
+                  "MinPS": 0.000749699999999996,
+                  "MaxPS": 0.002249099999999988,
+                  "LowPS": 0.0007496999999999962,
+                  "HighPS": 0.0007496999999999962,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.47896074895884,
+                  "CenterY": 3.2160515915575223,
+                  "ZOrder": null,
+                  "Shape_Length": 13.967132111999945,
+                  "Shape_Area": 2.0451492519812677
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7231,
+                  "Name": "Ov_i02_L06_R00000008_C00000018.tif",
+                  "MinPS": 0.00224909999999999,
+                  "MaxPS": 0.022490999999999883,
+                  "LowPS": 0.0022490999999999883,
+                  "HighPS": 0.0022490999999999883,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.47896074895884,
+                  "CenterY": 3.2160515915575223,
+                  "ZOrder": null,
+                  "Shape_Length": 13.967132111999945,
+                  "Shape_Area": 2.0451492519812677
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7232,
+                  "Name": "Ov_i02_L07_R00000002_C00000008.tif",
+                  "MinPS": 0.00674729999999998,
+                  "MaxPS": 0.02024189999999995,
+                  "LowPS": 0.006747299999999978,
+                  "HighPS": 0.006747299999999978,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.44664577697117,
+                  "CenterY": 2.476480467050581,
+                  "ZOrder": null,
+                  "Shape_Length": 36.03013609199911,
+                  "Shape_Area": 2.9957604265152136
+                }
+              },
+              {
+                "attributes": {
+                  "OBJECTID": 7240,
+                  "Name": "Ov_i02_L08_R00000000_C00000002.tif",
+                  "MinPS": 0.0202419,
+                  "MaxPS": 1.012094999999997,
+                  "LowPS": 0.020241899999999948,
+                  "HighPS": 0.020241899999999948,
+                  "Category": 2,
+                  "Tag": "Dataset",
+                  "GroupName": "",
+                  "ProductName": "",
+                  "CenterX": 98.44664577697117,
+                  "CenterY": 2.476480467050581,
+                  "ZOrder": null,
+                  "Shape_Length": 36.03013609199911,
+                  "Shape_Area": 2.9957604265152136
+                }
+              }
+            ]
+          },
+          "catalogItemVisibilities": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "site": "selatan",
+      "coordinates": [
+        98.675,
+        3.505
+      ],
+      "source": "CTSRT_2019_SUMUT1",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2019_SUMUT1/ImageServer?f=pjson",
+      "metadata_sha256": "a9c87e5cfb6561221cffdc944f985baf6a7ee685090d43869c8ecde5b5ab3002",
+      "source_description": "Data ini adalah hasil mosaik citra tegak satelit penginderaan jauh resolusi sangat tinggi (resolusi spasial kurang dari 1 meter) hasil perekaman tahun 2013 - 2019 wilayah Sumatera Utara.",
+      "pixel_size_deg": 4.611111111111091e-06,
+      "inside_service_extent": false
+    },
+    {
+      "site": "selatan",
+      "coordinates": [
+        98.675,
+        3.505
+      ],
+      "source": "CTSRT_2018_SUMATERA",
+      "metadata_url": "https://geoservices.big.go.id/raster/rest/services/IMAGERY/CTSRT_2018_SUMATERA/ImageServer?f=pjson",
+      "metadata_sha256": "a879a983cbc11a3c5bbd064513510de58f318094319ef640db5d82f922b9b015",
+      "source_description": "Data ini adalah mosaik citra tegak satelit penginderaan jauh resolusi tinggi tahun perekaman 2013-2018 sebagian wilayah Sumatera.",
+      "pixel_size_deg": 4.6277777777777695e-06,
+      "inside_service_extent": false
+    },
+    {
+      "site": "pusat",
+      "coordinates": [
+        98.675,
+        3.595
+      ],
+      "source": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?geometry=98.675%2C3.595&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=1&mapExtent=98.67399999999999%2C3.5940000000000003%2C98.676%2C3.596&imageDisplay=1024%2C1024%2C96&returnGeometry=false&f=pjson",
+      "sha256": "16e39ed260c63bd761ababbc382e74dab314bc74be8647fc75d4aa926a48a075",
+      "bytes": 9997,
+      "value": [
+        {
+          "OBJECTID": "5294565",
+          "Shape": "Polygon",
+          "DATE (YYYYMMDD)": "20250722",
+          "RESOLUTION (M)": "0.34",
+          "ACCURACY (M)": "8.47",
+          "DESCRIPTION": "LG04",
+          "SOURCE_INFO": "Vivid Advanced",
+          "SOURCE": "Vantor",
+          "SRC_DATE2": "7/22/2025",
+          "MinMapLevel": "12",
+          "MaxMapLevel": "19",
+          "DrawOrder": "80",
+          "BlockName": "DYNAMIC_ESRI_Medan_25Q4",
+          "ReleaseName": "Raster Basemaps 2026.R01"
+        }
+      ]
+    },
+    {
+      "site": "utara",
+      "coordinates": [
+        98.683,
+        3.772
+      ],
+      "source": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?geometry=98.683%2C3.772&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=1&mapExtent=98.682%2C3.771%2C98.68400000000001%2C3.7729999999999997&imageDisplay=1024%2C1024%2C96&returnGeometry=false&f=pjson",
+      "sha256": "16e39ed260c63bd761ababbc382e74dab314bc74be8647fc75d4aa926a48a075",
+      "bytes": 9997,
+      "value": [
+        {
+          "OBJECTID": "5294565",
+          "Shape": "Polygon",
+          "DATE (YYYYMMDD)": "20250722",
+          "RESOLUTION (M)": "0.34",
+          "ACCURACY (M)": "8.47",
+          "DESCRIPTION": "LG04",
+          "SOURCE_INFO": "Vivid Advanced",
+          "SOURCE": "Vantor",
+          "SRC_DATE2": "7/22/2025",
+          "MinMapLevel": "12",
+          "MaxMapLevel": "19",
+          "DrawOrder": "80",
+          "BlockName": "DYNAMIC_ESRI_Medan_25Q4",
+          "ReleaseName": "Raster Basemaps 2026.R01"
+        }
+      ]
+    },
+    {
+      "site": "selatan",
+      "coordinates": [
+        98.675,
+        3.505
+      ],
+      "source": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?geometry=98.675%2C3.505&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=1&mapExtent=98.67399999999999%2C3.504%2C98.676%2C3.506&imageDisplay=1024%2C1024%2C96&returnGeometry=false&f=pjson",
+      "sha256": "a0c7d1fa4acb3e2db921eff807a47490bb9bc72ba6162fafe8f7d95edd8187f0",
+      "bytes": 10565,
+      "value": [
+        {
+          "OBJECTID": "5119864",
+          "Shape": "Polygon",
+          "DATE (YYYYMMDD)": "20250722",
+          "RESOLUTION (M)": "0.34",
+          "ACCURACY (M)": "8.47",
+          "DESCRIPTION": "LG04",
+          "SOURCE_INFO": "Vivid Advanced",
+          "SOURCE": "Vantor",
+          "SRC_DATE2": "7/22/2025",
+          "MinMapLevel": "12",
+          "MaxMapLevel": "18",
+          "DrawOrder": "80",
+          "BlockName": "DYNAMIC_ESRI_Medan_25Q4",
+          "ReleaseName": "Raster Basemaps 2026.R01"
+        }
+      ]
+    }
+  ]
+}

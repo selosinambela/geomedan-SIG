@@ -1,0 +1,3 @@
+﻿id,npsn,nama_osm,kelas_osm,kelas_institusi_registri,bentuk_registri,source_url,source_sha256,decision
+way/961445921,69919314,TK Santo Yoseph Medan,Sekolah dasar/menengah,PAUD,TK,https://referensi.data.kemendikdasmen.go.id/satpen/paud/076007%20%20/3?jalur=all&status=all,56aa218f3cebc1c4f84d5ed71a166df1b90e968180aef68dc5f14a1f1e9d225b,Kelas institusi turunan; tag/geometri OSM tidak diubah
+way/560413653,69797381,Bharlind School,Sekolah dasar/menengah,PAUD,TK,https://referensi.data.kemendikdasmen.go.id/satpen/paud/076001%20%20/3?jalur=all&status=all,72fbc3828da4a8ac50c3a6de4d4ce22f03293672b8e8a13a705081fb3b523f4f,Kelas institusi turunan; tag/geometri OSM tidak diubah

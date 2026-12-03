@@ -1,0 +1,57 @@
+[
+  {
+    "id": "medan_geoportal",
+    "url": "https://geoportal.medan.go.id/main/katalog",
+    "agency": "Pemko Medan",
+    "checked_at": "2026-12-02T13:31:27.069784+00:00",
+    "role": "candidate_only",
+    "independent_geometry_verified": false,
+    "accepted_for_metrics": false,
+    "note": "Batas administrasi dan layer instansi; unduhan dan lisensi perlu ditinjau.",
+    "license": "Belum dikonfirmasi; sumber ditautkan, bukan dianggap data terbuka.",
+    "http_status": 200,
+    "sha256": "a8c9aafd4818b6ea50c24205ec168d503c63a6201aecf8017c2c5f7d07718f85",
+    "status": "Halaman diakses; dataset dan ketelitian belum disahkan"
+  },
+  {
+    "id": "medan_bappeda",
+    "url": "https://bappeda.medan.go.id/sipola/index.html",
+    "agency": "Bappeda Kota Medan",
+    "checked_at": "2026-12-02T13:31:27.397799+00:00",
+    "role": "candidate_only",
+    "independent_geometry_verified": false,
+    "accepted_for_metrics": false,
+    "note": "Peta RTRW dan administrasi; bukan bukti ketelitian posisi fasilitas.",
+    "license": "Belum dikonfirmasi; sumber ditautkan, bukan dianggap data terbuka.",
+    "http_status": 200,
+    "sha256": "4785e82a94adb929e4d2f91237b75dd1dd58d67c3ab5ee308c412f3eac771260",
+    "status": "Halaman diakses; dataset dan ketelitian belum disahkan"
+  },
+  {
+    "id": "kemendikdasmen",
+    "url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/dikdas/076000/2",
+    "agency": "Kemendikdasmen",
+    "checked_at": "2026-12-02T13:31:27.783459+00:00",
+    "role": "candidate_only",
+    "independent_geometry_verified": false,
+    "accepted_for_metrics": false,
+    "note": "Daftar satuan pendidikan; kecocokan NPSN, objek, tanggal dan ketelitian perlu verifikasi.",
+    "license": "Belum dikonfirmasi; sumber ditautkan, bukan dianggap data terbuka.",
+    "status": "Akses otomatis gagal",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "big",
+    "url": "https://tanahair.indonesia.go.id/portal-web",
+    "agency": "Badan Informasi Geospasial",
+    "checked_at": "2026-12-02T13:31:28.014802+00:00",
+    "role": "candidate_only",
+    "independent_geometry_verified": false,
+    "accepted_for_metrics": false,
+    "note": "Kandidat referensi RBI/ortofoto; ketelitian dan izin unduh belum diverifikasi.",
+    "license": "Belum dikonfirmasi; sumber ditautkan, bukan dianggap data terbuka.",
+    "http_status": 200,
+    "sha256": "1e92266945c851a7509d580666e16290751d9d5974b4df2236307d703e1e7e65",
+    "status": "Halaman diakses; dataset dan ketelitian belum disahkan"
+  }
+]

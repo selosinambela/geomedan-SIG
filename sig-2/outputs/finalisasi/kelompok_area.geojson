@@ -1,0 +1,231 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6630898,
+              3.6386308
+            ],
+            [
+              98.6631559,
+              3.6386974
+            ],
+            [
+              98.6633876,
+              3.6384688
+            ],
+            [
+              98.6633215,
+              3.6384022
+            ],
+            [
+              98.6630898,
+              3.6386308
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/292809860",
+        "npsn": "10209809",
+        "registry_name": "UPT SD NEGERI 060947",
+        "registry_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076018/3?jalur=jf&status=all"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6630296,
+              3.6387695
+            ],
+            [
+              98.6632294,
+              3.6388824
+            ],
+            [
+              98.6632797,
+              3.6387938
+            ],
+            [
+              98.6630799,
+              3.6386809
+            ],
+            [
+              98.6630296,
+              3.6387695
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/292809861",
+        "npsn": "10209809",
+        "registry_name": "UPT SD NEGERI 060947",
+        "registry_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076018/3?jalur=jf&status=all"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6632412,
+              3.6387488
+            ],
+            [
+              98.6633128,
+              3.6388179
+            ],
+            [
+              98.6634662,
+              3.6386595
+            ],
+            [
+              98.6633946,
+              3.6385904
+            ],
+            [
+              98.6632412,
+              3.6387488
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/292809862",
+        "npsn": "10209809",
+        "registry_name": "UPT SD NEGERI 060947",
+        "registry_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076018/3?jalur=jf&status=all"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6819699,
+              3.5458597
+            ],
+            [
+              98.6819213,
+              3.5462434
+            ],
+            [
+              98.6819994,
+              3.5462532
+            ],
+            [
+              98.6820356,
+              3.5459673
+            ],
+            [
+              98.6823183,
+              3.5460029
+            ],
+            [
+              98.6823307,
+              3.5459052
+            ],
+            [
+              98.6819699,
+              3.5458597
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/629308304",
+        "npsn": "10210853",
+        "registry_name": "SMAN 2 MEDAN",
+        "registry_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6980651,
+              3.5657193
+            ],
+            [
+              98.6987677,
+              3.5656856
+            ],
+            [
+              98.698729,
+              3.5649903
+            ],
+            [
+              98.6980237,
+              3.565026
+            ],
+            [
+              98.6980651,
+              3.5657193
+            ]
+          ],
+          [
+            [
+              98.6981261,
+              3.565526
+            ],
+            [
+              98.6982701,
+              3.565517
+            ],
+            [
+              98.6982769,
+              3.5656024
+            ],
+            [
+              98.6985718,
+              3.5655844
+            ],
+            [
+              98.6985493,
+              3.5652384
+            ],
+            [
+              98.6986056,
+              3.5652339
+            ],
+            [
+              98.6986011,
+              3.5651126
+            ],
+            [
+              98.6981103,
+              3.5651373
+            ],
+            [
+              98.6981261,
+              3.565526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "relation/3822013",
+        "npsn": "10210858",
+        "registry_name": "SMAN 5 MEDAN",
+        "registry_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all"
+      }
+    }
+  ]
+}

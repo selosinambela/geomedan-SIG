@@ -1,0 +1,31 @@
+{
+    "status":  "PASS",
+    "run_id":  "3051aa05f475",
+    "tests_python":  17,
+    "objects_verified":  921,
+    "qgis_layers":  21,
+    "browser_route_checks":  36,
+    "http_downloads":  12,
+    "eval_viewports":  [
+                           {
+                               "width":  1440,
+                               "height":  900,
+                               "pass":  true
+                           },
+                           {
+                               "width":  320,
+                               "height":  640,
+                               "pass":  true
+                           },
+                           {
+                               "width":  390,
+                               "height":  420,
+                               "pass":  true
+                           }
+                       ],
+    "console_errors":  [
+
+                       ],
+    "browser_surface":  "Edge headless; local Pages build from subfolder and offline file",
+    "online_pages":  "Not deployed"
+}

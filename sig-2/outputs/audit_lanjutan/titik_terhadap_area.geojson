@@ -1,0 +1,1613 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6979662057058,
+          3.565198282114146
+        ]
+      },
+      "properties": {
+        "id": "relation/3822013",
+        "npsn": "10210858",
+        "school": "SMAN 5 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:138",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.6979662057058,
+        "reference_lat": 3.565198282114146,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 7.51453322414237
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65785324500007,
+          3.575883710000028
+        ]
+      },
+      "properties": {
+        "id": "way/288718141",
+        "npsn": "10220823",
+        "school": "UPT SD NEGERI PERCOBAAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "164",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65785324500007,
+        "reference_lat": 3.575883710000028,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 6.53819113637403
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65720692000008,
+          3.758404818000031
+        ]
+      },
+      "properties": {
+        "id": "way/288743660",
+        "npsn": "10210810",
+        "school": "UPT SMP NEGERI 26 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "184",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65720692000008,
+        "reference_lat": 3.758404818000031,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 25333.02150815173
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.70680630951396,
+          3.5705073967002696
+        ]
+      },
+      "properties": {
+        "id": "way/292971990",
+        "npsn": "10210073",
+        "school": "SMPS DIANA",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jy0n0q5sgw551sszwn5b4vna",
+        "source_file": "bulk/resource_01jy0n0q5sgw551sszwn5b4vna.xlsx",
+        "source_sha256": "b0320332e2271da038a0573f2f3aa314badaa348e5bda0596033370b5634a510",
+        "source_id": "01jy0n0q5sgw551sszwn5b4vna:xl/worksheets/sheet1.xml:9",
+        "source_publisher": "Dinas Pendidikan dan Kebudayaan",
+        "reference_lon": 98.70680630951396,
+        "reference_lat": 3.5705073967002696,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 273.40171816641754
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.61871600900008,
+          3.564192078000076
+        ]
+      },
+      "properties": {
+        "id": "way/561618152",
+        "npsn": "10210958",
+        "school": "UPT SMP NEGERI 1 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "129",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.61871600900008,
+        "reference_lat": 3.564192078000076,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 10.63125288368336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.62052149200298,
+          3.5921801210101187
+        ]
+      },
+      "properties": {
+        "id": "way/568366642",
+        "npsn": "10210766",
+        "school": "SMKN 9 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:155",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.62052149200298,
+        "reference_lat": 3.5921801210101187,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 260.6662365712169
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.66373151857609,
+          3.563531022667661
+        ]
+      },
+      "properties": {
+        "id": "way/629323695",
+        "npsn": "10210959",
+        "school": "UPT SMP NEGERI 10 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:44",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.66373151857609,
+        "reference_lat": 3.563531022667661,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 236.9064973805635
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.70179199800003,
+          3.5654719360000513
+        ]
+      },
+      "properties": {
+        "id": "way/629903980",
+        "npsn": "10210997",
+        "school": "UPT SMP NEGERI 6 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "134",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.70179199800003,
+        "reference_lat": 3.5654719360000513,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 30.320290831975885
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.72002055200005,
+          3.5702727840000534
+        ]
+      },
+      "properties": {
+        "id": "way/631132727",
+        "npsn": "10210942",
+        "school": "UPT SMP NEGERI 23 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "206",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.72002055200005,
+        "reference_lat": 3.5702727840000534,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 16.340776449838284
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.709411439108,
+          3.5899027287171
+        ]
+      },
+      "properties": {
+        "id": "way/631696530",
+        "npsn": "10210638",
+        "school": "SDS HKBP MARANATHA",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jwqrgjf3q8f2m6yjaxnmg4mk",
+        "source_file": "bulk/resource_01jwqrgjf3q8f2m6yjaxnmg4mk.xlsx",
+        "source_sha256": "3460980dc6042193d01d3b57d6cdc2099a0e073a678da8e2280f4fe0ff7f62a2",
+        "source_id": "01jwqrgjf3q8f2m6yjaxnmg4mk:xl/worksheets/sheet1.xml:24",
+        "source_publisher": "Dinas Pendidikan dan Kebudayaan",
+        "reference_lon": 98.709411439108,
+        "reference_lat": 3.5899027287171,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 13.030286977401747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6466436382415,
+          3.566817073622758
+        ]
+      },
+      "properties": {
+        "id": "way/633353840",
+        "npsn": "10210765",
+        "school": "SMKN 8 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:51",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.6466436382415,
+        "reference_lat": 3.566817073622758,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 46.98340840609055
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.71739153639147,
+          3.5618832235744815
+        ]
+      },
+      "properties": {
+        "id": "way/635346953",
+        "npsn": "10210865",
+        "school": "SMAN 14 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:114",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.71739153639147,
+        "reference_lat": 3.5618832235744815,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 57.66937744165335
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.70125425500004,
+          3.5623913300000254
+        ]
+      },
+      "properties": {
+        "id": "way/636008028",
+        "npsn": "10210984",
+        "school": "UPT SMP NEGERI 8 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "253",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.70125425500004,
+        "reference_lat": 3.5623913300000254,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 22.877349100087407
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69161824988429,
+          3.5428304214477087
+        ]
+      },
+      "properties": {
+        "id": "way/636327791",
+        "npsn": "10210978",
+        "school": "SMK NEGERI 7 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:20",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.69161824988429,
+        "reference_lat": 3.5428304214477087,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 754.3285813936263
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.68753543100007,
+          3.5549848550000434
+        ]
+      },
+      "properties": {
+        "id": "way/636350156",
+        "npsn": "10257849",
+        "school": "UPT SMP NEGERI 2 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "22",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.68753543100007,
+        "reference_lat": 3.5549848550000434,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 3.6065960313504095
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6553231652273,
+          3.5970362350059335
+        ]
+      },
+      "properties": {
+        "id": "way/648627726",
+        "npsn": "10210857",
+        "school": "SMAN 4 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:94",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.6553231652273,
+        "reference_lat": 3.5970362350059335,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 14.267143503003398
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.63278000500009,
+          3.6116581990000327
+        ]
+      },
+      "properties": {
+        "id": "way/907707391",
+        "npsn": "10210967",
+        "school": "UPT SMP NEGERI 18 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "217",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.63278000500009,
+        "reference_lat": 3.6116581990000327,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.64098323639159,
+          3.612609284324213
+        ]
+      },
+      "properties": {
+        "id": "way/907707395",
+        "npsn": "10210876",
+        "school": "SMAN 12 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:84",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.64098323639159,
+        "reference_lat": 3.612609284324213,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.68116372376703,
+          3.5850200002853296
+        ]
+      },
+      "properties": {
+        "id": "way/961445921",
+        "npsn": "69919314",
+        "school": "TK SWASTA SANTO YOSEPH MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jxy1d2z5vqzn9d0h27azs5ma",
+        "source_file": "bulk/resource_01jxy1d2z5vqzn9d0h27azs5ma.xlsx",
+        "source_sha256": "02360aeb619a257d06da9e256524389c8b9dbf1daf85515bc87340ae894cb2f9",
+        "source_id": "01jxy1d2z5vqzn9d0h27azs5ma:xl/worksheets/sheet1.xml:8",
+        "source_publisher": "Dinas Pendidikan dan Kebudayaan",
+        "reference_lon": 98.68116372376703,
+        "reference_lat": 3.5850200002853296,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 47.06738369761799
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69833366500006,
+          3.5893029570000294
+        ]
+      },
+      "properties": {
+        "id": "way/962103281",
+        "npsn": "10210962",
+        "school": "UPT SMP NEGERI 13 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "149",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.69833366500006,
+        "reference_lat": 3.5893029570000294,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67059935173451,
+          3.621145004051876
+        ]
+      },
+      "properties": {
+        "id": "way/998413669",
+        "npsn": "10209987",
+        "school": "UPT SD NEGERI 060843",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:130",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.67059935173451,
+        "reference_lat": 3.621145004051876,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 12.528976314667796
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67198362104872,
+          3.6217355112679632
+        ]
+      },
+      "properties": {
+        "id": "way/998417353",
+        "npsn": "10210856",
+        "school": "SMAN 3 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:131",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.67198362104872,
+        "reference_lat": 3.6217355112679632,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 39.876170438488856
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67084845600004,
+          3.6233812870000293
+        ]
+      },
+      "properties": {
+        "id": "way/1026904057",
+        "npsn": "10210646",
+        "school": "SDS PERTIWI",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "158",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.67084845600004,
+        "reference_lat": 3.6233812870000293,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67122769900004,
+          3.624763723000058
+        ]
+      },
+      "properties": {
+        "id": "way/1026977105",
+        "npsn": "10210960",
+        "school": "UPT SMP NEGERI 11 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "159",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.67122769900004,
+        "reference_lat": 3.624763723000058,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67893857872018,
+          3.6012358494187704
+        ]
+      },
+      "properties": {
+        "id": "way/1032452198",
+        "npsn": "10210860",
+        "school": "SMAN 7 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:140",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.67893857872018,
+        "reference_lat": 3.6012358494187704,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 13.12674406449605
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.68665057800007,
+          3.694464529000072
+        ]
+      },
+      "properties": {
+        "id": "way/1040541158",
+        "npsn": "10210995",
+        "school": "UPT SMP NEGERI 45 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "2",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.68665057800007,
+        "reference_lat": 3.694464529000072,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.68755964200005,
+          3.6789547280000647
+        ]
+      },
+      "properties": {
+        "id": "way/1040556927",
+        "npsn": "10210944",
+        "school": "UPT SMP NEGERI 25 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "16",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.68755964200005,
+        "reference_lat": 3.6789547280000647,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69114528437224,
+          3.6955041722577926
+        ]
+      },
+      "properties": {
+        "id": "way/1040760659",
+        "npsn": "10209911",
+        "school": "UPT SD NEGERI 060799",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jxv8z59t4qct9n911e9w81yw",
+        "source_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "source_sha256": "9e4df09d63936a2c9f55b61fcf9c902ce1e015d70e8b91b4bb9ed6eb68d9b3fe",
+        "source_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:14",
+        "source_publisher": "Dinas Pendidikan dan Kebudayaan",
+        "reference_lon": 98.69114528437224,
+        "reference_lat": 3.6955041722577926,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 29.76576098073177
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.68901750940618,
+          3.722338745152201
+        ]
+      },
+      "properties": {
+        "id": "way/1040763496",
+        "npsn": "10210862",
+        "school": "SMAN 9 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:41",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.68901750940618,
+        "reference_lat": 3.722338745152201,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67808123639188,
+          3.733189172338494
+        ]
+      },
+      "properties": {
+        "id": "way/1040763497",
+        "npsn": "10210971",
+        "school": "SMAN 19 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:40",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.67808123639188,
+        "reference_lat": 3.733189172338494,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 32.90395482164392
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69052291100007,
+          3.6922093350000296
+        ]
+      },
+      "properties": {
+        "id": "way/1041991358",
+        "npsn": "10258529",
+        "school": "UPT SD NEGERI 068475",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "1",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.69052291100007,
+        "reference_lat": 3.6922093350000296,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6695553498844,
+          3.5816868170862852
+        ]
+      },
+      "properties": {
+        "id": "way/1257058768",
+        "npsn": "10210873",
+        "school": "SMAN 1 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:147",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.6695553498844,
+        "reference_lat": 3.5816868170862852,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 4.12442830921442
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67193870500006,
+          3.730201520000037
+        ]
+      },
+      "properties": {
+        "id": "way/1454910249",
+        "npsn": "10220851",
+        "school": "UPT SD NEGERI 067777",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "27",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.67193870500006,
+        "reference_lat": 3.730201520000037,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67296592400004,
+          3.738348095000049
+        ]
+      },
+      "properties": {
+        "id": "way/1455090761",
+        "npsn": "10210989",
+        "school": "UPT SMP NEGERI 39 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "30",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.67296592400004,
+        "reference_lat": 3.738348095000049,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67648833400006,
+          3.7286219860000642
+        ]
+      },
+      "properties": {
+        "id": "way/1455347826",
+        "npsn": "10209819",
+        "school": "UPT SD NEGERI 060949",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "25",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.67648833400006,
+        "reference_lat": 3.7286219860000642,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67517050400005,
+          3.736598478000076
+        ]
+      },
+      "properties": {
+        "id": "way/1455383799",
+        "npsn": "10257969",
+        "school": "UPT SD NEGERI 060956",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "9",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.67517050400005,
+        "reference_lat": 3.736598478000076,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.66537090700007,
+          3.7207160990000716
+        ]
+      },
+      "properties": {
+        "id": "way/1455420550",
+        "npsn": "10220837",
+        "school": "UPT SD NEGERI 066430",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "26",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.66537090700007,
+        "reference_lat": 3.7207160990000716,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69519946522765,
+          3.7531899885464424
+        ]
+      },
+      "properties": {
+        "id": "way/1455500804",
+        "npsn": "10259350",
+        "school": "UPT SD NEGERI 068426",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jxv8z59t4qct9n911e9w81yw",
+        "source_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "source_sha256": "9e4df09d63936a2c9f55b61fcf9c902ce1e015d70e8b91b4bb9ed6eb68d9b3fe",
+        "source_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:43",
+        "source_publisher": "Dinas Pendidikan dan Kebudayaan",
+        "reference_lon": 98.69519946522765,
+        "reference_lat": 3.7531899885464424,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 167.7744413528644
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.70050640570582,
+          3.6051704473857678
+        ]
+      },
+      "properties": {
+        "id": "way/1455695601",
+        "npsn": "10209841",
+        "school": "UPT SD NEGERI 065002",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jxv8z59t4qct9n911e9w81yw",
+        "source_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "source_sha256": "9e4df09d63936a2c9f55b61fcf9c902ce1e015d70e8b91b4bb9ed6eb68d9b3fe",
+        "source_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:11",
+        "source_publisher": "Dinas Pendidikan dan Kebudayaan",
+        "reference_lon": 98.70050640570582,
+        "reference_lat": 3.6051704473857678,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 13278.881497219603
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69201194700008,
+          3.7244351750000533
+        ]
+      },
+      "properties": {
+        "id": "way/1455701764",
+        "npsn": "10210148",
+        "school": "UPT SD NEGERI 067265",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "11",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.69201194700008,
+        "reference_lat": 3.7244351750000533,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.68555525200009,
+          3.7007072230000517
+        ]
+      },
+      "properties": {
+        "id": "way/1455706842",
+        "npsn": "10210175",
+        "school": "UPT SD NEGERI 066657",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "0",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.68555525200009,
+        "reference_lat": 3.7007072230000517,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.68674837700007,
+          3.698761378000029
+        ]
+      },
+      "properties": {
+        "id": "way/1455725495",
+        "npsn": "10220808",
+        "school": "UPT SD NEGERI 068474",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "4",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.68674837700007,
+        "reference_lat": 3.698761378000029,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67696966500006,
+          3.6906631610000318
+        ]
+      },
+      "properties": {
+        "id": "way/1455767185",
+        "npsn": "10209831",
+        "school": "UPT SD NEGERI 060953",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "6",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.67696966500006,
+        "reference_lat": 3.6906631610000318,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 32.406330457425575
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.66028984800005,
+          3.711797079000064
+        ]
+      },
+      "properties": {
+        "id": "way/1455904592",
+        "npsn": "10209829",
+        "school": "UPT SD NEGERI 060955",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "33",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.66028984800005,
+        "reference_lat": 3.711797079000064,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65686783100006,
+          3.7181349760000444
+        ]
+      },
+      "properties": {
+        "id": "way/1455908674",
+        "npsn": "10220847",
+        "school": "UPT SD NEGERI 067262",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "32",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65686783100006,
+        "reference_lat": 3.7181349760000444,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65105945000005,
+          3.7143819120000217
+        ]
+      },
+      "properties": {
+        "id": "way/1455917833",
+        "npsn": "10220850",
+        "school": "UPT SD NEGERI 067773",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "31",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65105945000005,
+        "reference_lat": 3.7143819120000217,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65710091200003,
+          3.6972066790000326
+        ]
+      },
+      "properties": {
+        "id": "way/1455923359",
+        "npsn": "10209783",
+        "school": "UPT SD NEGERI 064006",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "35",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65710091200003,
+        "reference_lat": 3.6972066790000326,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65958432100007,
+          3.710068462000038
+        ]
+      },
+      "properties": {
+        "id": "way/1455930330",
+        "npsn": "10209793",
+        "school": "UPT SD NEGERI 064009",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "36",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65958432100007,
+        "reference_lat": 3.710068462000038,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.66196396200007,
+          3.6915547280000283
+        ]
+      },
+      "properties": {
+        "id": "way/1455936642",
+        "npsn": "10220831",
+        "school": "UPT SD NEGERI 064998",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "38",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.66196396200007,
+        "reference_lat": 3.6915547280000283,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.66270709000008,
+          3.7045176120000747
+        ]
+      },
+      "properties": {
+        "id": "way/1455953484",
+        "npsn": "10220832",
+        "school": "UPT SD NEGERI 064999",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "34",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.66270709000008,
+        "reference_lat": 3.7045176120000747,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.64819008300003,
+          3.698847780000051
+        ]
+      },
+      "properties": {
+        "id": "way/1455963763",
+        "npsn": "10220836",
+        "school": "UPT SD NEGERI 066040",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "40",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.64819008300003,
+        "reference_lat": 3.698847780000051,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67178372200004,
+          3.7082275930000606
+        ]
+      },
+      "properties": {
+        "id": "way/1455970064",
+        "npsn": "10220845",
+        "school": "UPT SD NEGERI 067260",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "37",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.67178372200004,
+        "reference_lat": 3.7082275930000606,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65576605100006,
+          3.706952521000062
+        ]
+      },
+      "properties": {
+        "id": "way/1456025639",
+        "npsn": "10220846",
+        "school": "UPT SD NEGERI 067261",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "39",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65576605100006,
+        "reference_lat": 3.706952521000062,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65289829100004,
+          3.6875683630000253
+        ]
+      },
+      "properties": {
+        "id": "way/1456173763",
+        "npsn": "10257431",
+        "school": "UPT SD NEGERI 066435",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "43",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65289829100004,
+        "reference_lat": 3.6875683630000253,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65658060000004,
+          3.6813695550000602
+        ]
+      },
+      "properties": {
+        "id": "way/1456176433",
+        "npsn": "10220841",
+        "school": "UPT SD NEGERI 067248",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "41",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65658060000004,
+        "reference_lat": 3.6813695550000602,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65192352200006,
+          3.6801228970000466
+        ]
+      },
+      "properties": {
+        "id": "way/1456189871",
+        "npsn": "10220843",
+        "school": "UPT SD NEGERI 067249",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "44",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.65192352200006,
+        "reference_lat": 3.6801228970000466,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.64795479700007,
+          3.6839909890000513
+        ]
+      },
+      "properties": {
+        "id": "way/1456195610",
+        "npsn": "10220844",
+        "school": "UPT SD NEGERI 067256",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "45",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.64795479700007,
+        "reference_lat": 3.6839909890000513,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.62375486500008,
+          3.7085491150000394
+        ]
+      },
+      "properties": {
+        "id": "way/1456264407",
+        "npsn": "10209844",
+        "school": "UPT SD NEGERI 064996",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "51",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.62375486500008,
+        "reference_lat": 3.7085491150000394,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.64475522400005,
+          3.70776759000006
+        ]
+      },
+      "properties": {
+        "id": "way/1456413526",
+        "npsn": "10220833",
+        "school": "UPT SD NEGERI 065000",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "47",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.64475522400005,
+        "reference_lat": 3.70776759000006,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.63448663000008,
+          3.708318388000066
+        ]
+      },
+      "properties": {
+        "id": "way/1457088215",
+        "npsn": "10220848",
+        "school": "UPT SD NEGERI 067263",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "46",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.63448663000008,
+        "reference_lat": 3.708318388000066,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7034108652275,
+          3.6891765614241447
+        ]
+      },
+      "properties": {
+        "id": "way/1458698606",
+        "npsn": "10209782",
+        "school": "UPT SD NEGERI 064005",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jxv8z59t4qct9n911e9w81yw",
+        "source_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "source_sha256": "9e4df09d63936a2c9f55b61fcf9c902ce1e015d70e8b91b4bb9ed6eb68d9b3fe",
+        "source_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:2",
+        "source_publisher": "Dinas Pendidikan dan Kebudayaan",
+        "reference_lon": 98.7034108652275,
+        "reference_lat": 3.6891765614241447,
+        "inside_or_boundary": false,
+        "distance_to_area_m": 509.0571215289479
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69768348600007,
+          3.6934545240000602
+        ]
+      },
+      "properties": {
+        "id": "way/1458934118",
+        "npsn": "10210146",
+        "school": "UPT SD NEGERI 067267",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "17",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.69768348600007,
+        "reference_lat": 3.6934545240000602,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69401959600003,
+          3.6850483360000226
+        ]
+      },
+      "properties": {
+        "id": "way/1458945976",
+        "npsn": "10210158",
+        "school": "UPT SD NEGERI 067692",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "14",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.69401959600003,
+        "reference_lat": 3.6850483360000226,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.64151864100006,
+          3.7104699210000263
+        ]
+      },
+      "properties": {
+        "id": "way/1459999116",
+        "npsn": "10210956",
+        "school": "UPT SMP NEGERI 20 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "53",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.64151864100006,
+        "reference_lat": 3.7104699210000263,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.63655622100003,
+          3.692601428000046
+        ]
+      },
+      "properties": {
+        "id": "way/1460051194",
+        "npsn": "10210988",
+        "school": "UPT SMP NEGERI 38 MEDAN",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "54",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.63655622100003,
+        "reference_lat": 3.692601428000046,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.70463277900006,
+          3.7740459040000474
+        ]
+      },
+      "properties": {
+        "id": "way/1586845932",
+        "npsn": "10209787",
+        "school": "UPT SD NEGERI 060970",
+        "source_url": "https://geoportal.medan.go.id/geoserver/palapa/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=palapa:PENDIDIKAN_PT_50K&outputFormat=shape-zip",
+        "source_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "source_sha256": "179e78f93380599a9d8711ba49f5a3d353aeede322ff25cf5c45c0c035671a7e",
+        "source_id": "169",
+        "source_publisher": "BKAD / Geoportal Medan",
+        "reference_lon": 98.70463277900006,
+        "reference_lat": 3.7740459040000474,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.70548235173487,
+          3.77429524654448
+        ]
+      },
+      "properties": {
+        "id": "way/1586845939",
+        "npsn": "10210854",
+        "school": "SMAN 20 MEDAN",
+        "source_url": "https://medanterkini.medan.go.id/api/resources/file/01jrs4p12ymbpvsw1ayz14fzqb",
+        "source_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "source_sha256": "bb60cc199bae1951b9c58ee51ced23deabd01253accf01d4e16e6e22af4dd836",
+        "source_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:63",
+        "source_publisher": "Dinas Lingkungan Hidup",
+        "reference_lon": 98.70548235173487,
+        "reference_lat": 3.77429524654448,
+        "inside_or_boundary": true,
+        "distance_to_area_m": 0.0
+      }
+    }
+  ]
+}

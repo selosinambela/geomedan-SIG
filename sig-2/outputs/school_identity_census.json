@@ -1,0 +1,4687 @@
+[
+  {
+    "osm_id": "relation/3822013",
+    "geom": "Poligon",
+    "osm_name": "SMAN 5 Medan",
+    "npsn": "10210858",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210858",
+      "name": "SMAN 5 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. PELAJAR NO. 17",
+      "kelurahan": "Teladan Timur",
+      "source_file": "bulk/register_dikmen_076006.html",
+      "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.742775+00:00"
+    }
+  },
+  {
+    "osm_id": "relation/12909740",
+    "geom": "Poligon",
+    "osm_name": "SMK Negeri 10 Medan",
+    "npsn": "10211074",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10211074",
+      "name": "SMKN 10 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "JL. TEUKU CIK DITIRO NO. 57 MEDAN",
+      "kelurahan": "Madras Hulu",
+      "source_file": "bulk/register_dikmen_076008.html",
+      "sha256": "51fe8843591bcd9cc62dd2abb887d83118adc89b6872155e6b8d4e0e9cf87d50",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:34.151708+00:00"
+    }
+  },
+  {
+    "osm_id": "node/577449434",
+    "geom": "Titik",
+    "osm_name": "universitas islam sumatera utara",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577457709",
+    "geom": "Titik",
+    "osm_name": "SD Abdi Sukma",
+    "npsn": "10257929",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10257929",
+      "name": "SD SWASTA ABDI SUKMA",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jl.stm No 42 Medan",
+      "kelurahan": "Suka Maju",
+      "source_file": "bulk/register_dikdas_076002.html",
+      "sha256": "515cfe77c67266fc1543324075cd69f4a9b22ece23ebe923bda0a8d47390aa43",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076002/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:27.673183+00:00"
+    }
+  },
+  {
+    "osm_id": "node/577458131",
+    "geom": "Titik",
+    "osm_name": "Madrasah Al Falah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577459204",
+    "geom": "Titik",
+    "osm_name": "PAUD",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577459205",
+    "geom": "Titik",
+    "osm_name": "STM 1",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577459206",
+    "geom": "Titik",
+    "osm_name": "STM 4",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577459207",
+    "geom": "Titik",
+    "osm_name": "SMEA 3",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577459297",
+    "geom": "Titik",
+    "osm_name": "SD 060812",
+    "npsn": "10210550",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210550",
+      "name": "UPT SD NEGERI 060812",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL. STM NO. 16 MEDAN",
+      "kelurahan": "Sitirejo Ii",
+      "source_file": "bulk/register_dikdas_076003.html",
+      "sha256": "cf13bfa971c484553590618e368a59d47ab41409021f58bc4903a6128d9c8b17",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076003/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:27.674318+00:00"
+    }
+  },
+  {
+    "osm_id": "node/577459302",
+    "geom": "Titik",
+    "osm_name": "STM Ntah Apa",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577463342",
+    "geom": "Titik",
+    "osm_name": "Pesantren",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577463693",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 21",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/577493625",
+    "geom": "Titik",
+    "osm_name": "SMA Negeri 2 Medan",
+    "npsn": "10210853",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210853",
+      "name": "SMAN 2 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. KARANG SARI NO. 435",
+      "kelurahan": "Suka Damai",
+      "source_file": "bulk/register_dikmen_076008.html",
+      "sha256": "51fe8843591bcd9cc62dd2abb887d83118adc89b6872155e6b8d4e0e9cf87d50",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:34.151708+00:00"
+    }
+  },
+  {
+    "osm_id": "node/2725909551",
+    "geom": "Titik",
+    "osm_name": "SMAN 5 Medan",
+    "npsn": "10210858",
+    "rule": "Tertahan: lebih dari satu objek OSM sejenis untuk institusi ini"
+  },
+  {
+    "osm_id": "node/2725909552",
+    "geom": "Titik",
+    "osm_name": "SMAN 5 Medan",
+    "npsn": "10210858",
+    "rule": "Tertahan: lebih dari satu objek OSM sejenis untuk institusi ini"
+  },
+  {
+    "osm_id": "node/2725910280",
+    "geom": "Titik",
+    "osm_name": "SMPN 3 Medan",
+    "npsn": "10259233",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259233",
+      "name": "UPT SMP NEGERI 3 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Pelajar No. 69",
+      "kelurahan": "Teladan Timur",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "node/2725913942",
+    "geom": "Titik",
+    "osm_name": "Stt Harapan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/2921498408",
+    "geom": "Titik",
+    "osm_name": "SMA UISU",
+    "npsn": "10210828",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210828",
+      "name": "SMAS UISU MEDAN",
+      "form": "SMA",
+      "status": "SWASTA",
+      "address": "JL. H.BAHRUM JAMIL SH GG. UISU NO. 2",
+      "kelurahan": "Teladan Barat",
+      "source_file": "bulk/register_dikmen_076006.html",
+      "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.742775+00:00"
+    }
+  },
+  {
+    "osm_id": "node/3908448628",
+    "geom": "Titik",
+    "osm_name": "Perguruan Kristen Budi Murni 3",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/3912831276",
+    "geom": "Titik",
+    "osm_name": "Anugerah Bangsa",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/3933305522",
+    "geom": "Titik",
+    "osm_name": "Sejahtera Karyaprima (Pengangkutan SK)",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4283487789",
+    "geom": "Titik",
+    "osm_name": "SD St. Antonius II",
+    "npsn": "10210509",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210509",
+      "name": "SD SWASTA ST. ANTONIUS II",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jl. Sriwijaya No. 7",
+      "kelurahan": "Petisah Hulu",
+      "source_file": "bulk/register_dikdas_076009.html",
+      "sha256": "fd31a61032c35a0eb0db90e6a59d92b4fd82028856465c09e2aa1ed4a5a57638",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076009/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.284826+00:00"
+    }
+  },
+  {
+    "osm_id": "node/4283487790",
+    "geom": "Titik",
+    "osm_name": "SD & SMP St. Yoseph Pemuda Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4328838392",
+    "geom": "Titik",
+    "osm_name": "SMA Negeri 8 Medan",
+    "npsn": "10210861",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210861",
+      "name": "SMAN 8 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. SAMPALI NO. 23",
+      "kelurahan": "Pandau Hulu Ii",
+      "source_file": "bulk/register_dikmen_076005.html",
+      "sha256": "71c7e5a86db10f8f26902d995381cc5aad271444ba4b187036a92e3106cef037",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076005/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.483704+00:00"
+    }
+  },
+  {
+    "osm_id": "node/4330501017",
+    "geom": "Titik",
+    "osm_name": "asrama al azhar",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4346994889",
+    "geom": "Titik",
+    "osm_name": "STIKES Widya Husada",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4349989881",
+    "geom": "Titik",
+    "osm_name": "Edu Smart",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4349989888",
+    "geom": "Titik",
+    "osm_name": "Sunshine",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4351102226",
+    "geom": "Titik",
+    "osm_name": "Yayasan Perguruan Budisatrya",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4364796000",
+    "geom": "Titik",
+    "osm_name": "Bimbingan Belajar Medica",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4364990316",
+    "geom": "Titik",
+    "osm_name": "Inten",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4364990329",
+    "geom": "Titik",
+    "osm_name": "Perguruan Nasional Yos Sudarso",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4364990334",
+    "geom": "Titik",
+    "osm_name": "STOK Binaguna",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4547857385",
+    "geom": "Titik",
+    "osm_name": "SMP,SMA,SMK Prayatna Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/4548009824",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 064974",
+    "npsn": "10209884",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209884",
+      "name": "UPT SD NEGERI 064974",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Letda Sujono Gg.Abdul Halim Nur no.18",
+      "kelurahan": "T E M B U N G",
+      "source_file": "bulk/register_dikdas_076017.html",
+      "sha256": "7a155fe7d0d4a73c0361a7f8329202114b76c1ad9ab0162444e12d7c1aac90e0",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076017/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.547226+00:00"
+    }
+  },
+  {
+    "osm_id": "node/4548036099",
+    "geom": "Titik",
+    "osm_name": "SMP Negeri 12 Medan",
+    "npsn": "10210961",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210961",
+      "name": "UPT SMP NEGERI 12 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl.M.H. Thamrin No.52",
+      "kelurahan": "Pusat Pasar",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "node/4548041623",
+    "geom": "Titik",
+    "osm_name": "SMK Negeri 1 Medan",
+    "npsn": "10210976",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210976",
+      "name": "SMKN 1 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "JL. SINDORO NO. 1 MEDAN",
+      "kelurahan": "Pusat Pasar",
+      "source_file": "bulk/register_dikmen_076006.html",
+      "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.742775+00:00"
+    }
+  },
+  {
+    "osm_id": "node/4548046887",
+    "geom": "Titik",
+    "osm_name": "SMP Negeri 7 Medan",
+    "npsn": "10210985",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210985",
+      "name": "UPT SMP NEGERI 7 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl.H. ADAM MALIK NO 12",
+      "kelurahan": "Silalas",
+      "source_file": "bulk/register_dikdas_076014.html",
+      "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.158224+00:00"
+    }
+  },
+  {
+    "osm_id": "node/4992653540",
+    "geom": "Titik",
+    "osm_name": "IEC",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/5344588423",
+    "geom": "Titik",
+    "osm_name": "PAUD KASIH BUNDA",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/5627652621",
+    "geom": "Titik",
+    "osm_name": "SMP NEGERI 36",
+    "npsn": "10210986",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210986",
+      "name": "UPT SMP NEGERI 36 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl.STM No.12c Medan",
+      "kelurahan": "Sitirejo Ii",
+      "source_file": "bulk/register_dikdas_076003.html",
+      "sha256": "cf13bfa971c484553590618e368a59d47ab41409021f58bc4903a6128d9c8b17",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076003/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:27.674318+00:00"
+    }
+  },
+  {
+    "osm_id": "node/5705926423",
+    "geom": "Titik",
+    "osm_name": "SMK Bahari Hang Tuah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/5809773353",
+    "geom": "Titik",
+    "osm_name": "Teratai Early Childhood Education Helvetia",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/6103138983",
+    "geom": "Titik",
+    "osm_name": "SMK Negeri 11",
+    "npsn": "10210774",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210774",
+      "name": "SMKN 11 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "JL. PERINTIS KEMERDEKAAN NO. 31 MEDAN",
+      "kelurahan": "Gaharu",
+      "source_file": "bulk/register_dikmen_076015.html",
+      "sha256": "89a7db9b70630f7469587bd9f337700652d90d936c18b42060146dd5e5ae6408",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076015/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.525654+00:00"
+    }
+  },
+  {
+    "osm_id": "node/6332412035",
+    "geom": "Titik",
+    "osm_name": "SMP Negeri 30 Medan",
+    "npsn": "10210950",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210950",
+      "name": "UPT SMP NEGERI 30 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Bunga Raya Gg. Keluarga",
+      "kelurahan": "Asam Kumbang",
+      "source_file": "bulk/register_dikdas_076010.html",
+      "sha256": "978748fc0b27edecd458ecc82eb110b314cde1950843ceda8db06b2118ac7b9d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076010/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.503759+00:00"
+    }
+  },
+  {
+    "osm_id": "node/6332412039",
+    "geom": "Titik",
+    "osm_name": "Raudhatul Athfal Al-Fityan Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/6332412040",
+    "geom": "Titik",
+    "osm_name": "SMA Islam Al-Fityan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/6332412041",
+    "geom": "Titik",
+    "osm_name": "Sekolah Dasar Islam Terpadu Al-Fityan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9218625768",
+    "geom": "Titik",
+    "osm_name": "SMP Swasta Pertiwi",
+    "npsn": "10257821",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10257821",
+      "name": "SMP SWASTA PERTIWI",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "JL. BUDI KEMASYARAKATAN NO. 4",
+      "kelurahan": "Pulo Brayan Kota",
+      "source_file": "bulk/register_dikdas_076014.html",
+      "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.158224+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9220703666",
+    "geom": "Titik",
+    "osm_name": "SMP Sutomo 1 Medan",
+    "npsn": "10211031",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10211031",
+      "name": "SMP SWASTA SUTOMO 1",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. Martinus Lubis No. 7",
+      "kelurahan": "Pusat Pasar",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9467717230",
+    "geom": "Titik",
+    "osm_name": "TK Sutomo 2",
+    "npsn": "10260626",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10260626",
+      "name": "TK SUTOMO 2",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "JL. DELI INDAH IV NO. 6",
+      "kelurahan": "Pulo Brayan Kota",
+      "source_file": "bulk/register_paud_076014%20%20.html",
+      "sha256": "9ca0edf82e534fff8b97106cedb65fabfb4457346b6881f64b1dac158dd53262",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076014%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:38.998236+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9467717231",
+    "geom": "Titik",
+    "osm_name": "SD-SMP Sutomo 2",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9467717232",
+    "geom": "Titik",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9467717233",
+    "geom": "Titik",
+    "osm_name": "SMA Sutomo 2",
+    "npsn": "10210836",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210836",
+      "name": "SMA SWASTA SUTOMO 2 MEDAN",
+      "form": "SMA",
+      "status": "SWASTA",
+      "address": "JL. DELI INDAH IV NO. 6",
+      "kelurahan": "Pulo Brayan Kota",
+      "source_file": "bulk/register_dikmen_076014.html",
+      "sha256": "b50c059a926441524ebb5362ee893934ea11392c29f1feb60272df23a0695f5a",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.354310+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9776282499",
+    "geom": "Titik",
+    "osm_name": "SMP Markus Medan",
+    "npsn": "10210141",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210141",
+      "name": "SMP MARKUS",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. Kapten Muslim No. 226 Medan",
+      "kelurahan": "Helvetia Timur",
+      "source_file": "bulk/register_dikdas_076012.html",
+      "sha256": "775e54c234725228f7f6e0ffa54a2a5a07d660a416893b09b71cb3451e79492f",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076012/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.916715+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9776371099",
+    "geom": "Titik",
+    "osm_name": "Khalsa Scool Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9778304910",
+    "geom": "Titik",
+    "osm_name": "UPT SLB E Negeri Pembina Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9778345609",
+    "geom": "Titik",
+    "osm_name": "SMP-SMA Jaya Dharma Jaya Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9778402559",
+    "geom": "Titik",
+    "osm_name": "Yayasan Perguruan SMA Pertiwi",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9778402578",
+    "geom": "Titik",
+    "osm_name": "SMP Karya Bhakti",
+    "npsn": "10258059",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10258059",
+      "name": "SMPS KARYA BHAKTI",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. KARYA UJUNG",
+      "kelurahan": "Karang Berombak",
+      "source_file": "bulk/register_dikdas_076014.html",
+      "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.158224+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9780654909",
+    "geom": "Titik",
+    "osm_name": "Sekolah Dasar Muhammadiyah 10",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9780654914",
+    "geom": "Titik",
+    "osm_name": "TK Islam",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9780767332",
+    "geom": "Titik",
+    "osm_name": "Sekolah Menengah Pertama Parulian",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9780798998",
+    "geom": "Titik",
+    "osm_name": "yayasan Perguruan harapan mandiri",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9780827928",
+    "geom": "Titik",
+    "osm_name": "TK SD SMP SMA Wage Rudolf Supratman 2",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9780827931",
+    "geom": "Titik",
+    "osm_name": "British Academy Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9781068711",
+    "geom": "Titik",
+    "osm_name": "SDS Alwashliyah 5",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9781094221",
+    "geom": "Titik",
+    "osm_name": "SMP Wage Rudolf",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9781223835",
+    "geom": "Titik",
+    "osm_name": "UPT SD Negeri 060866",
+    "npsn": "10210014",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210014",
+      "name": "UPT SD NEGERI 060866",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl Gunung Krakatau",
+      "kelurahan": "Pulo Brayan Darat I",
+      "source_file": "bulk/register_dikdas_076015.html",
+      "sha256": "414aac3eb1140b96913deb488073dd8181a4cccf20c0db5999c235a0b7c4f53a",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076015/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.212555+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9798286978",
+    "geom": "Titik",
+    "osm_name": "Ganesha Operation Setia Budi",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9800185795",
+    "geom": "Titik",
+    "osm_name": "Ganesha Opration Karya Wisata",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9800497923",
+    "geom": "Titik",
+    "osm_name": "Taman Kanak-Kanak Letjen Haryono",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9800513845",
+    "geom": "Titik",
+    "osm_name": "SMP N 9 Kota Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9800619637",
+    "geom": "Titik",
+    "osm_name": "Bubba's Playground",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9801839003",
+    "geom": "Titik",
+    "osm_name": "Steam Education Centre",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9801839235",
+    "geom": "Titik",
+    "osm_name": "Newton Education Group Pandau Hulu I",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9802933477",
+    "geom": "Titik",
+    "osm_name": "SAPTA KMI Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9803018752",
+    "geom": "Titik",
+    "osm_name": "SD Sekolah Budi Murni Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9803031209",
+    "geom": "Titik",
+    "osm_name": "SMP Budi Murni Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9803031712",
+    "geom": "Titik",
+    "osm_name": "SMA Budi Murni Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9803203500",
+    "geom": "Titik",
+    "osm_name": "Bimbel SSC Iskandar Muda 2",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9803330382",
+    "geom": "Titik",
+    "osm_name": "Bimbel SSC Iskandar Muda 1",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9805210503",
+    "geom": "Titik",
+    "osm_name": "SMA Dharmawangsa Medan",
+    "npsn": "10258913",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10258913",
+      "name": "SMA SWASTA DHARMAWANGSA MEDAN",
+      "form": "SMA",
+      "status": "SWASTA",
+      "address": "JL.K.L. YOS SUDARSO NO. 224",
+      "kelurahan": "Glugur Kota",
+      "source_file": "bulk/register_dikmen_076014.html",
+      "sha256": "b50c059a926441524ebb5362ee893934ea11392c29f1feb60272df23a0695f5a",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.354310+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9805340911",
+    "geom": "Titik",
+    "osm_name": "SMP Muhammadiyah 7 Medan",
+    "npsn": "10257325",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10257325",
+      "name": "SMP MUHAMMADIYAH 7",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jalan Pelita II No.3-5 Medan",
+      "kelurahan": "Sidorame Barat Ii",
+      "source_file": "bulk/register_dikdas_076016.html",
+      "sha256": "d80ce565079dad42df6fe332a021553146860ab44ea812832c80e59f02911b56",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076016/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.245890+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9805340912",
+    "geom": "Titik",
+    "osm_name": "SD Muhammadiyah 18 Medan",
+    "npsn": "10258044",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10258044",
+      "name": "SDS MUHAMMADIYAH 18",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jl Pelita 2 No.3-5 Medan",
+      "kelurahan": "Sidorame Barat I",
+      "source_file": "bulk/register_dikdas_076016.html",
+      "sha256": "d80ce565079dad42df6fe332a021553146860ab44ea812832c80e59f02911b56",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076016/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.245890+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9805405399",
+    "geom": "Titik",
+    "osm_name": "SMAN 6 Medan",
+    "npsn": "10210859",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210859",
+      "name": "SMAN 6 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. ANSARI NO. 34",
+      "kelurahan": "Sei Rengas I",
+      "source_file": "bulk/register_dikmen_076006.html",
+      "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.742775+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9805542679",
+    "geom": "Titik",
+    "osm_name": "SMA Muhammadiyah 1 Majelis Pendidikan Dasar Dan Menengah Muhammadiyah Kota Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9805546567",
+    "geom": "Titik",
+    "osm_name": "SMP Al-Ulum",
+    "npsn": "10220889",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220889",
+      "name": "SMP SWASTA AL - ULUM",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jln.AMALIUN GG.JOHAR NO.21-23",
+      "kelurahan": "Kota Matsum Iv",
+      "source_file": "bulk/register_dikdas_076005.html",
+      "sha256": "8d61645a66d17762e523fa83e4453580b9bb311d9dd5e12631b615b65c0f5a72",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076005/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.756408+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9805692600",
+    "geom": "Titik",
+    "osm_name": "Bimbingan Belajar Eureka",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9805763521",
+    "geom": "Titik",
+    "osm_name": "Matematika Sakamoto",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9806001926",
+    "geom": "Titik",
+    "osm_name": "Yayasan Perguruan GMI Methodist-9",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9807523721",
+    "geom": "Titik",
+    "osm_name": "SMP Putri Cahaya",
+    "npsn": "10211027",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10211027",
+      "name": "SMP SWASTA PUTRI CAHAYA",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. Hayam Wuruk No.11 Medan",
+      "kelurahan": "Petisah Hulu",
+      "source_file": "bulk/register_dikdas_076009.html",
+      "sha256": "fd31a61032c35a0eb0db90e6a59d92b4fd82028856465c09e2aa1ed4a5a57638",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076009/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.284826+00:00"
+    }
+  },
+  {
+    "osm_id": "node/9807547588",
+    "geom": "Titik",
+    "osm_name": "Brain Academy Ruang Guru Kota Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9807695018",
+    "geom": "Titik",
+    "osm_name": "SMP Swasta Katolik Trisakti I Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9807695623",
+    "geom": "Titik",
+    "osm_name": "SD Swasta ST Antonius - 5",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9807712534",
+    "geom": "Titik",
+    "osm_name": "Prosus Inten Juanda Baru",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9849310755",
+    "geom": "Titik",
+    "osm_name": "SMA Unggulan Swasta Al-Manar",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9849316722",
+    "geom": "Titik",
+    "osm_name": "SD-SMP-SMA-SMK Advent Air Bersih Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9849373423",
+    "geom": "Titik",
+    "osm_name": "Triseta Education",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9849836226",
+    "geom": "Titik",
+    "osm_name": "Sekolah Kenanga",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/9850459210",
+    "geom": "Titik",
+    "osm_name": "Yayasan Perguruan Laksamana Martadinata",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/10983242408",
+    "geom": "Titik",
+    "osm_name": "Yayasan perguruan sultan iskandar muda",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/10991767448",
+    "geom": "Titik",
+    "osm_name": "SMA Harapan 1 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/11281159469",
+    "geom": "Titik",
+    "osm_name": "Batari School CBD2",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/11281159569",
+    "geom": "Titik",
+    "osm_name": "Batari School CBD1",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/12409378690",
+    "geom": "Titik",
+    "osm_name": "Yayasan Pendidikan Islam Miftahussalam Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/12417917356",
+    "geom": "Titik",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/13345244104",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 060950",
+    "npsn": "10209820",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209820",
+      "name": "UPT SD NEGERI 060950",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "jl.k.l.yos sudarso km 17,2",
+      "kelurahan": "Pekan Labuhan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13345244105",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 060948",
+    "npsn": "10209808",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209808",
+      "name": "UPT SD NEGERI 060948",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL.K.L Yos Sudarso Km. 17,2",
+      "kelurahan": "Pekan Labuhan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13347820264",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 068292",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/13347820265",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 060951",
+    "npsn": "10209821",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209821",
+      "name": "UPT SD NEGERI 060951",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL. KL. YOS SUDARSO KM 16,5 KOTA MEDAN",
+      "kelurahan": "Martubung",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13347820266",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 060952",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/13347965166",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 065003",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/13347965167",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 065002",
+    "npsn": "10209841",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209841",
+      "name": "UPT SD NEGERI 065002",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.Chaidir",
+      "kelurahan": "Nelayan Indah",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13355541759",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 060954",
+    "npsn": "10209830",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209830",
+      "name": "UPT SD NEGERI 060954",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Kapten Rahmad Buddin",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13355541760",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 064007",
+    "npsn": "10220830",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220830",
+      "name": "UPT SD NEGERI 064007",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL. KAPTEN RAHMAD BUDDIN",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13380375166",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 067269",
+    "npsn": "10210156",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210156",
+      "name": "UPT SD NEGERI 067269",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Rawe III",
+      "kelurahan": "Tangkahan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13380375167",
+    "geom": "Titik",
+    "osm_name": "SD Negeri 067268",
+    "npsn": "10210145",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210145",
+      "name": "UPT SD NEGERI 067268",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL.Rawe III",
+      "kelurahan": "Tangkahan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13602982181",
+    "geom": "Titik",
+    "osm_name": "TK Dr. Wahidin Sudirohusodo",
+    "npsn": "10259369",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259369",
+      "name": "TK DR WAHIDIN SUDIROHUSODO",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "JL. Titi Pahlawan No. 8 Medan",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_paud_076020%20%20.html",
+      "sha256": "46c62291d095bb7aced7c4658fe5505589ce2ac272cec314b018bf3c919d38fb",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076020%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:40.259720+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13602982184",
+    "geom": "Titik",
+    "osm_name": "SD Dr. Wahidin Sudirohusodo",
+    "npsn": "10210478",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210478",
+      "name": "SD SWASTA DR.WAHIDIN SUDIROHUSODO",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jl.kl. Yos Sudarso",
+      "kelurahan": "Martubung",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13612208531",
+    "geom": "Titik",
+    "osm_name": "SMK Harapan Mekar 2",
+    "npsn": "10211221",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10211221",
+      "name": "SMK SWASTA HARAPAN MEKAR 2",
+      "form": "SMK",
+      "status": "SWASTA",
+      "address": "JL. MARELAN RAYA NO. 77 MEDAN",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikmen_076020.html",
+      "sha256": "8a14b48c181c189d144a5d565f5464c097e816d422804cdfd73e09e57892a960",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:36.206836+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13612208535",
+    "geom": "Titik",
+    "osm_name": "SMA Harapan Mekar",
+    "npsn": "10210871",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210871",
+      "name": "SMA SWASTA HARAPAN MEKAR MEDAN",
+      "form": "SMA",
+      "status": "SWASTA",
+      "address": "JL. MARELAN RAYA NO. 77",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikmen_076020.html",
+      "sha256": "8a14b48c181c189d144a5d565f5464c097e816d422804cdfd73e09e57892a960",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:36.206836+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13612208536",
+    "geom": "Titik",
+    "osm_name": "SMK Harapan Mekar 1",
+    "npsn": "10211208",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10211208",
+      "name": "SMK Swasta Harapan Mekar 1",
+      "form": "SMK",
+      "status": "SWASTA",
+      "address": "JL. MARELAN RAYA NO. 77 MEDAN",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikmen_076020.html",
+      "sha256": "8a14b48c181c189d144a5d565f5464c097e816d422804cdfd73e09e57892a960",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:36.206836+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13612208537",
+    "geom": "Titik",
+    "osm_name": "SMP Harapan Mekar",
+    "npsn": "10210030",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210030",
+      "name": "SMP SWASTA HARAPAN MEKAR",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. Marelan Raya No. 77 Medan",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13680962458",
+    "geom": "Titik",
+    "osm_name": "TK Swasta Santo Michael",
+    "npsn": "69797319",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69797319",
+      "name": "TK SANTO MICHAEL",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "JL,KL YOS SUDARSO KM 16 A6-A8",
+      "kelurahan": "Martubung",
+      "source_file": "bulk/register_paud_076019%20%20.html",
+      "sha256": "da5241f12c4f670d85a3a595b4d18a10c2d79161c81d1a9fc9f45838dcbfd6dc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076019%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:39.937586+00:00"
+    }
+  },
+  {
+    "osm_id": "node/13680962459",
+    "geom": "Titik",
+    "osm_name": "SD Swasta Santo Michael",
+    "npsn": "10259320",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259320",
+      "name": "SD SWASTA SANTO MICHAEL",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "JL. KL Yos Sudarso KM.16 No.A-8",
+      "kelurahan": "Martubung",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "node/14063125401",
+    "geom": "Titik",
+    "osm_name": "SD Santo Thomas 4",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/14067455201",
+    "geom": "Titik",
+    "osm_name": "SD Swasta Al Ulum",
+    "npsn": "10220780",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220780",
+      "name": "SDS AL-ULUM",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jalan Puri No. 154 / 346 Medan",
+      "kelurahan": "Kota Matsum Ii",
+      "source_file": "bulk/register_dikdas_076005.html",
+      "sha256": "8d61645a66d17762e523fa83e4453580b9bb311d9dd5e12631b615b65c0f5a72",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076005/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.756408+00:00"
+    }
+  },
+  {
+    "osm_id": "node/14067456713",
+    "geom": "Titik",
+    "osm_name": "SDN 060809",
+    "npsn": "10259192",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259192",
+      "name": "UPT SD NEGERI 060809",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL. HALAT NO. 48",
+      "kelurahan": "Pasar Merah Barat",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "node/14067456714",
+    "geom": "Titik",
+    "osm_name": "SDN 060810",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/14067456715",
+    "geom": "Titik",
+    "osm_name": "SDN 060815",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/14067456716",
+    "geom": "Titik",
+    "osm_name": "SDN 060807",
+    "npsn": "10210233",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210233",
+      "name": "UPT SD NEGERI 060807",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.halat No 48",
+      "kelurahan": "Pasar Merah Barat",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "node/14067456717",
+    "geom": "Titik",
+    "osm_name": "SDN 067090",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/14089934102",
+    "geom": "Titik",
+    "osm_name": "Siti Hajar Islamic Full Day School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "node/14089939602",
+    "geom": "Titik",
+    "osm_name": "TK Islam Siti Hajar",
+    "npsn": "69797415",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69797415",
+      "name": "TK SWASTA ISLAM SITI HAJAR",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "Jl Jamin Ginting Km 11 Paya Bundung",
+      "kelurahan": "Simpang Selayang",
+      "source_file": "bulk/register_paud_076001%20%20.html",
+      "sha256": "72fbc3828da4a8ac50c3a6de4d4ce22f03293672b8e8a13a705081fb3b523f4f",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076001%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:36.405602+00:00"
+    }
+  },
+  {
+    "osm_id": "way/228684111",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Swasta Mulia Pretama",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/228767987",
+    "geom": "Poligon",
+    "osm_name": "Singapore School Medan ( SIS ) Royal Sumatera Campus",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/228772156",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Swasta Islam MTS.amal Shaleh Maedan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/228919083",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/228968738",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/229238534",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Timbul Jaya",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/246152859",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Kristen Methodist Indonesia 3",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/246152996",
+    "geom": "Poligon",
+    "osm_name": "Gedung Laboratorium Methodist-3",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/246155211",
+    "geom": "Poligon",
+    "osm_name": "Irama Musik Studio",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/265390903",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/265390908",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267113075",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267115406",
+    "geom": "Poligon",
+    "osm_name": "Pergururan Alwashliyah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267127766",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267138154",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267138156",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 064030 Kecamatan Medan Kota",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267138157",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267138158",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060820",
+    "npsn": "10209983",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209983",
+      "name": "UPT SD NEGERI 060820",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. H. BAHRUM DJAMIL SH. NO. 1C",
+      "kelurahan": "Teladan Barat",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "way/267138168",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267157118",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Al-Ittidiyah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267157754",
+    "geom": "Poligon",
+    "osm_name": "Parulian Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267157755",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267157756",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267157757",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/267277055",
+    "geom": "Poligon",
+    "osm_name": "Prime One School Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/270038121",
+    "geom": "Poligon",
+    "osm_name": "SDN IMPRES 064992",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/275292166",
+    "geom": "Poligon",
+    "osm_name": "Medan International School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/275294003",
+    "geom": "Poligon",
+    "osm_name": "Pesantren Ar-Raudatul Hasanah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288407044",
+    "geom": "Poligon",
+    "osm_name": "Sekolah YAPIM",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288593533",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Ksatria Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288593822",
+    "geom": "Poligon",
+    "osm_name": "Taman Pendidikan Islam",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288593823",
+    "geom": "Poligon",
+    "osm_name": "Taman Pendidikan Islam",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288594409",
+    "geom": "Poligon",
+    "osm_name": "SD Swasta Muhammadiyah 2",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288594410",
+    "geom": "Poligon",
+    "osm_name": "SMP Swasta Muhammadiyah 2",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288595702",
+    "geom": "Poligon",
+    "osm_name": "TK Amanah",
+    "npsn": "10259692",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259692",
+      "name": "TK SWASTA AMANAH",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "JL. PIMPONG NO 23 MEDAN",
+      "kelurahan": "Pasar Merah Barat",
+      "source_file": "bulk/register_paud_076006%20%20.html",
+      "sha256": "e4e60abc3fa633be445285aab3f28816c3bd80b9f20e7b8f49144dc300731c86",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076006%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:36.896357+00:00"
+    }
+  },
+  {
+    "osm_id": "way/288595703",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Madrasah Diniyah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288598391",
+    "geom": "Poligon",
+    "osm_name": "Yayasan (TK,SD,SMP,SMA)",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288598392",
+    "geom": "Poligon",
+    "osm_name": "Yayasan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288600072",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288650342",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288667256",
+    "geom": "Poligon",
+    "osm_name": "Bimbel Adzkia STAN",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288667409",
+    "geom": "Poligon",
+    "osm_name": "Duta Harapan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288669522",
+    "geom": "Poligon",
+    "osm_name": "Wella School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288718141",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri Percobaan",
+    "npsn": "10220823",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220823",
+      "name": "UPT SD NEGERI PERCOBAAN",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Sei Petani No. 19 Medan",
+      "kelurahan": "Merdeka",
+      "source_file": "bulk/register_dikdas_076009.html",
+      "sha256": "fd31a61032c35a0eb0db90e6a59d92b4fd82028856465c09e2aa1ed4a5a57638",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076009/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.284826+00:00"
+    }
+  },
+  {
+    "osm_id": "way/288720867",
+    "geom": "Poligon",
+    "osm_name": "SMP - SMA Kemala Bhayangkari 1",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288721779",
+    "geom": "Poligon",
+    "osm_name": "YPI Shafa Marwah Paud Terpadu",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/288743660",
+    "geom": "Poligon",
+    "osm_name": "SMP 26",
+    "npsn": "10210810",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210810",
+      "name": "UPT SMP NEGERI 26 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Pulau Sicanang Belawan",
+      "kelurahan": "Belawan Pulau Sicanang",
+      "source_file": "bulk/register_dikdas_076021.html",
+      "sha256": "52c643fbc69742a14697fe145e9da666bc8fddf663223c8796b0487f82e32bbe",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076021/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.307659+00:00"
+    }
+  },
+  {
+    "osm_id": "way/289687591",
+    "geom": "Poligon",
+    "osm_name": "PAUD",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/289693005",
+    "geom": "Poligon",
+    "osm_name": "Perguruan WR. Supratman",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/292602210",
+    "geom": "Poligon",
+    "osm_name": "SD NEGRI 064679",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/292809860",
+    "geom": "Poligon",
+    "osm_name": "SDN 060947",
+    "npsn": "10209809",
+    "rule": "Tertahan: lebih dari satu objek OSM sejenis untuk institusi ini"
+  },
+  {
+    "osm_id": "way/292809861",
+    "geom": "Poligon",
+    "osm_name": "SDN 060947",
+    "npsn": "10209809",
+    "rule": "Tertahan: lebih dari satu objek OSM sejenis untuk institusi ini"
+  },
+  {
+    "osm_id": "way/292809862",
+    "geom": "Poligon",
+    "osm_name": "SDN 060947",
+    "npsn": "10209809",
+    "rule": "Tertahan: lebih dari satu objek OSM sejenis untuk institusi ini"
+  },
+  {
+    "osm_id": "way/292971990",
+    "geom": "Poligon",
+    "osm_name": "SMP Diana",
+    "npsn": "10210073",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210073",
+      "name": "SMPS DIANA",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. Ar. Hakim Gg. Pendidikan",
+      "kelurahan": "Pasar Merah Timur",
+      "source_file": "bulk/register_dikdas_076005.html",
+      "sha256": "8d61645a66d17762e523fa83e4453580b9bb311d9dd5e12631b615b65c0f5a72",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076005/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.756408+00:00"
+    }
+  },
+  {
+    "osm_id": "way/331853180",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Buddhis Bodhicitta",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/331856260",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Jenderal Sudirman",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/337409447",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Letjen S. Parman",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/337409448",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Wiyata Dharma",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/340638282",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/387082210",
+    "geom": "Poligon",
+    "osm_name": "Pucca Learning Center",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/426015843",
+    "geom": "Poligon",
+    "osm_name": "High Scope Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/435324548",
+    "geom": "Poligon",
+    "osm_name": "YP Winfield",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/474275507",
+    "geom": "Poligon",
+    "osm_name": "SD Swasta Santo Thomas 5",
+    "npsn": "10210507",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210507",
+      "name": "SD SWASTA SANTO THOMAS 5",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "JL. MATARAM NO. 18",
+      "kelurahan": "Petisah Hulu",
+      "source_file": "bulk/register_dikdas_076009.html",
+      "sha256": "fd31a61032c35a0eb0db90e6a59d92b4fd82028856465c09e2aa1ed4a5a57638",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076009/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.284826+00:00"
+    }
+  },
+  {
+    "osm_id": "way/474275513",
+    "geom": "Poligon",
+    "osm_name": "Santo Nicholas School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/474283588",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Pendidikan Gereja Methodist Indonesia Wilayah 1",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/505277804",
+    "geom": "Poligon",
+    "osm_name": "SMK Negeri 13 Medan",
+    "npsn": "69728769",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69728769",
+      "name": "SMK NEGERI 13 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "JL. SERUWAI No 257",
+      "kelurahan": "Sei Mati",
+      "source_file": "bulk/register_dikmen_076019.html",
+      "sha256": "51f03334f57399dc4d604083a9252dbd6ef42182385a1ec1dccb92900ab4e8bc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.937887+00:00"
+    }
+  },
+  {
+    "osm_id": "way/523180251",
+    "geom": "Poligon",
+    "osm_name": "SPN Sampali Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/540587985",
+    "geom": "Poligon",
+    "osm_name": "SMA Panca Budi",
+    "npsn": "10210931",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210931",
+      "name": "SMA SWASTA PANCA BUDI MEDAN",
+      "form": "SMA",
+      "status": "SWASTA",
+      "address": "JL. JEND. GATOT SUBROTO KM. 4,5",
+      "kelurahan": "Simpang Tanjung",
+      "source_file": "bulk/register_dikmen_076011.html",
+      "sha256": "45ee061ffdeeddf713207aeaee44c59d60b977177d34183dd6e5f4bbc02bc5e8",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076011/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:34.876458+00:00"
+    }
+  },
+  {
+    "osm_id": "way/549601727",
+    "geom": "Poligon",
+    "osm_name": "SMK Pelayaran Hang Tuah Belawan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/549863660",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Santo Ignasius Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/550932486",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Islam Al Amjad",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/556530617",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Fajar Islam Sekolah Namira",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/560413653",
+    "geom": "Poligon",
+    "osm_name": "Bharlind School",
+    "npsn": "69797381",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69797381",
+      "name": "BHARLIND SCHOOL",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "LETJEN JAMIN GINTING KM 10,5 NO.21 A",
+      "kelurahan": "Simpang Selayang",
+      "source_file": "bulk/register_paud_076001%20%20.html",
+      "sha256": "72fbc3828da4a8ac50c3a6de4d4ce22f03293672b8e8a13a705081fb3b523f4f",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076001%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:36.405602+00:00"
+    }
+  },
+  {
+    "osm_id": "way/561618152",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 1 Medan",
+    "npsn": "10210958",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210958",
+      "name": "UPT SMP NEGERI 1 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jln Bunga Asoka No 6 Medan",
+      "kelurahan": "Asam Kumbang",
+      "source_file": "bulk/register_dikdas_076010.html",
+      "sha256": "978748fc0b27edecd458ecc82eb110b314cde1950843ceda8db06b2118ac7b9d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076010/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.503759+00:00"
+    }
+  },
+  {
+    "osm_id": "way/564132676",
+    "geom": "Poligon",
+    "osm_name": "SMA St Ignatius",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/568366642",
+    "geom": "Poligon",
+    "osm_name": "SMK Negeri 9 Medan",
+    "npsn": "10210766",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210766",
+      "name": "SMKN 9 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "JL. PATRIOT NO. 20 A MEDAN",
+      "kelurahan": "Lalang",
+      "source_file": "bulk/register_dikmen_076011.html",
+      "sha256": "45ee061ffdeeddf713207aeaee44c59d60b977177d34183dd6e5f4bbc02bc5e8",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076011/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:34.876458+00:00"
+    }
+  },
+  {
+    "osm_id": "way/629308304",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 2 Medan",
+    "npsn": "10210853",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210853",
+      "name": "SMAN 2 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. KARANG SARI NO. 435",
+      "kelurahan": "Suka Damai",
+      "source_file": "bulk/register_dikmen_076008.html",
+      "sha256": "51fe8843591bcd9cc62dd2abb887d83118adc89b6872155e6b8d4e0e9cf87d50",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:34.151708+00:00"
+    }
+  },
+  {
+    "osm_id": "way/629309079",
+    "geom": "Poligon",
+    "osm_name": "Sekolah National Plus Cita Luhur",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629323695",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 10 Medan",
+    "npsn": "10210959",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210959",
+      "name": "UPT SMP NEGERI 10 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Letjend. Djamin Ginting Km 4,5 Medan",
+      "kelurahan": "Padang Bulan",
+      "source_file": "bulk/register_dikdas_076009.html",
+      "sha256": "fd31a61032c35a0eb0db90e6a59d92b4fd82028856465c09e2aa1ed4a5a57638",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076009/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.284826+00:00"
+    }
+  },
+  {
+    "osm_id": "way/629367555",
+    "geom": "Poligon",
+    "osm_name": "Northern Green School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629369015",
+    "geom": "Poligon",
+    "osm_name": "Nurul Fikri",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629369051",
+    "geom": "Poligon",
+    "osm_name": "Ganesha Operation Darat",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629369071",
+    "geom": "Poligon",
+    "osm_name": "Nanyang Zhi Hui School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629377832",
+    "geom": "Poligon",
+    "osm_name": "Prosus Inten Sei Batu Rata",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629377859",
+    "geom": "Poligon",
+    "osm_name": "Bimbel Talenta Victory Institute",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629377921",
+    "geom": "Poligon",
+    "osm_name": "One Science Institute OSCI",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629425860",
+    "geom": "Poligon",
+    "osm_name": "Batari School Serayu",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629458115",
+    "geom": "Poligon",
+    "osm_name": "Edu Lab Tasbih",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/629903980",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 6 Medan",
+    "npsn": "10210997",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210997",
+      "name": "UPT SMP NEGERI 6 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Bahagia No. 42 Medan",
+      "kelurahan": "Teladan Timur",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "way/629910199",
+    "geom": "Poligon",
+    "osm_name": "SMA Islam Plus Adzkia",
+    "npsn": "",
+    "rule": "Nama ambigu"
+  },
+  {
+    "osm_id": "way/629924320",
+    "geom": "Poligon",
+    "osm_name": "Zivanna Camp",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/630061492",
+    "geom": "Poligon",
+    "osm_name": "SD Islam Terpadu Yayasan Ummi Aida",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/630122834",
+    "geom": "Poligon",
+    "osm_name": "TK Petro",
+    "npsn": "69797353",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69797353",
+      "name": "TK SWASTA PETRO",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "Jl. BUBU PERJUANGAN NO.69 MEDAN",
+      "kelurahan": "Indra Kasih",
+      "source_file": "bulk/register_paud_076017%20%20.html",
+      "sha256": "1feef57be5bdc52feea599f0b995dd8a927a1f55fb3582183172c1dfcca53c4f",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076017%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:39.424085+00:00"
+    }
+  },
+  {
+    "osm_id": "way/630152919",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060856 Medan Perjuangan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/630231409",
+    "geom": "Poligon",
+    "osm_name": "Noble School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/630373631",
+    "geom": "Poligon",
+    "osm_name": "MDA Muhammadiyah 27 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/630373847",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Gadjah Mada",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/630732996",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Lentera Harapan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/630769384",
+    "geom": "Poligon",
+    "osm_name": "SD Hikmatul Fadhillah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/630800617",
+    "geom": "Poligon",
+    "osm_name": "Thomas Alva Edison School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/631132727",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 23 Medan",
+    "npsn": "10210942",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210942",
+      "name": "UPT SMP NEGERI 23 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Raya Medan Tenggara Ujung",
+      "kelurahan": "B I N J A I",
+      "source_file": "bulk/register_dikdas_076004.html",
+      "sha256": "fadcbfda473520bdb56b605c521cc3579cc9838b6209412b5f910a81a603b0cc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076004/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.752877+00:00"
+    }
+  },
+  {
+    "osm_id": "way/631141138",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Islam An - Nizam",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/631423921",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Muhammadiyah Cabang Tanjung Sari Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/631695778",
+    "geom": "Poligon",
+    "osm_name": "SD RK Budi Luhur",
+    "npsn": "10210516",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210516",
+      "name": "SDS RK.BUDI LUHUR",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jl. Pukat No. 79 Medan",
+      "kelurahan": "Tegal Sari Mandala I",
+      "source_file": "bulk/register_dikdas_076004.html",
+      "sha256": "fadcbfda473520bdb56b605c521cc3579cc9838b6209412b5f910a81a603b0cc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076004/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.752877+00:00"
+    }
+  },
+  {
+    "osm_id": "way/631696530",
+    "geom": "Poligon",
+    "osm_name": "SD HKBP Maranatha",
+    "npsn": "10210638",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210638",
+      "name": "SDS HKBP MARANATHA",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "JL. Pukat VII Gg. Gereja No.23 Kota Medan",
+      "kelurahan": "Bantan Timur",
+      "source_file": "bulk/register_dikdas_076017.html",
+      "sha256": "7a155fe7d0d4a73c0361a7f8329202114b76c1ad9ab0162444e12d7c1aac90e0",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076017/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.547226+00:00"
+    }
+  },
+  {
+    "osm_id": "way/631930469",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Parulian 3 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/632603621",
+    "geom": "Poligon",
+    "osm_name": "TK Jabal Rahmah Mulia",
+    "npsn": "69964982",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69964982",
+      "name": "TK SWASTA JABAL RAHMAH MULIA",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "Jl.Industri Ring Road No.91",
+      "kelurahan": "Sunggal",
+      "source_file": "bulk/register_paud_076011%20%20.html",
+      "sha256": "5054243ba3fb6cfa052824ad4b8639455bd2caa86116bec7917fff366473edde",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076011%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:38.206928+00:00"
+    }
+  },
+  {
+    "osm_id": "way/633353158",
+    "geom": "Poligon",
+    "osm_name": "Perguruan TK - SD - SMP Advent 2 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/633353840",
+    "geom": "Poligon",
+    "osm_name": "SMKN 8 Medan",
+    "npsn": "10210765",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210765",
+      "name": "SMKN 8 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "JL. DR. MANSYUR/JL SMTK MEDAN",
+      "kelurahan": "Padang Bulan Selayang I",
+      "source_file": "bulk/register_dikmen_076010.html",
+      "sha256": "b36765c9b0cc3288a7d3d0d6f245e1e776cc2b11d02aa18d521bc47d527ebf81",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076010/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:34.565772+00:00"
+    }
+  },
+  {
+    "osm_id": "way/633745592",
+    "geom": "Poligon",
+    "osm_name": "PG/TK - SD Galilea Hosana School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/633854679",
+    "geom": "Poligon",
+    "osm_name": "SDS HKBP Pendidikan",
+    "npsn": "10210635",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210635",
+      "name": "SDS HKBP PENDIDIKAN",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jl.ar Hakim Gg.pendidikan No.99",
+      "kelurahan": "B I N J A I",
+      "source_file": "bulk/register_dikdas_076004.html",
+      "sha256": "fadcbfda473520bdb56b605c521cc3579cc9838b6209412b5f910a81a603b0cc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076004/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.752877+00:00"
+    }
+  },
+  {
+    "osm_id": "way/634548445",
+    "geom": "Poligon",
+    "osm_name": "SLB Karya Murni",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/634549073",
+    "geom": "Poligon",
+    "osm_name": "SD Muhammadiyah 08",
+    "npsn": "10210571",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210571",
+      "name": "SDS MUHAMMADIYAH 08",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jl Bromo Gg Santun No 19",
+      "kelurahan": "Tegal Sari Iii",
+      "source_file": "bulk/register_dikdas_076005.html",
+      "sha256": "8d61645a66d17762e523fa83e4453580b9bb311d9dd5e12631b615b65c0f5a72",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076005/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.756408+00:00"
+    }
+  },
+  {
+    "osm_id": "way/635012264",
+    "geom": "Poligon",
+    "osm_name": "Pesantren Al Kautsar Al Akbar Kota Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/635012309",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Islam Amalia",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/635012487",
+    "geom": "Poligon",
+    "osm_name": "SMA Katolik Trisakti",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/635012488",
+    "geom": "Poligon",
+    "osm_name": "SD Swasta St. Antonius VI Medan",
+    "npsn": "10220705",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220705",
+      "name": "SD SWASTA ST. ANTONIUS VI",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jalan Raya Menteng Gg. Benteng",
+      "kelurahan": "B I N J A I",
+      "source_file": "bulk/register_dikdas_076004.html",
+      "sha256": "fadcbfda473520bdb56b605c521cc3579cc9838b6209412b5f910a81a603b0cc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076004/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.752877+00:00"
+    }
+  },
+  {
+    "osm_id": "way/635346953",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 14 Medan",
+    "npsn": "10210865",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210865",
+      "name": "SMAN 14 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. PELAJAR TIMUR UJUNG",
+      "kelurahan": "B I N J A I",
+      "source_file": "bulk/register_dikmen_076004.html",
+      "sha256": "fa27e5a08ec134c2f810f9711bebab028b2022e53012b5f45550aaf8b7ad1fea",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076004/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.369644+00:00"
+    }
+  },
+  {
+    "osm_id": "way/636008028",
+    "geom": "Poligon",
+    "osm_name": "SMPN 8 Medan",
+    "npsn": "10210984",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210984",
+      "name": "UPT SMP NEGERI 8 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "JALAN TURI NO 96 MEDAN",
+      "kelurahan": "Sudi Rejo I",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "way/636008449",
+    "geom": "Poligon",
+    "osm_name": "SD Gracia Sustain",
+    "npsn": "10220709",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220709",
+      "name": "SD SWASTA GRACIA SUSTAIN",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "JL. TURI NO. 139",
+      "kelurahan": "Teladan Timur",
+      "source_file": "bulk/register_dikdas_076006.html",
+      "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.824195+00:00"
+    }
+  },
+  {
+    "osm_id": "way/636327791",
+    "geom": "Poligon",
+    "osm_name": "SMKN 7 Medan",
+    "npsn": "10210978",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210978",
+      "name": "SMK NEGERI 7 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "JL. STM NO. 12 MEDAN",
+      "kelurahan": "Sitirejo Ii",
+      "source_file": "bulk/register_dikmen_076003.html",
+      "sha256": "c1aa5dd31639a990d12e2a2f5948b5d06cbcb8397cde621be234ed0e6e17b171",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076003/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.190165+00:00"
+    }
+  },
+  {
+    "osm_id": "way/636327795",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Sriwijaya",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636328377",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Wage Rudolf Supratman 2",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636350156",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 2 Medan",
+    "npsn": "10257849",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10257849",
+      "name": "UPT SMP NEGERI 2 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Brigjend. Katamso",
+      "kelurahan": "Kampung Baru",
+      "source_file": "bulk/register_dikdas_076007.html",
+      "sha256": "6063b20e42659dbcd68db60d22ec094602b3bb4787ddc8148ee9290492598fa9",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076007/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.167901+00:00"
+    }
+  },
+  {
+    "osm_id": "way/636439523",
+    "geom": "Poligon",
+    "osm_name": "STMIK Triguna Dharma",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636439899",
+    "geom": "Poligon",
+    "osm_name": "SMP HKBP Padang Bulan",
+    "npsn": "10210028",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210028",
+      "name": "SMP HKBP PADANG BULAN",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. Letjen Jamin Ginting Gg. Gereja No. 24",
+      "kelurahan": "Beringin",
+      "source_file": "bulk/register_dikdas_076010.html",
+      "sha256": "978748fc0b27edecd458ecc82eb110b314cde1950843ceda8db06b2118ac7b9d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076010/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.503759+00:00"
+    }
+  },
+  {
+    "osm_id": "way/636461191",
+    "geom": "Poligon",
+    "osm_name": "Prims Mandiri",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636532918",
+    "geom": "Poligon",
+    "osm_name": "PG / TK Pilar Kasih",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636542626",
+    "geom": "Poligon",
+    "osm_name": "SMK Telkom Sandhy Putra",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636710926",
+    "geom": "Poligon",
+    "osm_name": "SMK Swasta Imelda",
+    "npsn": "69727256",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69727256",
+      "name": "SMK SWASTA IMELDA MEDAN",
+      "form": "SMK",
+      "status": "SWASTA",
+      "address": "JL BILAL NO 52",
+      "kelurahan": "Pulo Brayan Darat I",
+      "source_file": "bulk/register_dikmen_076015.html",
+      "sha256": "89a7db9b70630f7469587bd9f337700652d90d936c18b42060146dd5e5ae6408",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076015/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.525654+00:00"
+    }
+  },
+  {
+    "osm_id": "way/636763910",
+    "geom": "Poligon",
+    "osm_name": "MIN Medan Barat",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636887172",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Kristen Methodist Indonesia Methodist 5",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636906397",
+    "geom": "Poligon",
+    "osm_name": "SMP SMA SMK Al-Fattah Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/636906874",
+    "geom": "Poligon",
+    "osm_name": "PAUD Hana Yovalin",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/637152976",
+    "geom": "Poligon",
+    "osm_name": "SMP Swasta Hosana",
+    "npsn": "10210025",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210025",
+      "name": "SMP SWASTA HOSANA",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "JL. METAL No. 7",
+      "kelurahan": "Tanjung Mulia",
+      "source_file": "bulk/register_dikdas_076018.html",
+      "sha256": "4a2e4ecb27b6721a8a25f32fb26a50226bb38756ae712859f3208aa564bf7027",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076018/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.566803+00:00"
+    }
+  },
+  {
+    "osm_id": "way/637239982",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Swasta TRI MURNI",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/637546042",
+    "geom": "Poligon",
+    "osm_name": "TK Ikal Bulog Sumut",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/637547129",
+    "geom": "Poligon",
+    "osm_name": "SMP Nasrani 3",
+    "npsn": "10210109",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210109",
+      "name": "SMP SWASTA NASRANI 3",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. Pengayoman No. 9",
+      "kelurahan": "Sei Agul",
+      "source_file": "bulk/register_dikdas_076014.html",
+      "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.158224+00:00"
+    }
+  },
+  {
+    "osm_id": "way/640824016",
+    "geom": "Poligon",
+    "osm_name": "SMA Islam Ulun Nuha Medan",
+    "npsn": "69758996",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69758996",
+      "name": "SMA Swasta Islam Ulun Nuha Medan",
+      "form": "SMA",
+      "status": "SWASTA",
+      "address": "Jl. Karya Darma 2 / Gg. Pipa II",
+      "kelurahan": "Pangkalan Masyhur",
+      "source_file": "bulk/register_dikmen_076002.html",
+      "sha256": "5e1f685f1afafc7a82569a61e26d07453faa4e8e2300fdf3a4449e1ad33a3da7",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076002/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.720710+00:00"
+    }
+  },
+  {
+    "osm_id": "way/648627726",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 4 Medan",
+    "npsn": "10210857",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210857",
+      "name": "SMAN 4 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. GELAS NO. 12",
+      "kelurahan": "Sei Putih Tengah",
+      "source_file": "bulk/register_dikmen_076013.html",
+      "sha256": "b08df22e75821e59f097f7a5e2f4e22c27bf41d91a0c3ccda36d89e745d33aac",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076013/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.232321+00:00"
+    }
+  },
+  {
+    "osm_id": "way/648628326",
+    "geom": "Poligon",
+    "osm_name": "Rainbow School of Joy",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/650634830",
+    "geom": "Poligon",
+    "osm_name": "Winfield School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/650698075",
+    "geom": "Poligon",
+    "osm_name": "SMK Negeri 6 Medan",
+    "npsn": "10210977",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210977",
+      "name": "SMK NEGERI 6 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "JL. JAMBI NO. 23 D MEDAN",
+      "kelurahan": "Pandau Hilir",
+      "source_file": "bulk/register_dikmen_076016.html",
+      "sha256": "ceb58062508fef2fbd2728afad90d8f88bf4902e8740f0256256b84055ced40d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076016/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.528084+00:00"
+    }
+  },
+  {
+    "osm_id": "way/650699054",
+    "geom": "Poligon",
+    "osm_name": "SMK Farmasi Apipsu",
+    "npsn": "10259243",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259243",
+      "name": "SMK SWASTA FARMASI APIPSU MEDAN",
+      "form": "SMK",
+      "status": "SWASTA",
+      "address": "JL. JAMBI NO. 59 MEDAN",
+      "kelurahan": "Pandau Hilir",
+      "source_file": "bulk/register_dikmen_076016.html",
+      "sha256": "ceb58062508fef2fbd2728afad90d8f88bf4902e8740f0256256b84055ced40d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076016/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.528084+00:00"
+    }
+  },
+  {
+    "osm_id": "way/650699662",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Husni Thamrin",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/650710958",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Guang Min Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/650841370",
+    "geom": "Poligon",
+    "osm_name": "Harford Institute",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/650851321",
+    "geom": "Poligon",
+    "osm_name": "SDN 060841 & 060842",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/650851482",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060848",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/651091809",
+    "geom": "Poligon",
+    "osm_name": "SMK Dharma Analitikan Medan Program Keahlian Kesehatan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/671002133",
+    "geom": "Poligon",
+    "osm_name": "SMK DWIWARNA",
+    "npsn": "10211090",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10211090",
+      "name": "SMKS DWIWARNA",
+      "form": "SMK",
+      "status": "SWASTA",
+      "address": "JL. GEDUNG ARCA NO. 52 MEDAN",
+      "kelurahan": "Teladan Barat",
+      "source_file": "bulk/register_dikmen_076006.html",
+      "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.742775+00:00"
+    },
+    "operator_comparison": "SWASTA"
+  },
+  {
+    "osm_id": "way/674862053",
+    "geom": "Poligon",
+    "osm_name": "Bangun Insan Mandiri School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/677820695",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Methodist Pelita Kasih",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/680498834",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/796429832",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Islam Al - Ulum",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/907707390",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/907707391",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 18",
+    "npsn": "10210967",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210967",
+      "name": "UPT SMP NEGERI 18 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jln. Kemuning Raya Perumnas Helvetia Medan",
+      "kelurahan": "Helvetia",
+      "source_file": "bulk/register_dikdas_076012.html",
+      "sha256": "775e54c234725228f7f6e0ffa54a2a5a07d660a416893b09b71cb3451e79492f",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076012/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.916715+00:00"
+    },
+    "operator_comparison": "NEGERI"
+  },
+  {
+    "osm_id": "way/907707392",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Methodist",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/907707393",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/907707394",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Dasar Negeri",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/907707395",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 12",
+    "npsn": "10210876",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210876",
+      "name": "SMAN 12 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. CEMPAKA NO. 75 MEDAN",
+      "kelurahan": "Helvetia Tengah",
+      "source_file": "bulk/register_dikmen_076012.html",
+      "sha256": "26bdc22a32073e1a661eb58eec5ec36e96ac9f15f5b3eca4b19d31e542d417b8",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076012/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.195764+00:00"
+    },
+    "operator_comparison": "NEGERI"
+  },
+  {
+    "osm_id": "way/959593027",
+    "geom": "Poligon",
+    "osm_name": "PG/TK-SD Kalam Kudus 1 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/959610146",
+    "geom": "Poligon",
+    "osm_name": "SMK Multi Karya",
+    "npsn": "10211094",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10211094",
+      "name": "SMKS MULTI KARYA",
+      "form": "SMK",
+      "status": "SWASTA",
+      "address": "JL. STM NO.10 MEDAN",
+      "kelurahan": "Sitirejo Ii",
+      "source_file": "bulk/register_dikmen_076003.html",
+      "sha256": "c1aa5dd31639a990d12e2a2f5948b5d06cbcb8397cde621be234ed0e6e17b171",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076003/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.190165+00:00"
+    }
+  },
+  {
+    "osm_id": "way/960630042",
+    "geom": "Poligon",
+    "osm_name": "TK Swasta Methodist 2",
+    "npsn": "10259693",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259693",
+      "name": "TK SWASTA METHODIST - 2",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "JL. M.H.THAMRIN NO 96",
+      "kelurahan": "Pusat Pasar",
+      "source_file": "bulk/register_paud_076006%20%20.html",
+      "sha256": "e4e60abc3fa633be445285aab3f28816c3bd80b9f20e7b8f49144dc300731c86",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076006%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:36.896357+00:00"
+    }
+  },
+  {
+    "osm_id": "way/960632624",
+    "geom": "Poligon",
+    "osm_name": "TK - SD - SMP - Perguruan Katolik Assisi",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/960662648",
+    "geom": "Poligon",
+    "osm_name": "SMP - SMA St. Thomas 3 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961445489",
+    "geom": "Poligon",
+    "osm_name": "Madrasah Tarbiyah Al Islamiyah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961445920",
+    "geom": "Poligon",
+    "osm_name": "SMP-SMA Santa Maria Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961445921",
+    "geom": "Poligon",
+    "osm_name": "TK Santo Yoseph Medan",
+    "npsn": "69919314",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69919314",
+      "name": "TK SWASTA SANTO YOSEPH MEDAN",
+      "form": "TK",
+      "status": "SWASTA",
+      "address": "Jl.Palang Merah No.15 Medan",
+      "kelurahan": "A U R",
+      "source_file": "bulk/register_paud_076007%20%20.html",
+      "sha256": "56aa218f3cebc1c4f84d5ed71a166df1b90e968180aef68dc5f14a1f1e9d225b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076007%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:37.373287+00:00"
+    }
+  },
+  {
+    "osm_id": "way/961461505",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Kartika Jaya Cabang I Bukit Barisan Kartika I - 1",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961484044",
+    "geom": "Poligon",
+    "osm_name": "Ganesha Operation Hayam Wuruk",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961484052",
+    "geom": "Poligon",
+    "osm_name": "Bimbel Medica Petisan Hulu",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961488327",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Kartini Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961512358",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Islam Cendekia",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961547066",
+    "geom": "Poligon",
+    "osm_name": "SD Santo Thomas 2",
+    "npsn": "10220721",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220721",
+      "name": "SD SWASTA SANTO THOMAS 2",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jln Jend Gatot Subroto Gang Harapan No 6",
+      "kelurahan": "Sei Sikambing C Ii",
+      "source_file": "bulk/register_dikdas_076012.html",
+      "sha256": "775e54c234725228f7f6e0ffa54a2a5a07d660a416893b09b71cb3451e79492f",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076012/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.916715+00:00"
+    }
+  },
+  {
+    "osm_id": "way/961555843",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 18 Medan",
+    "npsn": "10210852",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210852",
+      "name": "SMAN 18 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. WAHIDIN NO. 15 A",
+      "kelurahan": "Pandau Hulu I",
+      "source_file": "bulk/register_dikmen_076006.html",
+      "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.742775+00:00"
+    }
+  },
+  {
+    "osm_id": "way/961760121",
+    "geom": "Poligon",
+    "osm_name": "Global Prima National Plus School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961788807",
+    "geom": "Poligon",
+    "osm_name": "SD - SMP Muhammadiyah 01 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961831272",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Hang Kesturi",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961857236",
+    "geom": "Poligon",
+    "osm_name": "Super Kids",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/961860228",
+    "geom": "Poligon",
+    "osm_name": "SMK Telkom 2 Medan",
+    "npsn": "10259305",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259305",
+      "name": "SMK Telkom 2 Medan",
+      "form": "SMK",
+      "status": "SWASTA",
+      "address": "JL. HALAT NO. 68",
+      "kelurahan": "Kota Matsum Ii",
+      "source_file": "bulk/register_dikmen_076005.html",
+      "sha256": "71c7e5a86db10f8f26902d995381cc5aad271444ba4b187036a92e3106cef037",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076005/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:33.483704+00:00"
+    }
+  },
+  {
+    "osm_id": "way/961904112",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Budi Murni Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/962091261",
+    "geom": "Poligon",
+    "osm_name": "Picket Fence Preschool",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/962097304",
+    "geom": "Poligon",
+    "osm_name": "SMA Santo Thomas 1 Medan",
+    "npsn": "10210923",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210923",
+      "name": "SMA SWASTA SANTO THOMAS 1 MEDAN",
+      "form": "SMA",
+      "status": "SWASTA",
+      "address": "JL. LETJEN S. PARMAN NO. 109",
+      "kelurahan": "Petisah Tengah",
+      "source_file": "bulk/register_dikmen_076013.html",
+      "sha256": "b08df22e75821e59f097f7a5e2f4e22c27bf41d91a0c3ccda36d89e745d33aac",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076013/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.232321+00:00"
+    }
+  },
+  {
+    "osm_id": "way/962099844",
+    "geom": "Poligon",
+    "osm_name": "Kinderland Preschool",
+    "npsn": "69946438",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "69946438",
+      "name": "KINDERLAND PRESCHOOL",
+      "form": "SPK KB",
+      "status": "SWASTA",
+      "address": "Jl.Tumapel No.12",
+      "kelurahan": "Petisah Tengah",
+      "source_file": "bulk/register_paud_076013%20%20.html",
+      "sha256": "c876ddaed9c7e1c0d904b0317cee7693806915af916c523d60a7dae8a799bfaa",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076013%20%20/3?jalur=all&status=all",
+      "captured_at": "2026-12-03T04:47:38.618187+00:00"
+    }
+  },
+  {
+    "osm_id": "way/962103281",
+    "geom": "Poligon",
+    "osm_name": "SMPN 13 Medan",
+    "npsn": "10210962",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210962",
+      "name": "UPT SMP NEGERI 13 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Sampali No 47",
+      "kelurahan": "Pandau Hulu Ii",
+      "source_file": "bulk/register_dikdas_076005.html",
+      "sha256": "8d61645a66d17762e523fa83e4453580b9bb311d9dd5e12631b615b65c0f5a72",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076005/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:29.756408+00:00"
+    }
+  },
+  {
+    "osm_id": "way/963796865",
+    "geom": "Poligon",
+    "osm_name": "Bimbingan Belajar Quantum Creative",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/968045438",
+    "geom": "Poligon",
+    "osm_name": "Edulab",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/968045522",
+    "geom": "Poligon",
+    "osm_name": "Picket Fence Preschool Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/970842854",
+    "geom": "Poligon",
+    "osm_name": "SMK Negeri 12 Medan",
+    "npsn": "10258082",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10258082",
+      "name": "SMKN 12 MEDAN",
+      "form": "SMK",
+      "status": "NEGERI",
+      "address": "KHAIDIR NO. 8",
+      "kelurahan": "Nelayan Indah",
+      "source_file": "bulk/register_dikmen_076019.html",
+      "sha256": "51f03334f57399dc4d604083a9252dbd6ef42182385a1ec1dccb92900ab4e8bc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.937887+00:00"
+    }
+  },
+  {
+    "osm_id": "way/992103774",
+    "geom": "Poligon",
+    "osm_name": "SMA Kartika 1-2 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/992103787",
+    "geom": "Poligon",
+    "osm_name": "SMP Kartika 1-2 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/992353606",
+    "geom": "Poligon",
+    "osm_name": "SD - SMP - SMA - SMK Perguruan Ar Rahman",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/993596492",
+    "geom": "Poligon",
+    "osm_name": "Pineapple Premier School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/993806154",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Pendidikan Shafiyyatul Amaliyyah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/993807763",
+    "geom": "Poligon",
+    "osm_name": "SMP Al Musabbihin",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/993846922",
+    "geom": "Poligon",
+    "osm_name": "SMK Farmasi Pharmaca",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/995101770",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Medan Mulia",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/996202999",
+    "geom": "Poligon",
+    "osm_name": "TK - SD - MDTA Al-Washliyah 45",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/998413669",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060843",
+    "npsn": "10209987",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209987",
+      "name": "UPT SD NEGERI 060843",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Kl. Yos Sudarso P. Brayan Kota",
+      "kelurahan": "Pulo Brayan Kota",
+      "source_file": "bulk/register_dikdas_076014.html",
+      "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.158224+00:00"
+    }
+  },
+  {
+    "osm_id": "way/998417353",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 3 Medan",
+    "npsn": "10210856",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210856",
+      "name": "SMAN 3 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. BUDI KEMASYARAKATAN NO.3",
+      "kelurahan": "Pulo Brayan Kota",
+      "source_file": "bulk/register_dikmen_076014.html",
+      "sha256": "b50c059a926441524ebb5362ee893934ea11392c29f1feb60272df23a0695f5a",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.354310+00:00"
+    }
+  },
+  {
+    "osm_id": "way/998685843",
+    "geom": "Poligon",
+    "osm_name": "SMP-SMA Sutomo 1 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/998685844",
+    "geom": "Poligon",
+    "osm_name": "PG-TK-SD Sutomo 1 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1017047114",
+    "geom": "Poligon",
+    "osm_name": "SMP - SMA Kristen Kalam Kudus 1 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1026671819",
+    "geom": "Poligon",
+    "osm_name": "SMP Swasta Santo Thomas 1 Medan",
+    "npsn": "10211008",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10211008",
+      "name": "SMP SWASTA SANTO THOMAS 1 MEDAN",
+      "form": "SMP",
+      "status": "SWASTA",
+      "address": "Jl. Letjen S. Parman No. 109 Medan",
+      "kelurahan": "Petisah Tengah",
+      "source_file": "bulk/register_dikdas_076013.html",
+      "sha256": "35b4e03eb203e0f6b802753c61713e3df1096bf5f153987a838c078e55f067d9",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076013/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:30.934586+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1026904057",
+    "geom": "Poligon",
+    "osm_name": "SD Swasta Pertiwi",
+    "npsn": "10210646",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210646",
+      "name": "SDS PERTIWI",
+      "form": "SD",
+      "status": "SWASTA",
+      "address": "Jl. Budi Pembangunan No. 1",
+      "kelurahan": "Pulo Brayan Kota",
+      "source_file": "bulk/register_dikdas_076014.html",
+      "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.158224+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1026908973",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Sutomo 2",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1026977105",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 11 Medan",
+    "npsn": "10210960",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210960",
+      "name": "UPT SMP NEGERI 11 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl Budi Kemenangan No 24 Medan",
+      "kelurahan": "Pulo Brayan Kota",
+      "source_file": "bulk/register_dikdas_076014.html",
+      "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.158224+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1027026945",
+    "geom": "Poligon",
+    "osm_name": "Perguruan Kristen Methodist 2 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1027348562",
+    "geom": "Poligon",
+    "osm_name": "Pendidikan Kristen Methodist 8 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1029504979",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Dasar Negeri 060820 & 064030",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1032452198",
+    "geom": "Poligon",
+    "osm_name": "SMAN 7 Medan",
+    "npsn": "10210860",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210860",
+      "name": "SMAN 7 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. TIMOR NO. 36",
+      "kelurahan": "Gaharu",
+      "source_file": "bulk/register_dikmen_076015.html",
+      "sha256": "89a7db9b70630f7469587bd9f337700652d90d936c18b42060146dd5e5ae6408",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076015/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.525654+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1033458382",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Perguruan Raksana",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1040541158",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 45 Medan",
+    "npsn": "10210995",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210995",
+      "name": "UPT SMP NEGERI 45 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Jala Raya Griya Martubung",
+      "kelurahan": "B E S A R",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1040550840",
+    "geom": "Poligon",
+    "osm_name": "SMA Swasta Hangtuah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1040556927",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 25 Medan",
+    "npsn": "10210944",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210944",
+      "name": "UPT SMP NEGERI 25 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Rawe II No. 10",
+      "kelurahan": "Tangkahan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1040760659",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060799",
+    "npsn": "10209911",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209911",
+      "name": "UPT SD NEGERI 060799",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jln Jala Raya Blok X Griya Martubung",
+      "kelurahan": "B E S A R",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1040763492",
+    "geom": "Poligon",
+    "osm_name": "SMK Swasta Hangtuah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1040763494",
+    "geom": "Poligon",
+    "osm_name": "SMP Swasta Wahidin Sudirohusodo",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1040763495",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 5 Medan",
+    "npsn": "10210996",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210996",
+      "name": "UPT SMP NEGERI 5 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl. Stasiun Desa Besar",
+      "kelurahan": "Martubung",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1040763496",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 9 Medan",
+    "npsn": "10210862",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210862",
+      "name": "SMAN 9 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. SEI MATI LABUHAN",
+      "kelurahan": "Sei Mati",
+      "source_file": "bulk/register_dikmen_076019.html",
+      "sha256": "51f03334f57399dc4d604083a9252dbd6ef42182385a1ec1dccb92900ab4e8bc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.937887+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1040763497",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 19 Medan",
+    "npsn": "10210971",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210971",
+      "name": "SMAN 19 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "Jalan Seruwai",
+      "kelurahan": "Sei Mati",
+      "source_file": "bulk/register_dikmen_076019.html",
+      "sha256": "51f03334f57399dc4d604083a9252dbd6ef42182385a1ec1dccb92900ab4e8bc",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:35.937887+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1041989469",
+    "geom": "Poligon",
+    "osm_name": "SMA Swasta Wahidin Sudirohusodo",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1041991357",
+    "geom": "Poligon",
+    "osm_name": "MAN 4 Medan",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1041991358",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 068475",
+    "npsn": "10258529",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10258529",
+      "name": "UPT SD NEGERI 068475",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.Tuar Raya Blok IX Griya Martubung",
+      "kelurahan": "B E S A R",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1041991359",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Pendidikan Harvard SD - SMP - SMA - SMK",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1041991362",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Menengah Pertama Al - Washliyah - 30",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1042977177",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1044413640",
+    "geom": "Poligon",
+    "osm_name": "Yayasan Pendidikan Islam Ar Ridha",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1044417485",
+    "geom": "Poligon",
+    "osm_name": "",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1054146788",
+    "geom": "Poligon",
+    "osm_name": "SD Swasta Hangtuah",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1054990057",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Swasta Darussalam SD-SMP",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1054994360",
+    "geom": "Poligon",
+    "osm_name": "Sekolah Muhammadiyah TK-SD-SMP-SMK",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1211774858",
+    "geom": "Poligon",
+    "osm_name": "Hangtuah-1 Belawan Middle School",
+    "npsn": "",
+    "rule": "Tidak cocok"
+  },
+  {
+    "osm_id": "way/1257058768",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 1 Medan",
+    "npsn": "10210873",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210873",
+      "name": "SMAN 1 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "JL. TEUKU CIK DITIRO NO. 1 MEDAN",
+      "kelurahan": "Madras Hulu",
+      "source_file": "bulk/register_dikmen_076008.html",
+      "sha256": "51fe8843591bcd9cc62dd2abb887d83118adc89b6872155e6b8d4e0e9cf87d50",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:34.151708+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1454910249",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067777",
+    "npsn": "10220851",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220851",
+      "name": "UPT SD NEGERI 067777",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl Young Panah Hijau, Lor Sekolah Link 11",
+      "kelurahan": "Labuhan Deli",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455090761",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 39 Medan",
+    "npsn": "10210989",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210989",
+      "name": "UPT SMP NEGERI 39 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jln. Young Panah Hijau",
+      "kelurahan": "Labuhan Deli",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455347826",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060949",
+    "npsn": "10209819",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209819",
+      "name": "UPT SD NEGERI 060949",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Komando Laut Yos Sudarso Km. 17,5",
+      "kelurahan": "Pekan Labuhan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455383799",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060956",
+    "npsn": "10257969",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10257969",
+      "name": "UPT SD NEGERI 060956",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.bukit Barisan Pekan Labuhan",
+      "kelurahan": "Pekan Labuhan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455420550",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 066430",
+    "npsn": "10220837",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220837",
+      "name": "UPT SD NEGERI 066430",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL. TITI PAHLAWAN LING I",
+      "kelurahan": "Labuhan Deli",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455500804",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 068426",
+    "npsn": "10259350",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10259350",
+      "name": "UPT SD NEGERI 068426",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Chaidir No. 03",
+      "kelurahan": "Nelayan Indah",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455695601",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 065002",
+    "npsn": "10209841",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209841",
+      "name": "UPT SD NEGERI 065002",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.Chaidir",
+      "kelurahan": "Nelayan Indah",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455701764",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067265",
+    "npsn": "10210148",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210148",
+      "name": "UPT SD NEGERI 067265",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Batang Kilat",
+      "kelurahan": "Sei Mati",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455706842",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 066657",
+    "npsn": "10210175",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210175",
+      "name": "UPT SD NEGERI 066657",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Kampung Bahari Lk. X Griya Martubung",
+      "kelurahan": "B E S A R",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455725495",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 068474",
+    "npsn": "10220808",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220808",
+      "name": "UPT SD NEGERI 068474",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Tangguk Damai Blok III Griya Martubung",
+      "kelurahan": "B E S A R",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455767185",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060953",
+    "npsn": "10209831",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209831",
+      "name": "UPT SD NEGERI 060953",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Pancing IV",
+      "kelurahan": "B E S A R",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455904592",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060955",
+    "npsn": "10209829",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209829",
+      "name": "UPT SD NEGERI 060955",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Titi Pahlawan Pasar V Gang Pinang",
+      "kelurahan": "Paya Pasir",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455908674",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067262",
+    "npsn": "10220847",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220847",
+      "name": "UPT SD NEGERI 067262",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.TITI PAHLAWAN GG.PRINGGAN",
+      "kelurahan": "Paya Pasir",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455917833",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067773",
+    "npsn": "10220850",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220850",
+      "name": "UPT SD NEGERI 067773",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.Paluh Nibung",
+      "kelurahan": "Paya Pasir",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455923359",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 064006",
+    "npsn": "10209783",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209783",
+      "name": "UPT SD NEGERI 064006",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.Marelan Raya Pasar II Timur Kec.Medan Marelan",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455930330",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 064009",
+    "npsn": "10209793",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209793",
+      "name": "UPT SD NEGERI 064009",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.Kapt. Rahmad Buddin",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455936642",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 064998",
+    "npsn": "10220831",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220831",
+      "name": "UPT SD NEGERI 064998",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. AMD Lingkungan 22 Medan",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455953484",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 064999",
+    "npsn": "10220832",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220832",
+      "name": "UPT SD NEGERI 064999",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Marelan II Pasar IV",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455963763",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 066040",
+    "npsn": "10220836",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220836",
+      "name": "UPT SD NEGERI 066040",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Banyu Urip",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1455970064",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067260",
+    "npsn": "10220845",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220845",
+      "name": "UPT SD NEGERI 067260",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. M. Basir Kebun Bundar",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456025639",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067261",
+    "npsn": "10220846",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220846",
+      "name": "UPT SD NEGERI 067261",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Sehat Komplek Panggon Indah",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456173763",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 066435",
+    "npsn": "10257431",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10257431",
+      "name": "UPT SD NEGERI 066435",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Marelan IX Gg. Pendidikan",
+      "kelurahan": "Tanah Enam Ratus",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456176433",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067248",
+    "npsn": "10220841",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220841",
+      "name": "UPT SD NEGERI 067248",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.marelan Raya",
+      "kelurahan": "Tanah Enam Ratus",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456189871",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067249",
+    "npsn": "10220843",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220843",
+      "name": "UPT SD NEGERI 067249",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JLN. BAUT Lk. 2",
+      "kelurahan": "Tanah Enam Ratus",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456195610",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067256",
+    "npsn": "10220844",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220844",
+      "name": "UPT SD NEGERI 067256",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Paku Lingk. 7 T. 600",
+      "kelurahan": "Tanah Enam Ratus",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456264407",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 064996",
+    "npsn": "10209844",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209844",
+      "name": "UPT SD NEGERI 064996",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jalan Durung, Pasar 6, Kel.Terjun, Kec. Medan Marelan",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456413526",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 065000",
+    "npsn": "10220833",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220833",
+      "name": "UPT SD NEGERI 065000",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Kapten Rahmad Buddin Gg Jagung",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456434312",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 066658",
+    "npsn": "10220839",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220839",
+      "name": "UPT SD NEGERI 066658",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL. MARELAN V PASAR II BARAT GG.CERUT",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1456434313",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 065004",
+    "npsn": "10220834",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220834",
+      "name": "UPT SD NEGERI 065004",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.Marelan V Pasar II Barat",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1457088215",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067263",
+    "npsn": "10220848",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10220848",
+      "name": "UPT SD NEGERI 067263",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl.abd Sani Muthalib Gg Manggis",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1458698606",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 064005",
+    "npsn": "10209782",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209782",
+      "name": "UPT SD NEGERI 064005",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Rawe VII",
+      "kelurahan": "Tangkahan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1458934118",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067267",
+    "npsn": "10210146",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210146",
+      "name": "UPT SD NEGERI 067267",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "JL. RAWE X",
+      "kelurahan": "Tangkahan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1458945976",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 067692",
+    "npsn": "10210158",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210158",
+      "name": "UPT SD NEGERI 067692",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Jl. Rawe V Lingkungan VII Martubung",
+      "kelurahan": "Tangkahan",
+      "source_file": "bulk/register_dikdas_076019.html",
+      "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:31.773780+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1459999116",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 20 Medan",
+    "npsn": "10210956",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210956",
+      "name": "UPT SMP NEGERI 20 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jln. Kapten Rahmad Buddin Link. 14",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1460004798",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 32 Medan",
+    "npsn": "10210952",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210952",
+      "name": "UPT SMP NEGERI 32 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "JL. MARELAN V NO. 123",
+      "kelurahan": "Rengas Pulau",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1460051194",
+    "geom": "Poligon",
+    "osm_name": "SMP Negeri 38 Medan",
+    "npsn": "10210988",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210988",
+      "name": "UPT SMP NEGERI 38 MEDAN",
+      "form": "SMP",
+      "status": "NEGERI",
+      "address": "Jl.Marelan VII No.99",
+      "kelurahan": "T E R J U N",
+      "source_file": "bulk/register_dikdas_076020.html",
+      "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.106523+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1586845930",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 065009 Medan",
+    "npsn": "10209847",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209847",
+      "name": "UPT SD NEGERI 065009",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Lorong 2 Veteran",
+      "kelurahan": "Bagan Deli",
+      "source_file": "bulk/register_dikdas_076021.html",
+      "sha256": "52c643fbc69742a14697fe145e9da666bc8fddf663223c8796b0487f82e32bbe",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076021/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.307659+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1586845932",
+    "geom": "Poligon",
+    "osm_name": "SD Negeri 060970 Medan",
+    "npsn": "10209787",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10209787",
+      "name": "UPT SD NEGERI 060970",
+      "form": "SD",
+      "status": "NEGERI",
+      "address": "Bagan Deli",
+      "kelurahan": "Bagan Deli",
+      "source_file": "bulk/register_dikdas_076021.html",
+      "sha256": "52c643fbc69742a14697fe145e9da666bc8fddf663223c8796b0487f82e32bbe",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076021/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:32.307659+00:00"
+    }
+  },
+  {
+    "osm_id": "way/1586845939",
+    "geom": "Poligon",
+    "osm_name": "SMA Negeri 20 Medan",
+    "npsn": "10210854",
+    "rule": "Nama unik setelah normalisasi",
+    "registry": {
+      "npsn": "10210854",
+      "name": "SMAN 20 MEDAN",
+      "form": "SMA",
+      "status": "NEGERI",
+      "address": "Jalan Besar Bagan Deli",
+      "kelurahan": "Bagan Deli",
+      "source_file": "bulk/register_dikmen_076021.html",
+      "sha256": "df6e652960ea3d397f42b8451361c50e888fff7bf5d186b0592e528445499d16",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076021/3?jalur=jf&status=all",
+      "captured_at": "2026-12-03T04:47:36.249132+00:00"
+    }
+  }
+]

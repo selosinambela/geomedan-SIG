@@ -1,0 +1,19 @@
+﻿osm_id,osm_name,rth_id,rth_class,overlap_m2,fraction_of_osm,decision
+relation/7148314,Taman Ahmad Yani,1020,Jalur Hijau,2.898,0.000186,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+relation/7148314,Taman Ahmad Yani,221,Taman Kota,13402.395,0.861284,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/28896327,Lapangan Merdeka,455,Taman Kota,47401.75,0.980095,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/265390915,Taman Teladan,321,Taman Kecamatan,872.584,0.043364,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/265390915,Taman Teladan,306,Taman Kota,16670.323,0.82846,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/288138764,Kebun Binatang Medan,1050,Rimba Kota,200250.08,0.939953,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/288138764,Kebun Binatang Medan,581,Rimba Kota,985.304,0.004625,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/326373072,,602,Taman Kelurahan,1210.699,0.777339,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/337026960,Lapangan Gajah Mada,603,Taman Kecamatan,5487.404,0.77891,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/674893888,,1020,Jalur Hijau,172.049,0.11608,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/674893888,,929,Taman Kelurahan,697.757,0.470772,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/1040558133,Taman Maharani,1020,Jalur Hijau,45.287,0.006782,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/1040558133,Taman Maharani,1040,Kawasan Perlindungan Setempat,1398.288,0.209406,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/1044794048,,1020,Jalur Hijau,506.527,0.433854,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/1054988235,,1020,Jalur Hijau,137.07,0.466903,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/1057832145,Katamso Land,683,Taman Kecamatan,749.831,0.029137,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/1330877388,TAMAN RUSA USU,414,Taman Kota,5373.841,0.911118,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries
+way/1446646603,Taman Kompleks Perumahan Pegawai Pemdasu,844,Taman Kelurahan,1835.474,0.7879,Candidate only: RTH categories may describe planning designation; overlap does not establish current use or matching boundaries

@@ -1,0 +1,5765 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6980651,
+              3.5657193
+            ],
+            [
+              98.6987677,
+              3.5656856
+            ],
+            [
+              98.698729,
+              3.5649903
+            ],
+            [
+              98.6980237,
+              3.565026
+            ],
+            [
+              98.6980651,
+              3.5657193
+            ]
+          ],
+          [
+            [
+              98.6981261,
+              3.565526
+            ],
+            [
+              98.6982701,
+              3.565517
+            ],
+            [
+              98.6982769,
+              3.5656024
+            ],
+            [
+              98.6985718,
+              3.5655844
+            ],
+            [
+              98.6985493,
+              3.5652384
+            ],
+            [
+              98.6986056,
+              3.5652339
+            ],
+            [
+              98.6986011,
+              3.5651126
+            ],
+            [
+              98.6981103,
+              3.5651373
+            ],
+            [
+              98.6981261,
+              3.565526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "relation/3822013",
+        "osm_name": "SMAN 5 Medan",
+        "npsn": "10210858",
+        "name": "SMAN 5 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. PELAJAR NO. 17",
+        "kelurahan": "Teladan Timur",
+        "source_file": "bulk/register_dikmen_076006.html",
+        "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:33.742775+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6698159,
+              3.5779866
+            ],
+            [
+              98.6697526,
+              3.5779885
+            ],
+            [
+              98.6697558,
+              3.5780925
+            ],
+            [
+              98.6703245,
+              3.5780751
+            ],
+            [
+              98.6703108,
+              3.577629
+            ],
+            [
+              98.6698053,
+              3.5776445
+            ],
+            [
+              98.6698159,
+              3.5779866
+            ]
+          ],
+          [
+            [
+              98.6699151,
+              3.5777539
+            ],
+            [
+              98.6701931,
+              3.5777454
+            ],
+            [
+              98.6701948,
+              3.5778
+            ],
+            [
+              98.6701423,
+              3.5778015
+            ],
+            [
+              98.6701412,
+              3.5777624
+            ],
+            [
+              98.6700448,
+              3.5777652
+            ],
+            [
+              98.6700495,
+              3.5779252
+            ],
+            [
+              98.6701459,
+              3.5779223
+            ],
+            [
+              98.6701452,
+              3.5779007
+            ],
+            [
+              98.6701979,
+              3.5778992
+            ],
+            [
+              98.6702002,
+              3.5779749
+            ],
+            [
+              98.6699222,
+              3.5779834
+            ],
+            [
+              98.6699151,
+              3.5777539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "relation/12909740",
+        "osm_name": "SMK Negeri 10 Medan",
+        "npsn": "10211074",
+        "name": "SMKN 10 MEDAN",
+        "form": "SMK",
+        "status": "NEGERI",
+        "address": "JL. TEUKU CIK DITIRO NO. 57 MEDAN",
+        "kelurahan": "Madras Hulu",
+        "source_file": "bulk/register_dikmen_076008.html",
+        "sha256": "51fe8843591bcd9cc62dd2abb887d83118adc89b6872155e6b8d4e0e9cf87d50",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:34.151708+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6936352,
+              3.5634264
+            ],
+            [
+              98.6937449,
+              3.5634291
+            ],
+            [
+              98.6937557,
+              3.5629934
+            ],
+            [
+              98.6936459,
+              3.5629907
+            ],
+            [
+              98.6936352,
+              3.5634264
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/267138158",
+        "osm_name": "SD Negeri 060820",
+        "npsn": "10209983",
+        "name": "UPT SD NEGERI 060820",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. H. BAHRUM DJAMIL SH. NO. 1C",
+        "kelurahan": "Teladan Barat",
+        "source_file": "bulk/register_dikdas_076006.html",
+        "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.824195+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6931954,
+              3.570043
+            ],
+            [
+              98.693394,
+              3.5700397
+            ],
+            [
+              98.6933954,
+              3.570128
+            ],
+            [
+              98.6932612,
+              3.5701302
+            ],
+            [
+              98.6932606,
+              3.5700962
+            ],
+            [
+              98.6931963,
+              3.5700973
+            ],
+            [
+              98.6931954,
+              3.570043
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/288595702",
+        "osm_name": "TK Amanah",
+        "npsn": "10259692",
+        "name": "TK SWASTA AMANAH",
+        "form": "TK",
+        "status": "SWASTA",
+        "address": "JL. PIMPONG NO 23 MEDAN",
+        "kelurahan": "Pasar Merah Barat",
+        "source_file": "bulk/register_paud_076006%20%20.html",
+        "sha256": "e4e60abc3fa633be445285aab3f28816c3bd80b9f20e7b8f49144dc300731c86",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076006%20%20/3?jalur=all&status=all",
+        "captured_at": "2026-12-03T04:47:36.896357+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6577046,
+              3.5761564
+            ],
+            [
+              98.6576875,
+              3.5756113
+            ],
+            [
+              98.6579221,
+              3.5756039
+            ],
+            [
+              98.6579248,
+              3.5756894
+            ],
+            [
+              98.6577884,
+              3.5756937
+            ],
+            [
+              98.6577997,
+              3.5760548
+            ],
+            [
+              98.6579485,
+              3.5760502
+            ],
+            [
+              98.6579516,
+              3.5761487
+            ],
+            [
+              98.6577046,
+              3.5761564
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/288718141",
+        "osm_name": "SD Negeri Percobaan",
+        "npsn": "10220823",
+        "name": "UPT SD NEGERI PERCOBAAN",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Sei Petani No. 19 Medan",
+        "kelurahan": "Merdeka",
+        "source_file": "bulk/register_dikdas_076009.html",
+        "sha256": "fd31a61032c35a0eb0db90e6a59d92b4fd82028856465c09e2aa1ed4a5a57638",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076009/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.284826+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6809148,
+              3.5302697
+            ],
+            [
+              98.6809143,
+              3.5299988
+            ],
+            [
+              98.6809116,
+              3.5299988
+            ],
+            [
+              98.6809116,
+              3.5299956
+            ],
+            [
+              98.6804449,
+              3.5299986
+            ],
+            [
+              98.6804455,
+              3.5301115
+            ],
+            [
+              98.6808159,
+              3.5301095
+            ],
+            [
+              98.680817,
+              3.5302994
+            ],
+            [
+              98.6808257,
+              3.5302994
+            ],
+            [
+              98.6808265,
+              3.530454
+            ],
+            [
+              98.6809223,
+              3.5304535
+            ],
+            [
+              98.6809213,
+              3.5302696
+            ],
+            [
+              98.6809148,
+              3.5302697
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/288743660",
+        "osm_name": "SMP 26",
+        "npsn": "10210810",
+        "name": "UPT SMP NEGERI 26 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Pulau Sicanang Belawan",
+        "kelurahan": "Belawan Pulau Sicanang",
+        "source_file": "bulk/register_dikdas_076021.html",
+        "sha256": "52c643fbc69742a14697fe145e9da666bc8fddf663223c8796b0487f82e32bbe",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076021/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.307659+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7043444,
+              3.5702517
+            ],
+            [
+              98.7042593,
+              3.5702519
+            ],
+            [
+              98.70426,
+              3.5704644
+            ],
+            [
+              98.7042732,
+              3.5704639
+            ],
+            [
+              98.704345,
+              3.570463
+            ],
+            [
+              98.7043444,
+              3.5702517
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/292971990",
+        "osm_name": "SMP Diana",
+        "npsn": "10210073",
+        "name": "SMPS DIANA",
+        "form": "SMP",
+        "status": "SWASTA",
+        "address": "Jl. Ar. Hakim Gg. Pendidikan",
+        "kelurahan": "Pasar Merah Timur",
+        "source_file": "bulk/register_dikdas_076005.html",
+        "sha256": "8d61645a66d17762e523fa83e4453580b9bb311d9dd5e12631b615b65c0f5a72",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076005/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.756408+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6642363,
+              3.5809476
+            ],
+            [
+              98.6642291,
+              3.5804227
+            ],
+            [
+              98.6644214,
+              3.5804201
+            ],
+            [
+              98.6644238,
+              3.5805951
+            ],
+            [
+              98.6643898,
+              3.5805956
+            ],
+            [
+              98.6643912,
+              3.5806932
+            ],
+            [
+              98.6643257,
+              3.5806941
+            ],
+            [
+              98.6643281,
+              3.5808653
+            ],
+            [
+              98.6643593,
+              3.5808649
+            ],
+            [
+              98.6643604,
+              3.5809459
+            ],
+            [
+              98.6642363,
+              3.5809476
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/474275507",
+        "osm_name": "SD Swasta Santo Thomas 5",
+        "npsn": "10210507",
+        "name": "SD SWASTA SANTO THOMAS 5",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "JL. MATARAM NO. 18",
+        "kelurahan": "Petisah Hulu",
+        "source_file": "bulk/register_dikdas_076009.html",
+        "sha256": "fd31a61032c35a0eb0db90e6a59d92b4fd82028856465c09e2aa1ed4a5a57638",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076009/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.284826+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6785511,
+              3.7328927
+            ],
+            [
+              98.6785079,
+              3.7320119
+            ],
+            [
+              98.678986,
+              3.731978
+            ],
+            [
+              98.6791221,
+              3.7319586
+            ],
+            [
+              98.6793613,
+              3.7319106
+            ],
+            [
+              98.6793883,
+              3.7319417
+            ],
+            [
+              98.6793974,
+              3.7319514
+            ],
+            [
+              98.6794034,
+              3.7319806
+            ],
+            [
+              98.6794376,
+              3.7320395
+            ],
+            [
+              98.6801031,
+              3.7319479
+            ],
+            [
+              98.6801735,
+              3.7325574
+            ],
+            [
+              98.6796609,
+              3.7326804
+            ],
+            [
+              98.6796297,
+              3.7326879
+            ],
+            [
+              98.6792063,
+              3.7327813
+            ],
+            [
+              98.6791615,
+              3.7327879
+            ],
+            [
+              98.6791134,
+              3.732795
+            ],
+            [
+              98.6786508,
+              3.7328616
+            ],
+            [
+              98.678651,
+              3.732892
+            ],
+            [
+              98.6785511,
+              3.7328927
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/505277804",
+        "osm_name": "SMK Negeri 13 Medan",
+        "npsn": "69728769",
+        "name": "SMK NEGERI 13 MEDAN",
+        "form": "SMK",
+        "status": "NEGERI",
+        "address": "JL. SERUWAI No 257",
+        "kelurahan": "Sei Mati",
+        "source_file": "bulk/register_dikmen_076019.html",
+        "sha256": "51f03334f57399dc4d604083a9252dbd6ef42182385a1ec1dccb92900ab4e8bc",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.937887+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6455282,
+              3.589598
+            ],
+            [
+              98.6459238,
+              3.5895818
+            ],
+            [
+              98.6459139,
+              3.5893417
+            ],
+            [
+              98.6455184,
+              3.5893579
+            ],
+            [
+              98.6455282,
+              3.589598
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/540587985",
+        "osm_name": "SMA Panca Budi",
+        "npsn": "10210931",
+        "name": "SMA SWASTA PANCA BUDI MEDAN",
+        "form": "SMA",
+        "status": "SWASTA",
+        "address": "JL. JEND. GATOT SUBROTO KM. 4,5",
+        "kelurahan": "Simpang Tanjung",
+        "source_file": "bulk/register_dikmen_076011.html",
+        "sha256": "45ee061ffdeeddf713207aeaee44c59d60b977177d34183dd6e5f4bbc02bc5e8",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076011/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:34.876458+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6288843,
+              3.5256077
+            ],
+            [
+              98.6290564,
+              3.5252234
+            ],
+            [
+              98.6291441,
+              3.5252625
+            ],
+            [
+              98.6291007,
+              3.5253593
+            ],
+            [
+              98.62905,
+              3.5254726
+            ],
+            [
+              98.628972,
+              3.5256468
+            ],
+            [
+              98.6288843,
+              3.5256077
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/560413653",
+        "osm_name": "Bharlind School",
+        "npsn": "69797381",
+        "name": "BHARLIND SCHOOL",
+        "form": "TK",
+        "status": "SWASTA",
+        "address": "LETJEN JAMIN GINTING KM 10,5 NO.21 A",
+        "kelurahan": "Simpang Selayang",
+        "source_file": "bulk/register_paud_076001%20%20.html",
+        "sha256": "72fbc3828da4a8ac50c3a6de4d4ce22f03293672b8e8a13a705081fb3b523f4f",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076001%20%20/3?jalur=all&status=all",
+        "captured_at": "2026-12-03T04:47:36.405602+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6188193,
+              3.5643858
+            ],
+            [
+              98.618815,
+              3.5642841
+            ],
+            [
+              98.6184208,
+              3.564301
+            ],
+            [
+              98.6184036,
+              3.5638986
+            ],
+            [
+              98.619052,
+              3.5638709
+            ],
+            [
+              98.6190714,
+              3.5643237
+            ],
+            [
+              98.6192083,
+              3.5643179
+            ],
+            [
+              98.6191836,
+              3.5637413
+            ],
+            [
+              98.6187727,
+              3.5637589
+            ],
+            [
+              98.6187712,
+              3.5637231
+            ],
+            [
+              98.6187028,
+              3.563726
+            ],
+            [
+              98.6187051,
+              3.5637788
+            ],
+            [
+              98.6183197,
+              3.5637953
+            ],
+            [
+              98.6183459,
+              3.5644061
+            ],
+            [
+              98.6188193,
+              3.5643858
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/561618152",
+        "osm_name": "SMP Negeri 1 Medan",
+        "npsn": "10210958",
+        "name": "UPT SMP NEGERI 1 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jln Bunga Asoka No 6 Medan",
+        "kelurahan": "Asam Kumbang",
+        "source_file": "bulk/register_dikdas_076010.html",
+        "sha256": "978748fc0b27edecd458ecc82eb110b314cde1950843ceda8db06b2118ac7b9d",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076010/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.503759+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6211777,
+              3.5898906
+            ],
+            [
+              98.6210801,
+              3.5898897
+            ],
+            [
+              98.6210833,
+              3.5895263
+            ],
+            [
+              98.6207192,
+              3.5895231
+            ],
+            [
+              98.62072,
+              3.589433
+            ],
+            [
+              98.6211817,
+              3.5894371
+            ],
+            [
+              98.6211777,
+              3.5898906
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/568366642",
+        "osm_name": "SMK Negeri 9 Medan",
+        "npsn": "10210766",
+        "name": "SMKN 9 MEDAN",
+        "form": "SMK",
+        "status": "NEGERI",
+        "address": "JL. PATRIOT NO. 20 A MEDAN",
+        "kelurahan": "Lalang",
+        "source_file": "bulk/register_dikmen_076011.html",
+        "sha256": "45ee061ffdeeddf713207aeaee44c59d60b977177d34183dd6e5f4bbc02bc5e8",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076011/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:34.876458+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6819699,
+              3.5458597
+            ],
+            [
+              98.6819213,
+              3.5462434
+            ],
+            [
+              98.6819994,
+              3.5462532
+            ],
+            [
+              98.6820356,
+              3.5459673
+            ],
+            [
+              98.6823183,
+              3.5460029
+            ],
+            [
+              98.6823307,
+              3.5459052
+            ],
+            [
+              98.6819699,
+              3.5458597
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/629308304",
+        "osm_name": "SMA Negeri 2 Medan",
+        "npsn": "10210853",
+        "name": "SMAN 2 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. KARANG SARI NO. 435",
+        "kelurahan": "Suka Damai",
+        "source_file": "bulk/register_dikmen_076008.html",
+        "sha256": "51fe8843591bcd9cc62dd2abb887d83118adc89b6872155e6b8d4e0e9cf87d50",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:34.151708+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6637484,
+              3.5613251
+            ],
+            [
+              98.6637624,
+              3.561388
+            ],
+            [
+              98.6639006,
+              3.5613572
+            ],
+            [
+              98.6638865,
+              3.5612943
+            ],
+            [
+              98.6637484,
+              3.5613251
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/629323695",
+        "osm_name": "SMP Negeri 10 Medan",
+        "npsn": "10210959",
+        "name": "UPT SMP NEGERI 10 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl. Letjend. Djamin Ginting Km 4,5 Medan",
+        "kelurahan": "Padang Bulan",
+        "source_file": "bulk/register_dikdas_076009.html",
+        "sha256": "fd31a61032c35a0eb0db90e6a59d92b4fd82028856465c09e2aa1ed4a5a57638",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076009/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.284826+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.702065,
+              3.5656043
+            ],
+            [
+              98.7021556,
+              3.5656043
+            ],
+            [
+              98.7021556,
+              3.5653874
+            ],
+            [
+              98.702065,
+              3.5653874
+            ],
+            [
+              98.702065,
+              3.5656043
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/629903980",
+        "osm_name": "SMP Negeri 6 Medan",
+        "npsn": "10210997",
+        "name": "UPT SMP NEGERI 6 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl. Bahagia No. 42 Medan",
+        "kelurahan": "Teladan Timur",
+        "source_file": "bulk/register_dikdas_076006.html",
+        "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.824195+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.698886,
+              3.6038413
+            ],
+            [
+              98.6988852,
+              3.6040485
+            ],
+            [
+              98.698951,
+              3.6040488
+            ],
+            [
+              98.6989518,
+              3.6038416
+            ],
+            [
+              98.698886,
+              3.6038413
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/630122834",
+        "osm_name": "TK Petro",
+        "npsn": "69797353",
+        "name": "TK SWASTA PETRO",
+        "form": "TK",
+        "status": "SWASTA",
+        "address": "Jl. BUBU PERJUANGAN NO.69 MEDAN",
+        "kelurahan": "Indra Kasih",
+        "source_file": "bulk/register_paud_076017%20%20.html",
+        "sha256": "1feef57be5bdc52feea599f0b995dd8a927a1f55fb3582183172c1dfcca53c4f",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076017%20%20/3?jalur=all&status=all",
+        "captured_at": "2026-12-03T04:47:39.424085+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.72017,
+              3.5703627
+            ],
+            [
+              98.7202611,
+              3.5703604
+            ],
+            [
+              98.7202471,
+              3.5698015
+            ],
+            [
+              98.7201559,
+              3.5698038
+            ],
+            [
+              98.72017,
+              3.5703627
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/631132727",
+        "osm_name": "SMP Negeri 23 Medan",
+        "npsn": "10210942",
+        "name": "UPT SMP NEGERI 23 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl. Raya Medan Tenggara Ujung",
+        "kelurahan": "B I N J A I",
+        "source_file": "bulk/register_dikdas_076004.html",
+        "sha256": "fadcbfda473520bdb56b605c521cc3579cc9838b6209412b5f910a81a603b0cc",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076004/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.752877+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7105984,
+              3.5864393
+            ],
+            [
+              98.711147,
+              3.5864359
+            ],
+            [
+              98.7111465,
+              3.5863468
+            ],
+            [
+              98.7105009,
+              3.5863509
+            ],
+            [
+              98.7105026,
+              3.5866159
+            ],
+            [
+              98.7105995,
+              3.5866153
+            ],
+            [
+              98.7105984,
+              3.5864393
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/631695778",
+        "osm_name": "SD RK Budi Luhur",
+        "npsn": "10210516",
+        "name": "SDS RK.BUDI LUHUR",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "Jl. Pukat No. 79 Medan",
+        "kelurahan": "Tegal Sari Mandala I",
+        "source_file": "bulk/register_dikdas_076004.html",
+        "sha256": "fadcbfda473520bdb56b605c521cc3579cc9838b6209412b5f910a81a603b0cc",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076004/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.752877+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7090978,
+              3.5898417
+            ],
+            [
+              98.7093107,
+              3.5898423
+            ],
+            [
+              98.709311,
+              3.5897212
+            ],
+            [
+              98.7090982,
+              3.5897205
+            ],
+            [
+              98.7090978,
+              3.5898417
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/631696530",
+        "osm_name": "SD HKBP Maranatha",
+        "npsn": "10210638",
+        "name": "SDS HKBP MARANATHA",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "JL. Pukat VII Gg. Gereja No.23 Kota Medan",
+        "kelurahan": "Bantan Timur",
+        "source_file": "bulk/register_dikdas_076017.html",
+        "sha256": "7a155fe7d0d4a73c0361a7f8329202114b76c1ad9ab0162444e12d7c1aac90e0",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076017/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.547226+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6258481,
+              3.5729031
+            ],
+            [
+              98.6259738,
+              3.5728966
+            ],
+            [
+              98.6259648,
+              3.5727238
+            ],
+            [
+              98.6258391,
+              3.5727303
+            ],
+            [
+              98.6258481,
+              3.5729031
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/632603621",
+        "osm_name": "TK Jabal Rahmah Mulia",
+        "npsn": "69964982",
+        "name": "TK SWASTA JABAL RAHMAH MULIA",
+        "form": "TK",
+        "status": "SWASTA",
+        "address": "Jl.Industri Ring Road No.91",
+        "kelurahan": "Sunggal",
+        "source_file": "bulk/register_paud_076011%20%20.html",
+        "sha256": "5054243ba3fb6cfa052824ad4b8639455bd2caa86116bec7917fff366473edde",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076011%20%20/3?jalur=all&status=all",
+        "captured_at": "2026-12-03T04:47:38.206928+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6463368,
+              3.5661852
+            ],
+            [
+              98.6463368,
+              3.5663927
+            ],
+            [
+              98.6466198,
+              3.5663927
+            ],
+            [
+              98.6466198,
+              3.5661852
+            ],
+            [
+              98.6463368,
+              3.5661852
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/633353840",
+        "osm_name": "SMKN 8 Medan",
+        "npsn": "10210765",
+        "name": "SMKN 8 MEDAN",
+        "form": "SMK",
+        "status": "NEGERI",
+        "address": "JL. DR. MANSYUR/JL SMTK MEDAN",
+        "kelurahan": "Padang Bulan Selayang I",
+        "source_file": "bulk/register_dikmen_076010.html",
+        "sha256": "b36765c9b0cc3288a7d3d0d6f245e1e776cc2b11d02aa18d521bc47d527ebf81",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076010/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:34.565772+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7071961,
+              3.5695335
+            ],
+            [
+              98.7071932,
+              3.5698677
+            ],
+            [
+              98.7073181,
+              3.5698687
+            ],
+            [
+              98.7073211,
+              3.5695345
+            ],
+            [
+              98.7071961,
+              3.5695335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/633854679",
+        "osm_name": "SDS HKBP Pendidikan",
+        "npsn": "10210635",
+        "name": "SDS HKBP PENDIDIKAN",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "Jl.ar Hakim Gg.pendidikan No.99",
+        "kelurahan": "B I N J A I",
+        "source_file": "bulk/register_dikdas_076004.html",
+        "sha256": "fadcbfda473520bdb56b605c521cc3579cc9838b6209412b5f910a81a603b0cc",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076004/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.752877+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7082469,
+              3.5767244
+            ],
+            [
+              98.7081012,
+              3.5767288
+            ],
+            [
+              98.7081034,
+              3.5767988
+            ],
+            [
+              98.7083322,
+              3.5767917
+            ],
+            [
+              98.708332,
+              3.5767868
+            ],
+            [
+              98.708339,
+              3.5767866
+            ],
+            [
+              98.7083307,
+              3.5765177
+            ],
+            [
+              98.7082406,
+              3.5765205
+            ],
+            [
+              98.7082469,
+              3.5767244
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/634549073",
+        "osm_name": "SD Muhammadiyah 08",
+        "npsn": "10210571",
+        "name": "SDS MUHAMMADIYAH 08",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "Jl Bromo Gg Santun No 19",
+        "kelurahan": "Tegal Sari Iii",
+        "source_file": "bulk/register_dikdas_076005.html",
+        "sha256": "8d61645a66d17762e523fa83e4453580b9bb311d9dd5e12631b615b65c0f5a72",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076005/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.756408+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.72078,
+              3.566717
+            ],
+            [
+              98.7207916,
+              3.5668765
+            ],
+            [
+              98.7208988,
+              3.5668688
+            ],
+            [
+              98.7208801,
+              3.5666122
+            ],
+            [
+              98.7202947,
+              3.5666403
+            ],
+            [
+              98.7202981,
+              3.5667345
+            ],
+            [
+              98.72078,
+              3.566717
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/635012488",
+        "osm_name": "SD Swasta St. Antonius VI Medan",
+        "npsn": "10220705",
+        "name": "SD SWASTA ST. ANTONIUS VI",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "Jalan Raya Menteng Gg. Benteng",
+        "kelurahan": "B I N J A I",
+        "source_file": "bulk/register_dikdas_076004.html",
+        "sha256": "fadcbfda473520bdb56b605c521cc3579cc9838b6209412b5f910a81a603b0cc",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076004/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.752877+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7176748,
+              3.5613825
+            ],
+            [
+              98.7178088,
+              3.5615727
+            ],
+            [
+              98.7179035,
+              3.5615063
+            ],
+            [
+              98.7176808,
+              3.5611904
+            ],
+            [
+              98.7175862,
+              3.5612568
+            ],
+            [
+              98.7176266,
+              3.5613141
+            ],
+            [
+              98.7175978,
+              3.5613343
+            ],
+            [
+              98.717646,
+              3.5614027
+            ],
+            [
+              98.7176748,
+              3.5613825
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/635346953",
+        "osm_name": "SMA Negeri 14 Medan",
+        "npsn": "10210865",
+        "name": "SMAN 14 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. PELAJAR TIMUR UJUNG",
+        "kelurahan": "B I N J A I",
+        "source_file": "bulk/register_dikmen_076004.html",
+        "sha256": "fa27e5a08ec134c2f810f9711bebab028b2022e53012b5f45550aaf8b7ad1fea",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076004/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:33.369644+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7015053,
+              3.5625308
+            ],
+            [
+              98.7014059,
+              3.5625314
+            ],
+            [
+              98.7014064,
+              3.5626407
+            ],
+            [
+              98.7013281,
+              3.5626411
+            ],
+            [
+              98.7013287,
+              3.5627484
+            ],
+            [
+              98.7015065,
+              3.5627474
+            ],
+            [
+              98.7015053,
+              3.5625308
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/636008028",
+        "osm_name": "SMPN 8 Medan",
+        "npsn": "10210984",
+        "name": "UPT SMP NEGERI 8 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "JALAN TURI NO 96 MEDAN",
+        "kelurahan": "Sudi Rejo I",
+        "source_file": "bulk/register_dikdas_076006.html",
+        "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.824195+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7033411,
+              3.5629761
+            ],
+            [
+              98.7033404,
+              3.5631722
+            ],
+            [
+              98.7034041,
+              3.5631724
+            ],
+            [
+              98.7034048,
+              3.5629763
+            ],
+            [
+              98.7033411,
+              3.5629761
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/636008449",
+        "osm_name": "SD Gracia Sustain",
+        "npsn": "10220709",
+        "name": "SD SWASTA GRACIA SUSTAIN",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "JL. TURI NO. 139",
+        "kelurahan": "Teladan Timur",
+        "source_file": "bulk/register_dikdas_076006.html",
+        "sha256": "15ecd4b0e77ee65fcffc3d7bf1c4b197b8ec97c72a8152f38270b46231c24a14",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076006/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.824195+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6910801,
+              3.5496505
+            ],
+            [
+              98.6910793,
+              3.5497403
+            ],
+            [
+              98.6915454,
+              3.5497442
+            ],
+            [
+              98.6915468,
+              3.5498191
+            ],
+            [
+              98.6916212,
+              3.5498178
+            ],
+            [
+              98.6916199,
+              3.5497448
+            ],
+            [
+              98.6916372,
+              3.549745
+            ],
+            [
+              98.691638,
+              3.5496551
+            ],
+            [
+              98.6910801,
+              3.5496505
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/636327791",
+        "osm_name": "SMKN 7 Medan",
+        "npsn": "10210978",
+        "name": "SMK NEGERI 7 MEDAN",
+        "form": "SMK",
+        "status": "NEGERI",
+        "address": "JL. STM NO. 12 MEDAN",
+        "kelurahan": "Sitirejo Ii",
+        "source_file": "bulk/register_dikmen_076003.html",
+        "sha256": "c1aa5dd31639a990d12e2a2f5948b5d06cbcb8397cde621be234ed0e6e17b171",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076003/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:33.190165+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.688209,
+              3.5550035
+            ],
+            [
+              98.6873183,
+              3.555022
+            ],
+            [
+              98.6873203,
+              3.55512
+            ],
+            [
+              98.688353,
+              3.5550986
+            ],
+            [
+              98.6883509,
+              3.5550005
+            ],
+            [
+              98.6883444,
+              3.5550007
+            ],
+            [
+              98.6883423,
+              3.5548931
+            ],
+            [
+              98.6882069,
+              3.5548958
+            ],
+            [
+              98.688209,
+              3.5550035
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/636350156",
+        "osm_name": "SMP Negeri 2 Medan",
+        "npsn": "10257849",
+        "name": "UPT SMP NEGERI 2 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl. Brigjend. Katamso",
+        "kelurahan": "Kampung Baru",
+        "source_file": "bulk/register_dikdas_076007.html",
+        "sha256": "6063b20e42659dbcd68db60d22ec094602b3bb4787ddc8148ee9290492598fa9",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076007/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.167901+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6580976,
+              3.5434959
+            ],
+            [
+              98.6581816,
+              3.5434875
+            ],
+            [
+              98.6581628,
+              3.5433001
+            ],
+            [
+              98.6580788,
+              3.5433085
+            ],
+            [
+              98.6580976,
+              3.5434959
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/636439899",
+        "osm_name": "SMP HKBP Padang Bulan",
+        "npsn": "10210028",
+        "name": "SMP HKBP PADANG BULAN",
+        "form": "SMP",
+        "status": "SWASTA",
+        "address": "Jl. Letjen Jamin Ginting Gg. Gereja No. 24",
+        "kelurahan": "Beringin",
+        "source_file": "bulk/register_dikdas_076010.html",
+        "sha256": "978748fc0b27edecd458ecc82eb110b314cde1950843ceda8db06b2118ac7b9d",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076010/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.503759+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6765653,
+              3.622188
+            ],
+            [
+              98.6765579,
+              3.6223733
+            ],
+            [
+              98.6766554,
+              3.6223772
+            ],
+            [
+              98.6766628,
+              3.6221918
+            ],
+            [
+              98.6765653,
+              3.622188
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/636710926",
+        "osm_name": "SMK Swasta Imelda",
+        "npsn": "69727256",
+        "name": "SMK SWASTA IMELDA MEDAN",
+        "form": "SMK",
+        "status": "SWASTA",
+        "address": "JL BILAL NO 52",
+        "kelurahan": "Pulo Brayan Darat I",
+        "source_file": "bulk/register_dikmen_076015.html",
+        "sha256": "89a7db9b70630f7469587bd9f337700652d90d936c18b42060146dd5e5ae6408",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076015/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.525654+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6834163,
+              3.640416
+            ],
+            [
+              98.6834392,
+              3.6408893
+            ],
+            [
+              98.6835504,
+              3.640884
+            ],
+            [
+              98.6835275,
+              3.6404107
+            ],
+            [
+              98.6834163,
+              3.640416
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/637152976",
+        "osm_name": "SMP Swasta Hosana",
+        "npsn": "10210025",
+        "name": "SMP SWASTA HOSANA",
+        "form": "SMP",
+        "status": "SWASTA",
+        "address": "JL. METAL No. 7",
+        "kelurahan": "Tanjung Mulia",
+        "source_file": "bulk/register_dikdas_076018.html",
+        "sha256": "4a2e4ecb27b6721a8a25f32fb26a50226bb38756ae712859f3208aa564bf7027",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076018/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.566803+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6514739,
+              3.6023536
+            ],
+            [
+              98.6515597,
+              3.6023469
+            ],
+            [
+              98.6515335,
+              3.6020123
+            ],
+            [
+              98.6514477,
+              3.602019
+            ],
+            [
+              98.6514739,
+              3.6023536
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/637547129",
+        "osm_name": "SMP Nasrani 3",
+        "npsn": "10210109",
+        "name": "SMP SWASTA NASRANI 3",
+        "form": "SMP",
+        "status": "SWASTA",
+        "address": "Jl. Pengayoman No. 9",
+        "kelurahan": "Sei Agul",
+        "source_file": "bulk/register_dikdas_076014.html",
+        "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.158224+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6761658,
+              3.5281682
+            ],
+            [
+              98.676309,
+              3.5281583
+            ],
+            [
+              98.6762974,
+              3.5279924
+            ],
+            [
+              98.6762145,
+              3.5279982
+            ],
+            [
+              98.676221,
+              3.5280906
+            ],
+            [
+              98.6761607,
+              3.5280947
+            ],
+            [
+              98.6761658,
+              3.5281682
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/640824016",
+        "osm_name": "SMA Islam Ulun Nuha Medan",
+        "npsn": "69758996",
+        "name": "SMA Swasta Islam Ulun Nuha Medan",
+        "form": "SMA",
+        "status": "SWASTA",
+        "address": "Jl. Karya Darma 2 / Gg. Pipa II",
+        "kelurahan": "Pangkalan Masyhur",
+        "source_file": "bulk/register_dikmen_076002.html",
+        "sha256": "5e1f685f1afafc7a82569a61e26d07453faa4e8e2300fdf3a4449e1ad33a3da7",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076002/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.720710+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.655009,
+              3.5971477
+            ],
+            [
+              98.6550124,
+              3.5972412
+            ],
+            [
+              98.6552491,
+              3.5972327
+            ],
+            [
+              98.6552457,
+              3.5971392
+            ],
+            [
+              98.655009,
+              3.5971477
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/648627726",
+        "osm_name": "SMA Negeri 4 Medan",
+        "npsn": "10210857",
+        "name": "SMAN 4 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. GELAS NO. 12",
+        "kelurahan": "Sei Putih Tengah",
+        "source_file": "bulk/register_dikmen_076013.html",
+        "sha256": "b08df22e75821e59f097f7a5e2f4e22c27bf41d91a0c3ccda36d89e745d33aac",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076013/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.232321+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6905821,
+              3.5924265
+            ],
+            [
+              98.6905128,
+              3.592397
+            ],
+            [
+              98.6904725,
+              3.5924912
+            ],
+            [
+              98.6908185,
+              3.5926384
+            ],
+            [
+              98.6908588,
+              3.5925442
+            ],
+            [
+              98.6906726,
+              3.592465
+            ],
+            [
+              98.6908079,
+              3.5921602
+            ],
+            [
+              98.690718,
+              3.5921204
+            ],
+            [
+              98.6905821,
+              3.5924265
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/650698075",
+        "osm_name": "SMK Negeri 6 Medan",
+        "npsn": "10210977",
+        "name": "SMK NEGERI 6 MEDAN",
+        "form": "SMK",
+        "status": "NEGERI",
+        "address": "JL. JAMBI NO. 23 D MEDAN",
+        "kelurahan": "Pandau Hilir",
+        "source_file": "bulk/register_dikmen_076016.html",
+        "sha256": "ceb58062508fef2fbd2728afad90d8f88bf4902e8740f0256256b84055ced40d",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076016/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.528084+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6909549,
+              3.5917976
+            ],
+            [
+              98.6911277,
+              3.5918661
+            ],
+            [
+              98.6911547,
+              3.5917982
+            ],
+            [
+              98.6908342,
+              3.591671
+            ],
+            [
+              98.6908071,
+              3.5917389
+            ],
+            [
+              98.6908671,
+              3.5917627
+            ],
+            [
+              98.6907287,
+              3.5920977
+            ],
+            [
+              98.690816,
+              3.5921336
+            ],
+            [
+              98.6909549,
+              3.5917976
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/650699054",
+        "osm_name": "SMK Farmasi Apipsu",
+        "npsn": "10259243",
+        "name": "SMK SWASTA FARMASI APIPSU MEDAN",
+        "form": "SMK",
+        "status": "SWASTA",
+        "address": "JL. JAMBI NO. 59 MEDAN",
+        "kelurahan": "Pandau Hilir",
+        "source_file": "bulk/register_dikmen_076016.html",
+        "sha256": "ceb58062508fef2fbd2728afad90d8f88bf4902e8740f0256256b84055ced40d",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076016/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.528084+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6968106,
+              3.5675803
+            ],
+            [
+              98.6968132,
+              3.5675803
+            ],
+            [
+              98.6968112,
+              3.5673217
+            ],
+            [
+              98.6968025,
+              3.5671895
+            ],
+            [
+              98.6967798,
+              3.5671895
+            ],
+            [
+              98.6967739,
+              3.5672405
+            ],
+            [
+              98.6966904,
+              3.5672414
+            ],
+            [
+              98.696692,
+              3.5675116
+            ],
+            [
+              98.6959469,
+              3.5675116
+            ],
+            [
+              98.6959469,
+              3.5676321
+            ],
+            [
+              98.6968106,
+              3.5676321
+            ],
+            [
+              98.6968106,
+              3.5675803
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/671002133",
+        "osm_name": "SMK DWIWARNA",
+        "npsn": "10211090",
+        "name": "SMKS DWIWARNA",
+        "form": "SMK",
+        "status": "SWASTA",
+        "address": "JL. GEDUNG ARCA NO. 52 MEDAN",
+        "kelurahan": "Teladan Barat",
+        "source_file": "bulk/register_dikmen_076006.html",
+        "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:33.742775+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6323839,
+              3.6121344
+            ],
+            [
+              98.6332772,
+              3.6121017
+            ],
+            [
+              98.6332521,
+              3.6111924
+            ],
+            [
+              98.6323353,
+              3.6112134
+            ],
+            [
+              98.6323344,
+              3.6117312
+            ],
+            [
+              98.632412,
+              3.6117312
+            ],
+            [
+              98.6324167,
+              3.6119718
+            ],
+            [
+              98.6323789,
+              3.6119825
+            ],
+            [
+              98.6323839,
+              3.6121344
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/907707391",
+        "osm_name": "SMP Negeri 18",
+        "npsn": "10210967",
+        "name": "UPT SMP NEGERI 18 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jln. Kemuning Raya Perumnas Helvetia Medan",
+        "kelurahan": "Helvetia",
+        "source_file": "bulk/register_dikdas_076012.html",
+        "sha256": "775e54c234725228f7f6e0ffa54a2a5a07d660a416893b09b71cb3451e79492f",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076012/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.916715+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6406296,
+              3.6127521
+            ],
+            [
+              98.6407296,
+              3.6127532
+            ],
+            [
+              98.6407296,
+              3.6128149
+            ],
+            [
+              98.6414574,
+              3.6127912
+            ],
+            [
+              98.6414267,
+              3.6118707
+            ],
+            [
+              98.6406044,
+              3.611913
+            ],
+            [
+              98.6406296,
+              3.6127521
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/907707395",
+        "osm_name": "SMA Negeri 12",
+        "npsn": "10210876",
+        "name": "SMAN 12 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. CEMPAKA NO. 75 MEDAN",
+        "kelurahan": "Helvetia Tengah",
+        "source_file": "bulk/register_dikmen_076012.html",
+        "sha256": "26bdc22a32073e1a661eb58eec5ec36e96ac9f15f5b3eca4b19d31e542d417b8",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076012/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.195764+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6916793,
+              3.552049
+            ],
+            [
+              98.6916803,
+              3.5521217
+            ],
+            [
+              98.6917879,
+              3.5521202
+            ],
+            [
+              98.6917848,
+              3.5519005
+            ],
+            [
+              98.6916723,
+              3.5519021
+            ],
+            [
+              98.6916731,
+              3.5519576
+            ],
+            [
+              98.691589,
+              3.5519588
+            ],
+            [
+              98.6915903,
+              3.5520502
+            ],
+            [
+              98.6916793,
+              3.552049
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/959610146",
+        "osm_name": "SMK Multi Karya",
+        "npsn": "10211094",
+        "name": "SMKS MULTI KARYA",
+        "form": "SMK",
+        "status": "SWASTA",
+        "address": "JL. STM NO.10 MEDAN",
+        "kelurahan": "Sitirejo Ii",
+        "source_file": "bulk/register_dikmen_076003.html",
+        "sha256": "c1aa5dd31639a990d12e2a2f5948b5d06cbcb8397cde621be234ed0e6e17b171",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076003/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:33.190165+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6897255,
+              3.5896208
+            ],
+            [
+              98.68988,
+              3.5896527
+            ],
+            [
+              98.6899066,
+              3.5895244
+            ],
+            [
+              98.6897522,
+              3.5894925
+            ],
+            [
+              98.6897255,
+              3.5896208
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/960630042",
+        "osm_name": "TK Swasta Methodist 2",
+        "npsn": "10259693",
+        "name": "TK SWASTA METHODIST - 2",
+        "form": "TK",
+        "status": "SWASTA",
+        "address": "JL. M.H.THAMRIN NO 96",
+        "kelurahan": "Pusat Pasar",
+        "source_file": "bulk/register_paud_076006%20%20.html",
+        "sha256": "e4e60abc3fa633be445285aab3f28816c3bd80b9f20e7b8f49144dc300731c86",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076006%20%20/3?jalur=all&status=all",
+        "captured_at": "2026-12-03T04:47:36.896357+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6818694,
+              3.5851503
+            ],
+            [
+              98.6819219,
+              3.585066
+            ],
+            [
+              98.6816376,
+              3.5848893
+            ],
+            [
+              98.681585,
+              3.5849736
+            ],
+            [
+              98.6818694,
+              3.5851503
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/961445921",
+        "osm_name": "TK Santo Yoseph Medan",
+        "npsn": "69919314",
+        "name": "TK SWASTA SANTO YOSEPH MEDAN",
+        "form": "TK",
+        "status": "SWASTA",
+        "address": "Jl.Palang Merah No.15 Medan",
+        "kelurahan": "A U R",
+        "source_file": "bulk/register_paud_076007%20%20.html",
+        "sha256": "56aa218f3cebc1c4f84d5ed71a166df1b90e968180aef68dc5f14a1f1e9d225b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076007%20%20/3?jalur=all&status=all",
+        "captured_at": "2026-12-03T04:47:37.373287+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6413212,
+              3.5924552
+            ],
+            [
+              98.6412331,
+              3.5924603
+            ],
+            [
+              98.6412031,
+              3.5924621
+            ],
+            [
+              98.6411827,
+              3.5921141
+            ],
+            [
+              98.6413009,
+              3.5921072
+            ],
+            [
+              98.6413212,
+              3.5924552
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/961547066",
+        "osm_name": "SD Santo Thomas 2",
+        "npsn": "10220721",
+        "name": "SD SWASTA SANTO THOMAS 2",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "Jln Jend Gatot Subroto Gang Harapan No 6",
+        "kelurahan": "Sei Sikambing C Ii",
+        "source_file": "bulk/register_dikdas_076012.html",
+        "sha256": "775e54c234725228f7f6e0ffa54a2a5a07d660a416893b09b71cb3451e79492f",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076012/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.916715+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6933468,
+              3.5877355
+            ],
+            [
+              98.6934803,
+              3.5877514
+            ],
+            [
+              98.6934927,
+              3.587648
+            ],
+            [
+              98.6933835,
+              3.5876351
+            ],
+            [
+              98.6933796,
+              3.5876682
+            ],
+            [
+              98.6933552,
+              3.5876653
+            ],
+            [
+              98.6933468,
+              3.5877355
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/961555843",
+        "osm_name": "SMA Negeri 18 Medan",
+        "npsn": "10210852",
+        "name": "SMAN 18 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. WAHIDIN NO. 15 A",
+        "kelurahan": "Pandau Hulu I",
+        "source_file": "bulk/register_dikmen_076006.html",
+        "sha256": "39c1262cc835d8ddb46703b1fc173e0a4e141f8d536dae01c069a42c457d5d8d",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:33.742775+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6991773,
+              3.5729749
+            ],
+            [
+              98.6993354,
+              3.572969
+            ],
+            [
+              98.6993168,
+              3.5724672
+            ],
+            [
+              98.6991586,
+              3.572473
+            ],
+            [
+              98.6991773,
+              3.5729749
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/961860228",
+        "osm_name": "SMK Telkom 2 Medan",
+        "npsn": "10259305",
+        "name": "SMK Telkom 2 Medan",
+        "form": "SMK",
+        "status": "SWASTA",
+        "address": "JL. HALAT NO. 68",
+        "kelurahan": "Kota Matsum Ii",
+        "source_file": "bulk/register_dikmen_076005.html",
+        "sha256": "71c7e5a86db10f8f26902d995381cc5aad271444ba4b187036a92e3106cef037",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076005/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:33.483704+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6681407,
+              3.5888341
+            ],
+            [
+              98.6683009,
+              3.5889908
+            ],
+            [
+              98.6685388,
+              3.5887406
+            ],
+            [
+              98.6683799,
+              3.5885964
+            ],
+            [
+              98.6681407,
+              3.5888341
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/962097304",
+        "osm_name": "SMA Santo Thomas 1 Medan",
+        "npsn": "10210923",
+        "name": "SMA SWASTA SANTO THOMAS 1 MEDAN",
+        "form": "SMA",
+        "status": "SWASTA",
+        "address": "JL. LETJEN S. PARMAN NO. 109",
+        "kelurahan": "Petisah Tengah",
+        "source_file": "bulk/register_dikmen_076013.html",
+        "sha256": "b08df22e75821e59f097f7a5e2f4e22c27bf41d91a0c3ccda36d89e745d33aac",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076013/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.232321+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6706573,
+              3.5865253
+            ],
+            [
+              98.6706577,
+              3.5865483
+            ],
+            [
+              98.6708707,
+              3.5865439
+            ],
+            [
+              98.6708658,
+              3.5863027
+            ],
+            [
+              98.6705725,
+              3.5863086
+            ],
+            [
+              98.670577,
+              3.5865269
+            ],
+            [
+              98.6706573,
+              3.5865253
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/962099844",
+        "osm_name": "Kinderland Preschool",
+        "npsn": "69946438",
+        "name": "KINDERLAND PRESCHOOL",
+        "form": "SPK KB",
+        "status": "SWASTA",
+        "address": "Jl.Tumapel No.12",
+        "kelurahan": "Petisah Tengah",
+        "source_file": "bulk/register_paud_076013%20%20.html",
+        "sha256": "c876ddaed9c7e1c0d904b0317cee7693806915af916c523d60a7dae8a799bfaa",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076013%20%20/3?jalur=all&status=all",
+        "captured_at": "2026-12-03T04:47:38.618187+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6983542,
+              3.5893799
+            ],
+            [
+              98.6983521,
+              3.5892864
+            ],
+            [
+              98.6981131,
+              3.5892917
+            ],
+            [
+              98.6981152,
+              3.5893852
+            ],
+            [
+              98.6983542,
+              3.5893799
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/962103281",
+        "osm_name": "SMPN 13 Medan",
+        "npsn": "10210962",
+        "name": "UPT SMP NEGERI 13 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl. Sampali No 47",
+        "kelurahan": "Pandau Hulu Ii",
+        "source_file": "bulk/register_dikdas_076005.html",
+        "sha256": "8d61645a66d17762e523fa83e4453580b9bb311d9dd5e12631b615b65c0f5a72",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076005/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:29.756408+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6944683,
+              3.7532307
+            ],
+            [
+              98.6947725,
+              3.7534273
+            ],
+            [
+              98.6949582,
+              3.7536013
+            ],
+            [
+              98.6953534,
+              3.7540396
+            ],
+            [
+              98.6955419,
+              3.7539275
+            ],
+            [
+              98.6956948,
+              3.7539503
+            ],
+            [
+              98.6959017,
+              3.75305
+            ],
+            [
+              98.6950591,
+              3.7529171
+            ],
+            [
+              98.6948392,
+              3.7529506
+            ],
+            [
+              98.6947064,
+              3.7530309
+            ],
+            [
+              98.6944683,
+              3.7532307
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/970842854",
+        "osm_name": "SMK Negeri 12 Medan",
+        "npsn": "10258082",
+        "name": "SMKN 12 MEDAN",
+        "form": "SMK",
+        "status": "NEGERI",
+        "address": "KHAIDIR NO. 8",
+        "kelurahan": "Nelayan Indah",
+        "source_file": "bulk/register_dikmen_076019.html",
+        "sha256": "51f03334f57399dc4d604083a9252dbd6ef42182385a1ec1dccb92900ab4e8bc",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.937887+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6706309,
+              3.6204322
+            ],
+            [
+              98.670706,
+              3.6206089
+            ],
+            [
+              98.67047,
+              3.6211603
+            ],
+            [
+              98.6703144,
+              3.6211496
+            ],
+            [
+              98.6702876,
+              3.6209408
+            ],
+            [
+              98.6702232,
+              3.6206089
+            ],
+            [
+              98.6706309,
+              3.6204322
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/998413669",
+        "osm_name": "SD Negeri 060843",
+        "npsn": "10209987",
+        "name": "UPT SD NEGERI 060843",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Kl. Yos Sudarso P. Brayan Kota",
+        "kelurahan": "Pulo Brayan Kota",
+        "source_file": "bulk/register_dikdas_076014.html",
+        "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.158224+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6715147,
+              3.6212661
+            ],
+            [
+              98.6716864,
+              3.6205326
+            ],
+            [
+              98.672601,
+              3.6207842
+            ],
+            [
+              98.6724728,
+              3.6212578
+            ],
+            [
+              98.6724987,
+              3.6212641
+            ],
+            [
+              98.6724508,
+              3.6214668
+            ],
+            [
+              98.6715147,
+              3.6212661
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/998417353",
+        "osm_name": "SMA Negeri 3 Medan",
+        "npsn": "10210856",
+        "name": "SMAN 3 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. BUDI KEMASYARAKATAN NO.3",
+        "kelurahan": "Pulo Brayan Kota",
+        "source_file": "bulk/register_dikmen_076014.html",
+        "sha256": "b50c059a926441524ebb5362ee893934ea11392c29f1feb60272df23a0695f5a",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076014/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.354310+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6680783,
+              3.5888716
+            ],
+            [
+              98.6683787,
+              3.5885665
+            ],
+            [
+              98.6685155,
+              3.5884192
+            ],
+            [
+              98.6686362,
+              3.5883041
+            ],
+            [
+              98.6689929,
+              3.5886146
+            ],
+            [
+              98.6692048,
+              3.5887753
+            ],
+            [
+              98.669524,
+              3.5891554
+            ],
+            [
+              98.6689097,
+              3.5897229
+            ],
+            [
+              98.6680783,
+              3.5888716
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1026671819",
+        "osm_name": "SMP Swasta Santo Thomas 1 Medan",
+        "npsn": "10211008",
+        "name": "SMP SWASTA SANTO THOMAS 1 MEDAN",
+        "form": "SMP",
+        "status": "SWASTA",
+        "address": "Jl. Letjen S. Parman No. 109 Medan",
+        "kelurahan": "Petisah Tengah",
+        "source_file": "bulk/register_dikdas_076013.html",
+        "sha256": "35b4e03eb203e0f6b802753c61713e3df1096bf5f153987a838c078e55f067d9",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076013/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:30.934586+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.670403,
+              3.623841
+            ],
+            [
+              98.6708724,
+              3.6227623
+            ],
+            [
+              98.6713552,
+              3.6229416
+            ],
+            [
+              98.6708939,
+              3.6240017
+            ],
+            [
+              98.670403,
+              3.623841
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1026904057",
+        "osm_name": "SD Swasta Pertiwi",
+        "npsn": "10210646",
+        "name": "SDS PERTIWI",
+        "form": "SD",
+        "status": "SWASTA",
+        "address": "Jl. Budi Pembangunan No. 1",
+        "kelurahan": "Pulo Brayan Kota",
+        "source_file": "bulk/register_dikdas_076014.html",
+        "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.158224+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6710569,
+              3.6241164
+            ],
+            [
+              98.6709791,
+              3.624356
+            ],
+            [
+              98.6709687,
+              3.6244264
+            ],
+            [
+              98.6708329,
+              3.6253464
+            ],
+            [
+              98.6715276,
+              3.6253718
+            ],
+            [
+              98.6715598,
+              3.6250158
+            ],
+            [
+              98.6717033,
+              3.6243145
+            ],
+            [
+              98.6710569,
+              3.6241164
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1026977105",
+        "osm_name": "SMP Negeri 11 Medan",
+        "npsn": "10210960",
+        "name": "UPT SMP NEGERI 11 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl Budi Kemenangan No 24 Medan",
+        "kelurahan": "Pulo Brayan Kota",
+        "source_file": "bulk/register_dikdas_076014.html",
+        "sha256": "22456d26cabd0a85483ac16153aee69623d95b4402f72ae922b433f4bc885bb3",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076014/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.158224+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6789195,
+              3.6009318
+            ],
+            [
+              98.678924,
+              3.600919
+            ],
+            [
+              98.6788226,
+              3.6008837
+            ],
+            [
+              98.6786699,
+              3.601321
+            ],
+            [
+              98.6787713,
+              3.6013562
+            ],
+            [
+              98.678878,
+              3.6010506
+            ],
+            [
+              98.6789195,
+              3.6009318
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1032452198",
+        "osm_name": "SMAN 7 Medan",
+        "npsn": "10210860",
+        "name": "SMAN 7 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. TIMOR NO. 36",
+        "kelurahan": "Gaharu",
+        "source_file": "bulk/register_dikmen_076015.html",
+        "sha256": "89a7db9b70630f7469587bd9f337700652d90d936c18b42060146dd5e5ae6408",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076015/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.525654+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6861299,
+              3.6944258
+            ],
+            [
+              98.6867243,
+              3.6940304
+            ],
+            [
+              98.687147,
+              3.6946194
+            ],
+            [
+              98.6867976,
+              3.6948541
+            ],
+            [
+              98.6867103,
+              3.6947919
+            ],
+            [
+              98.686607,
+              3.6947634
+            ],
+            [
+              98.6865001,
+              3.6947719
+            ],
+            [
+              98.6864026,
+              3.6948164
+            ],
+            [
+              98.6861299,
+              3.6944258
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1040541158",
+        "osm_name": "SMP Negeri 45 Medan",
+        "npsn": "10210995",
+        "name": "UPT SMP NEGERI 45 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl. Jala Raya Griya Martubung",
+        "kelurahan": "B E S A R",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.687217,
+              3.6794396
+            ],
+            [
+              98.6872157,
+              3.6789046
+            ],
+            [
+              98.6869759,
+              3.678911
+            ],
+            [
+              98.686871,
+              3.6789187
+            ],
+            [
+              98.686672,
+              3.6785916
+            ],
+            [
+              98.6880671,
+              3.6785337
+            ],
+            [
+              98.6880773,
+              3.6794112
+            ],
+            [
+              98.6875207,
+              3.6794296
+            ],
+            [
+              98.687217,
+              3.6794396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1040556927",
+        "osm_name": "SMP Negeri 25 Medan",
+        "npsn": "10210944",
+        "name": "UPT SMP NEGERI 25 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl. Rawe II No. 10",
+        "kelurahan": "Tangkahan",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6908852,
+              3.6952465
+            ],
+            [
+              98.6911914,
+              3.6952325
+            ],
+            [
+              98.6911889,
+              3.6951294
+            ],
+            [
+              98.6912527,
+              3.6948907
+            ],
+            [
+              98.6912027,
+              3.6948285
+            ],
+            [
+              98.6910331,
+              3.6948538
+            ],
+            [
+              98.6908655,
+              3.6948787
+            ],
+            [
+              98.6908852,
+              3.6952465
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1040760659",
+        "osm_name": "SD Negeri 060799",
+        "npsn": "10209911",
+        "name": "UPT SD NEGERI 060799",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jln Jala Raya Blok X Griya Martubung",
+        "kelurahan": "B E S A R",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6800409,
+              3.7152401
+            ],
+            [
+              98.6799174,
+              3.7145846
+            ],
+            [
+              98.6801359,
+              3.7144907
+            ],
+            [
+              98.6801602,
+              3.7145997
+            ],
+            [
+              98.6804697,
+              3.7145664
+            ],
+            [
+              98.6804576,
+              3.714524
+            ],
+            [
+              98.6806336,
+              3.7144483
+            ],
+            [
+              98.6807701,
+              3.7149571
+            ],
+            [
+              98.6807883,
+              3.7150812
+            ],
+            [
+              98.6801693,
+              3.7152417
+            ],
+            [
+              98.6800409,
+              3.7152401
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1040763495",
+        "osm_name": "SMP Negeri 5 Medan",
+        "npsn": "10210996",
+        "name": "UPT SMP NEGERI 5 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl. Stasiun Desa Besar",
+        "kelurahan": "Martubung",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6883173,
+              3.7214287
+            ],
+            [
+              98.6889808,
+              3.7213192
+            ],
+            [
+              98.6894911,
+              3.7223225
+            ],
+            [
+              98.689499,
+              3.722707
+            ],
+            [
+              98.6891875,
+              3.7227732
+            ],
+            [
+              98.688866,
+              3.7225618
+            ],
+            [
+              98.6889502,
+              3.7224269
+            ],
+            [
+              98.6885751,
+              3.7221137
+            ],
+            [
+              98.6883173,
+              3.7214287
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1040763496",
+        "osm_name": "SMA Negeri 9 Medan",
+        "npsn": "10210862",
+        "name": "SMAN 9 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. SEI MATI LABUHAN",
+        "kelurahan": "Sei Mati",
+        "source_file": "bulk/register_dikmen_076019.html",
+        "sha256": "51f03334f57399dc4d604083a9252dbd6ef42182385a1ec1dccb92900ab4e8bc",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.937887+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.677608,
+              3.7328902
+            ],
+            [
+              98.6775925,
+              3.7327862
+            ],
+            [
+              98.677532,
+              3.732641
+            ],
+            [
+              98.6775295,
+              3.7325703
+            ],
+            [
+              98.67755,
+              3.7325713
+            ],
+            [
+              98.6775497,
+              3.7324233
+            ],
+            [
+              98.6775537,
+              3.7322694
+            ],
+            [
+              98.6775906,
+              3.732074
+            ],
+            [
+              98.6776253,
+              3.7319613
+            ],
+            [
+              98.6778638,
+              3.7319658
+            ],
+            [
+              98.6785036,
+              3.7319574
+            ],
+            [
+              98.6785404,
+              3.7327085
+            ],
+            [
+              98.6785509,
+              3.7328927
+            ],
+            [
+              98.6780826,
+              3.7328915
+            ],
+            [
+              98.6776595,
+              3.7328903
+            ],
+            [
+              98.677608,
+              3.7328902
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1040763497",
+        "osm_name": "SMA Negeri 19 Medan",
+        "npsn": "10210971",
+        "name": "SMAN 19 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "Jalan Seruwai",
+        "kelurahan": "Sei Mati",
+        "source_file": "bulk/register_dikmen_076019.html",
+        "sha256": "51f03334f57399dc4d604083a9252dbd6ef42182385a1ec1dccb92900ab4e8bc",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:35.937887+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6905977,
+              3.6925051
+            ],
+            [
+              98.6908286,
+              3.6923467
+            ],
+            [
+              98.6907211,
+              3.6921784
+            ],
+            [
+              98.6905146,
+              3.6918551
+            ],
+            [
+              98.6902608,
+              3.6920282
+            ],
+            [
+              98.6905977,
+              3.6925051
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1041991358",
+        "osm_name": "SD Negeri 068475",
+        "npsn": "10258529",
+        "name": "UPT SD NEGERI 068475",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.Tuar Raya Blok IX Griya Martubung",
+        "kelurahan": "B E S A R",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.669153,
+              3.5816642
+            ],
+            [
+              98.6692737,
+              3.581076
+            ],
+            [
+              98.6701743,
+              3.5810271
+            ],
+            [
+              98.670187,
+              3.5817325
+            ],
+            [
+              98.6700542,
+              3.5817385
+            ],
+            [
+              98.6700495,
+              3.5816314
+            ],
+            [
+              98.669153,
+              3.5816642
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1257058768",
+        "osm_name": "SMA Negeri 1 Medan",
+        "npsn": "10210873",
+        "name": "SMAN 1 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "JL. TEUKU CIK DITIRO NO. 1 MEDAN",
+        "kelurahan": "Madras Hulu",
+        "source_file": "bulk/register_dikmen_076008.html",
+        "sha256": "51fe8843591bcd9cc62dd2abb887d83118adc89b6872155e6b8d4e0e9cf87d50",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:34.151708+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6717137,
+              3.7303271
+            ],
+            [
+              98.6717166,
+              3.7300687
+            ],
+            [
+              98.6720305,
+              3.730075
+            ],
+            [
+              98.6721614,
+              3.7300717
+            ],
+            [
+              98.6721602,
+              3.7303314
+            ],
+            [
+              98.6717137,
+              3.7303271
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1454910249",
+        "osm_name": "SD Negeri 067777",
+        "npsn": "10220851",
+        "name": "UPT SD NEGERI 067777",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl Young Panah Hijau, Lor Sekolah Link 11",
+        "kelurahan": "Labuhan Deli",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6738649,
+              3.7379011
+            ],
+            [
+              98.6736827,
+              3.7379563
+            ],
+            [
+              98.6733833,
+              3.7380061
+            ],
+            [
+              98.6729298,
+              3.7380747
+            ],
+            [
+              98.6724405,
+              3.7381473
+            ],
+            [
+              98.6724615,
+              3.7387006
+            ],
+            [
+              98.6732883,
+              3.7387172
+            ],
+            [
+              98.6732951,
+              3.7387338
+            ],
+            [
+              98.6735139,
+              3.7387291
+            ],
+            [
+              98.6735521,
+              3.7387265
+            ],
+            [
+              98.6735532,
+              3.7385886
+            ],
+            [
+              98.6735658,
+              3.7381867
+            ],
+            [
+              98.6739795,
+              3.7382198
+            ],
+            [
+              98.6739288,
+              3.7380716
+            ],
+            [
+              98.6738649,
+              3.7379011
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455090761",
+        "osm_name": "SMP Negeri 39 Medan",
+        "npsn": "10210989",
+        "name": "UPT SMP NEGERI 39 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jln. Young Panah Hijau",
+        "kelurahan": "Labuhan Deli",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6765835,
+              3.7288129
+            ],
+            [
+              98.6763136,
+              3.7286677
+            ],
+            [
+              98.6764403,
+              3.7284332
+            ],
+            [
+              98.6767102,
+              3.7285784
+            ],
+            [
+              98.6766442,
+              3.7287004
+            ],
+            [
+              98.6765835,
+              3.7288129
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455347826",
+        "osm_name": "SD Negeri 060949",
+        "npsn": "10209819",
+        "name": "UPT SD NEGERI 060949",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Komando Laut Yos Sudarso Km. 17,5",
+        "kelurahan": "Pekan Labuhan",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6750723,
+              3.7368412
+            ],
+            [
+              98.675017,
+              3.7364789
+            ],
+            [
+              98.6753114,
+              3.7363919
+            ],
+            [
+              98.6753435,
+              3.7366053
+            ],
+            [
+              98.6753536,
+              3.736784
+            ],
+            [
+              98.6751722,
+              3.7367984
+            ],
+            [
+              98.6751749,
+              3.7368278
+            ],
+            [
+              98.6750723,
+              3.7368412
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455383799",
+        "osm_name": "SD Negeri 060956",
+        "npsn": "10257969",
+        "name": "UPT SD NEGERI 060956",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.bukit Barisan Pekan Labuhan",
+        "kelurahan": "Pekan Labuhan",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6651782,
+              3.720885
+            ],
+            [
+              98.6651661,
+              3.7207823
+            ],
+            [
+              98.6651504,
+              3.720649
+            ],
+            [
+              98.6656274,
+              3.7205931
+            ],
+            [
+              98.6656552,
+              3.720829
+            ],
+            [
+              98.6651782,
+              3.720885
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455420550",
+        "osm_name": "SD Negeri 066430",
+        "npsn": "10220837",
+        "name": "UPT SD NEGERI 066430",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "JL. TITI PAHLAWAN LING I",
+        "kelurahan": "Labuhan Deli",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6935792,
+              3.7518104
+            ],
+            [
+              98.6939809,
+              3.7513762
+            ],
+            [
+              98.6941217,
+              3.7515067
+            ],
+            [
+              98.6944415,
+              3.7518031
+            ],
+            [
+              98.6942176,
+              3.7520293
+            ],
+            [
+              98.6940417,
+              3.752207
+            ],
+            [
+              98.6935792,
+              3.7518104
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455500804",
+        "osm_name": "SD Negeri 068426",
+        "npsn": "10259350",
+        "name": "UPT SD NEGERI 068426",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Chaidir No. 03",
+        "kelurahan": "Nelayan Indah",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6925575,
+              3.7254822
+            ],
+            [
+              98.6924304,
+              3.7252566
+            ],
+            [
+              98.6928048,
+              3.7250526
+            ],
+            [
+              98.6928611,
+              3.7251609
+            ],
+            [
+              98.6929202,
+              3.7252745
+            ],
+            [
+              98.6925575,
+              3.7254822
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455695601",
+        "osm_name": "SD Negeri 065002",
+        "npsn": "10209841",
+        "name": "UPT SD NEGERI 065002",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.Chaidir",
+        "kelurahan": "Nelayan Indah",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6917665,
+              3.724284
+            ],
+            [
+              98.6919696,
+              3.7241747
+            ],
+            [
+              98.6920101,
+              3.7242445
+            ],
+            [
+              98.6921228,
+              3.724387
+            ],
+            [
+              98.6922222,
+              3.724605
+            ],
+            [
+              98.6920198,
+              3.7247217
+            ],
+            [
+              98.6917665,
+              3.724284
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455701764",
+        "osm_name": "SD Negeri 067265",
+        "npsn": "10210148",
+        "name": "UPT SD NEGERI 067265",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Batang Kilat",
+        "kelurahan": "Sei Mati",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6856137,
+              3.7004891
+            ],
+            [
+              98.6856224,
+              3.7005366
+            ],
+            [
+              98.6855426,
+              3.7005801
+            ],
+            [
+              98.6854984,
+              3.7006069
+            ],
+            [
+              98.6853827,
+              3.7006825
+            ],
+            [
+              98.6854223,
+              3.7007451
+            ],
+            [
+              98.6853556,
+              3.7007769
+            ],
+            [
+              98.6854716,
+              3.7009555
+            ],
+            [
+              98.6858498,
+              3.7006996
+            ],
+            [
+              98.6857089,
+              3.7004493
+            ],
+            [
+              98.6856223,
+              3.700474
+            ],
+            [
+              98.6856137,
+              3.7004891
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455706842",
+        "osm_name": "SD Negeri 066657",
+        "npsn": "10210175",
+        "name": "UPT SD NEGERI 066657",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Kampung Bahari Lk. X Griya Martubung",
+        "kelurahan": "B E S A R",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6870695,
+              3.6988377
+            ],
+            [
+              98.6868113,
+              3.6984589
+            ],
+            [
+              98.6865196,
+              3.6985272
+            ],
+            [
+              98.6865089,
+              3.6987145
+            ],
+            [
+              98.6867235,
+              3.6990578
+            ],
+            [
+              98.6869227,
+              3.698931
+            ],
+            [
+              98.6870695,
+              3.6988377
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455725495",
+        "osm_name": "SD Negeri 068474",
+        "npsn": "10220808",
+        "name": "UPT SD NEGERI 068474",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Tangguk Damai Blok III Griya Martubung",
+        "kelurahan": "B E S A R",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6765277,
+              3.6906154
+            ],
+            [
+              98.6764399,
+              3.6904959
+            ],
+            [
+              98.6766588,
+              3.6902932
+            ],
+            [
+              98.676979,
+              3.690062
+            ],
+            [
+              98.6770883,
+              3.6902226
+            ],
+            [
+              98.6765277,
+              3.6906154
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455767185",
+        "osm_name": "SD Negeri 060953",
+        "npsn": "10209831",
+        "name": "UPT SD NEGERI 060953",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Pancing IV",
+        "kelurahan": "B E S A R",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6601914,
+              3.7120721
+            ],
+            [
+              98.6601441,
+              3.7114063
+            ],
+            [
+              98.660401,
+              3.7113829
+            ],
+            [
+              98.6604352,
+              3.7120594
+            ],
+            [
+              98.6601914,
+              3.7120721
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455904592",
+        "osm_name": "SD Negeri 060955",
+        "npsn": "10209829",
+        "name": "UPT SD NEGERI 060955",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Titi Pahlawan Pasar V Gang Pinang",
+        "kelurahan": "Paya Pasir",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.656792,
+              3.7184102
+            ],
+            [
+              98.6567324,
+              3.71798
+            ],
+            [
+              98.6569523,
+              3.7178575
+            ],
+            [
+              98.656988,
+              3.7181195
+            ],
+            [
+              98.657012,
+              3.7182951
+            ],
+            [
+              98.6569932,
+              3.7183152
+            ],
+            [
+              98.656792,
+              3.7184102
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455908674",
+        "osm_name": "SD Negeri 067262",
+        "npsn": "10220847",
+        "name": "UPT SD NEGERI 067262",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.TITI PAHLAWAN GG.PRINGGAN",
+        "kelurahan": "Paya Pasir",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6507926,
+              3.7144897
+            ],
+            [
+              98.6508094,
+              3.7145011
+            ],
+            [
+              98.6513284,
+              3.71446
+            ],
+            [
+              98.6513255,
+              3.7143839
+            ],
+            [
+              98.6513207,
+              3.7142572
+            ],
+            [
+              98.6508305,
+              3.7142887
+            ],
+            [
+              98.6508305,
+              3.7143753
+            ],
+            [
+              98.650794,
+              3.7144242
+            ],
+            [
+              98.6507926,
+              3.7144897
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455917833",
+        "osm_name": "SD Negeri 067773",
+        "npsn": "10220850",
+        "name": "UPT SD NEGERI 067773",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.Paluh Nibung",
+        "kelurahan": "Paya Pasir",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6569288,
+              3.6971032
+            ],
+            [
+              98.6569743,
+              3.6972834
+            ],
+            [
+              98.657006,
+              3.697409
+            ],
+            [
+              98.6572701,
+              3.6973441
+            ],
+            [
+              98.6572031,
+              3.6970497
+            ],
+            [
+              98.656951,
+              3.6970684
+            ],
+            [
+              98.6569288,
+              3.6971032
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455923359",
+        "osm_name": "SD Negeri 064006",
+        "npsn": "10209783",
+        "name": "UPT SD NEGERI 064006",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.Marelan Raya Pasar II Timur Kec.Medan Marelan",
+        "kelurahan": "Rengas Pulau",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6594045,
+              3.7102467
+            ],
+            [
+              98.6597998,
+              3.7102304
+            ],
+            [
+              98.6598095,
+              3.71023
+            ],
+            [
+              98.6597884,
+              3.7099014
+            ],
+            [
+              98.6593874,
+              3.7099355
+            ],
+            [
+              98.6593891,
+              3.7100737
+            ],
+            [
+              98.6594045,
+              3.7102467
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455930330",
+        "osm_name": "SD Negeri 064009",
+        "npsn": "10209793",
+        "name": "UPT SD NEGERI 064009",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.Kapt. Rahmad Buddin",
+        "kelurahan": "Rengas Pulau",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6622108,
+              3.6916569
+            ],
+            [
+              98.6622,
+              3.6914294
+            ],
+            [
+              98.6617374,
+              3.6914682
+            ],
+            [
+              98.6617568,
+              3.691677
+            ],
+            [
+              98.6622108,
+              3.6916569
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455936642",
+        "osm_name": "SD Negeri 064998",
+        "npsn": "10220831",
+        "name": "UPT SD NEGERI 064998",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. AMD Lingkungan 22 Medan",
+        "kelurahan": "Rengas Pulau",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.662652,
+              3.7042246
+            ],
+            [
+              98.6626647,
+              3.7048293
+            ],
+            [
+              98.6628502,
+              3.7048255
+            ],
+            [
+              98.6628351,
+              3.7042208
+            ],
+            [
+              98.662748,
+              3.7042226
+            ],
+            [
+              98.662652,
+              3.7042246
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455953484",
+        "osm_name": "SD Negeri 064999",
+        "npsn": "10220832",
+        "name": "UPT SD NEGERI 064999",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Marelan II Pasar IV",
+        "kelurahan": "Rengas Pulau",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6479421,
+              3.6987018
+            ],
+            [
+              98.6483602,
+              3.6986794
+            ],
+            [
+              98.6483808,
+              3.698833
+            ],
+            [
+              98.6484001,
+              3.6989772
+            ],
+            [
+              98.6479639,
+              3.6989966
+            ],
+            [
+              98.6479421,
+              3.6987018
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455963763",
+        "osm_name": "SD Negeri 066040",
+        "npsn": "10220836",
+        "name": "UPT SD NEGERI 066040",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Banyu Urip",
+        "kelurahan": "Rengas Pulau",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6719559,
+              3.7083985
+            ],
+            [
+              98.6715992,
+              3.7084079
+            ],
+            [
+              98.6715956,
+              3.7082735
+            ],
+            [
+              98.6715944,
+              3.7082275
+            ],
+            [
+              98.6716438,
+              3.7082262
+            ],
+            [
+              98.6716393,
+              3.7080574
+            ],
+            [
+              98.6719509,
+              3.7080589
+            ],
+            [
+              98.6719559,
+              3.7083985
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1455970064",
+        "osm_name": "SD Negeri 067260",
+        "npsn": "10220845",
+        "name": "UPT SD NEGERI 067260",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. M. Basir Kebun Bundar",
+        "kelurahan": "Rengas Pulau",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6554985,
+              3.7070455
+            ],
+            [
+              98.6560276,
+              3.7070455
+            ],
+            [
+              98.6560813,
+              3.7070214
+            ],
+            [
+              98.6561014,
+              3.7069933
+            ],
+            [
+              98.6560953,
+              3.7069137
+            ],
+            [
+              98.6557876,
+              3.7068493
+            ],
+            [
+              98.6555016,
+              3.7067895
+            ],
+            [
+              98.6554985,
+              3.7070455
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456025639",
+        "osm_name": "SD Negeri 067261",
+        "npsn": "10220846",
+        "name": "UPT SD NEGERI 067261",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Sehat Komplek Panggon Indah",
+        "kelurahan": "Rengas Pulau",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6531345,
+              3.6876322
+            ],
+            [
+              98.6531338,
+              3.6875662
+            ],
+            [
+              98.6531322,
+              3.6874268
+            ],
+            [
+              98.6527151,
+              3.6874261
+            ],
+            [
+              98.6527198,
+              3.687743
+            ],
+            [
+              98.6529712,
+              3.6877343
+            ],
+            [
+              98.6529692,
+              3.6876333
+            ],
+            [
+              98.6531345,
+              3.6876322
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456173763",
+        "osm_name": "SD Negeri 066435",
+        "npsn": "10257431",
+        "name": "UPT SD NEGERI 066435",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Marelan IX Gg. Pendidikan",
+        "kelurahan": "Tanah Enam Ratus",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6562754,
+              3.6813498
+            ],
+            [
+              98.6563023,
+              3.6813498
+            ],
+            [
+              98.6563025,
+              3.6814611
+            ],
+            [
+              98.6568571,
+              3.6814603
+            ],
+            [
+              98.6568568,
+              3.6812777
+            ],
+            [
+              98.6562753,
+              3.6812786
+            ],
+            [
+              98.6562754,
+              3.6813426
+            ],
+            [
+              98.6562754,
+              3.6813498
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456176433",
+        "osm_name": "SD Negeri 067248",
+        "npsn": "10220841",
+        "name": "UPT SD NEGERI 067248",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.marelan Raya",
+        "kelurahan": "Tanah Enam Ratus",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6521649,
+              3.6802457
+            ],
+            [
+              98.6521619,
+              3.6801183
+            ],
+            [
+              98.6521585,
+              3.6799766
+            ],
+            [
+              98.651722,
+              3.6800007
+            ],
+            [
+              98.6517334,
+              3.6802617
+            ],
+            [
+              98.6521649,
+              3.6802457
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456189871",
+        "osm_name": "SD Negeri 067249",
+        "npsn": "10220843",
+        "name": "UPT SD NEGERI 067249",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "JLN. BAUT Lk. 2",
+        "kelurahan": "Tanah Enam Ratus",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6478327,
+              3.6842562
+            ],
+            [
+              98.6480997,
+              3.6842508
+            ],
+            [
+              98.6480889,
+              3.6837221
+            ],
+            [
+              98.6478219,
+              3.6837275
+            ],
+            [
+              98.6478284,
+              3.6840475
+            ],
+            [
+              98.6478327,
+              3.6842562
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456195610",
+        "osm_name": "SD Negeri 067256",
+        "npsn": "10220844",
+        "name": "UPT SD NEGERI 067256",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Paku Lingk. 7 T. 600",
+        "kelurahan": "Tanah Enam Ratus",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6238398,
+              3.7088769
+            ],
+            [
+              98.623601,
+              3.7088656
+            ],
+            [
+              98.6236144,
+              3.7086305
+            ],
+            [
+              98.6236389,
+              3.7082008
+            ],
+            [
+              98.6239752,
+              3.7082436
+            ],
+            [
+              98.6239554,
+              3.7085771
+            ],
+            [
+              98.6238615,
+              3.7085725
+            ],
+            [
+              98.6238398,
+              3.7088769
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456264407",
+        "osm_name": "SD Negeri 064996",
+        "npsn": "10209844",
+        "name": "UPT SD NEGERI 064996",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jalan Durung, Pasar 6, Kel.Terjun, Kec. Medan Marelan",
+        "kelurahan": "T E R J U N",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6448217,
+              3.7082553
+            ],
+            [
+              98.6448215,
+              3.7081678
+            ],
+            [
+              98.6448201,
+              3.7076059
+            ],
+            [
+              98.6448193,
+              3.7072897
+            ],
+            [
+              98.6446899,
+              3.70729
+            ],
+            [
+              98.6447104,
+              3.7082533
+            ],
+            [
+              98.6448217,
+              3.7082553
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456413526",
+        "osm_name": "SD Negeri 065000",
+        "npsn": "10220833",
+        "name": "UPT SD NEGERI 065000",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Kapten Rahmad Buddin Gg Jagung",
+        "kelurahan": "T E R J U N",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6416664,
+              3.6979581
+            ],
+            [
+              98.6416665,
+              3.6979333
+            ],
+            [
+              98.6416671,
+              3.6976543
+            ],
+            [
+              98.6420013,
+              3.6976656
+            ],
+            [
+              98.642002,
+              3.6979597
+            ],
+            [
+              98.6416664,
+              3.6979581
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456434312",
+        "osm_name": "SD Negeri 066658",
+        "npsn": "10220839",
+        "name": "UPT SD NEGERI 066658",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "JL. MARELAN V PASAR II BARAT GG.CERUT",
+        "kelurahan": "T E R J U N",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6416651,
+              3.6979614
+            ],
+            [
+              98.6416652,
+              3.6979762
+            ],
+            [
+              98.6416734,
+              3.6986423
+            ],
+            [
+              98.6417244,
+              3.6987641
+            ],
+            [
+              98.6420134,
+              3.6987687
+            ],
+            [
+              98.642002,
+              3.6979641
+            ],
+            [
+              98.6416651,
+              3.6979614
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1456434313",
+        "osm_name": "SD Negeri 065004",
+        "npsn": "10220834",
+        "name": "UPT SD NEGERI 065004",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.Marelan V Pasar II Barat",
+        "kelurahan": "T E R J U N",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6346511,
+              3.7081509
+            ],
+            [
+              98.6342561,
+              3.7082446
+            ],
+            [
+              98.6343634,
+              3.7086166
+            ],
+            [
+              98.6347064,
+              3.7084003
+            ],
+            [
+              98.6346788,
+              3.7082758
+            ],
+            [
+              98.6346511,
+              3.7081509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1457088215",
+        "osm_name": "SD Negeri 067263",
+        "npsn": "10220848",
+        "name": "UPT SD NEGERI 067263",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl.abd Sani Muthalib Gg Manggis",
+        "kelurahan": "T E R J U N",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6985571,
+              3.6890044
+            ],
+            [
+              98.6987112,
+              3.6889989
+            ],
+            [
+              98.6988303,
+              3.6889947
+            ],
+            [
+              98.6988031,
+              3.6884761
+            ],
+            [
+              98.6985309,
+              3.6884828
+            ],
+            [
+              98.6985571,
+              3.6890044
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1458698606",
+        "osm_name": "SD Negeri 064005",
+        "npsn": "10209782",
+        "name": "UPT SD NEGERI 064005",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Rawe VII",
+        "kelurahan": "Tangkahan",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6978644,
+              3.6935784
+            ],
+            [
+              98.6978805,
+              3.6935533
+            ],
+            [
+              98.6978258,
+              3.6931923
+            ],
+            [
+              98.697518,
+              3.693298
+            ],
+            [
+              98.6975806,
+              3.6936796
+            ],
+            [
+              98.6976785,
+              3.6936447
+            ],
+            [
+              98.6978644,
+              3.6935784
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1458934118",
+        "osm_name": "SD Negeri 067267",
+        "npsn": "10210146",
+        "name": "UPT SD NEGERI 067267",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "JL. RAWE X",
+        "kelurahan": "Tangkahan",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6937961,
+              3.6852427
+            ],
+            [
+              98.6937841,
+              3.6849864
+            ],
+            [
+              98.6945052,
+              3.6849686
+            ],
+            [
+              98.6945062,
+              3.6850801
+            ],
+            [
+              98.6943098,
+              3.6851088
+            ],
+            [
+              98.6943138,
+              3.6852229
+            ],
+            [
+              98.6937961,
+              3.6852427
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1458945976",
+        "osm_name": "SD Negeri 067692",
+        "npsn": "10210158",
+        "name": "UPT SD NEGERI 067692",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Jl. Rawe V Lingkungan VII Martubung",
+        "kelurahan": "Tangkahan",
+        "source_file": "bulk/register_dikdas_076019.html",
+        "sha256": "cabb94b12a32840b3ed945358de04df0f665c2c8364c53d6adb4f1a091c7961b",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076019/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:31.773780+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6412339,
+              3.7110483
+            ],
+            [
+              98.641609,
+              3.7110422
+            ],
+            [
+              98.6417261,
+              3.7110403
+            ],
+            [
+              98.641714,
+              3.7103246
+            ],
+            [
+              98.6419081,
+              3.710322
+            ],
+            [
+              98.6419044,
+              3.7100058
+            ],
+            [
+              98.6412191,
+              3.7100198
+            ],
+            [
+              98.6412339,
+              3.7110483
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1459999116",
+        "osm_name": "SMP Negeri 20 Medan",
+        "npsn": "10210956",
+        "name": "UPT SMP NEGERI 20 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jln. Kapten Rahmad Buddin Link. 14",
+        "kelurahan": "T E R J U N",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6446198,
+              3.6964782
+            ],
+            [
+              98.6447359,
+              3.6964721
+            ],
+            [
+              98.645219,
+              3.6964468
+            ],
+            [
+              98.6451871,
+              3.6950971
+            ],
+            [
+              98.6445843,
+              3.6951151
+            ],
+            [
+              98.6446198,
+              3.6964782
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1460004798",
+        "osm_name": "SMP Negeri 32 Medan",
+        "npsn": "10210952",
+        "name": "UPT SMP NEGERI 32 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "JL. MARELAN V NO. 123",
+        "kelurahan": "Rengas Pulau",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6361082,
+              3.6923214
+            ],
+            [
+              98.6361088,
+              3.6923622
+            ],
+            [
+              98.636117,
+              3.6928762
+            ],
+            [
+              98.6361179,
+              3.692935
+            ],
+            [
+              98.6370027,
+              3.6928765
+            ],
+            [
+              98.6370465,
+              3.6928326
+            ],
+            [
+              98.6370245,
+              3.6923033
+            ],
+            [
+              98.6361082,
+              3.6923214
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1460051194",
+        "osm_name": "SMP Negeri 38 Medan",
+        "npsn": "10210988",
+        "name": "UPT SMP NEGERI 38 MEDAN",
+        "form": "SMP",
+        "status": "NEGERI",
+        "address": "Jl.Marelan VII No.99",
+        "kelurahan": "T E R J U N",
+        "source_file": "bulk/register_dikdas_076020.html",
+        "sha256": "e04be396c598a7bdbe428ce4b7487febc95f59859b6df05e020ab8721b315ef1",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076020/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.106523+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.702002,
+              3.7749113
+            ],
+            [
+              98.7023111,
+              3.7750385
+            ],
+            [
+              98.7024499,
+              3.7746835
+            ],
+            [
+              98.7021355,
+              3.7745604
+            ],
+            [
+              98.702002,
+              3.7749113
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1586845930",
+        "osm_name": "SD Negeri 065009 Medan",
+        "npsn": "10209847",
+        "name": "UPT SD NEGERI 065009",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Lorong 2 Veteran",
+        "kelurahan": "Bagan Deli",
+        "source_file": "bulk/register_dikdas_076021.html",
+        "sha256": "52c643fbc69742a14697fe145e9da666bc8fddf663223c8796b0487f82e32bbe",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076021/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.307659+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.704475,
+              3.774275
+            ],
+            [
+              98.7045882,
+              3.7743192
+            ],
+            [
+              98.704702,
+              3.7743637
+            ],
+            [
+              98.7047342,
+              3.774272
+            ],
+            [
+              98.704794,
+              3.7738003
+            ],
+            [
+              98.7046936,
+              3.7737879
+            ],
+            [
+              98.7045451,
+              3.7738307
+            ],
+            [
+              98.704475,
+              3.774275
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1586845932",
+        "osm_name": "SD Negeri 060970 Medan",
+        "npsn": "10209787",
+        "name": "UPT SD NEGERI 060970",
+        "form": "SD",
+        "status": "NEGERI",
+        "address": "Bagan Deli",
+        "kelurahan": "Bagan Deli",
+        "source_file": "bulk/register_dikdas_076021.html",
+        "sha256": "52c643fbc69742a14697fe145e9da666bc8fddf663223c8796b0487f82e32bbe",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikdas/076021/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:32.307659+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7054084,
+              3.7739197
+            ],
+            [
+              98.7055238,
+              3.7739788
+            ],
+            [
+              98.7055915,
+              3.7740134
+            ],
+            [
+              98.7054989,
+              3.7741884
+            ],
+            [
+              98.7058037,
+              3.7744781
+            ],
+            [
+              98.7056612,
+              3.7747173
+            ],
+            [
+              98.7051187,
+              3.7744597
+            ],
+            [
+              98.7053021,
+              3.7740358
+            ],
+            [
+              98.7053387,
+              3.7740555
+            ],
+            [
+              98.7054084,
+              3.7739197
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1586845939",
+        "osm_name": "SMA Negeri 20 Medan",
+        "npsn": "10210854",
+        "name": "SMAN 20 MEDAN",
+        "form": "SMA",
+        "status": "NEGERI",
+        "address": "Jalan Besar Bagan Deli",
+        "kelurahan": "Bagan Deli",
+        "source_file": "bulk/register_dikmen_076021.html",
+        "sha256": "df6e652960ea3d397f42b8451361c50e888fff7bf5d186b0592e528445499d16",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076021/3?jalur=jf&status=all",
+        "captured_at": "2026-12-03T04:47:36.249132+00:00",
+        "evidence_role": "Identitas institusi; batas tidak divalidasi"
+      }
+    }
+  ]
+}

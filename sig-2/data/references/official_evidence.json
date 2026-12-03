@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "title": "Bukti referensi independen GeoMedan SIG 2.0",
+  "checked_date": "2026-12-02",
+  "role": "candidate_evidence_not_ground_truth",
+  "accepted_for_positional_metrics": 0,
+  "accepted_for_thematic_metrics": 0,
+  "scope_note": "Dokumen administratif dari instansi independen ditemukan. Kecocokan sampel, tanggal, definisi titik, datum, ketelitian, dan asal geometri belum cukup untuk menerima ground truth. Nama yang mirip tidak membuktikan identitas geometri.",
+  "sources": [
+    {
+      "id": "kemendikdasmen_sman2",
+      "agency": "Kementerian Pendidikan Dasar dan Menengah",
+      "url": "https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=10210853",
+      "access_status": "search_index_content_read_direct_open_failed",
+      "reference_date": null,
+      "license": "Tidak dinyatakan pada bukti yang diperiksa; tautan dan fakta terbatas saja.",
+      "evidence": "NPSN 10210853; SMAN 2 MEDAN; SMA; negeri; alamat JL. KARANG SARI NO. 435, Suka Damai, Medan Polonia. Koordinat ditampilkan dalam indeks halaman.",
+      "geometric_accuracy_m": null,
+      "crs": null,
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Akses langsung halaman gagal saat diperiksa; perlu salinan resmi terkini.",
+        "Tanggal koordinat, datum, ketelitian, dan titik acuan tidak dinyatakan.",
+        "Koordinat portal tidak boleh dianggap pengukuran ICP."
+      ]
+    },
+    {
+      "id": "kemendikdasmen_polonia",
+      "agency": "Kementerian Pendidikan Dasar dan Menengah",
+      "url": "https://referensi.data.kemendikdasmen.go.id/snpmb/site/akreditasi?wilayah=076008++",
+      "access_status": "search_index_content_read_direct_open_failed",
+      "reference_date": null,
+      "license": "Tidak dikonfirmasi.",
+      "evidence": "Daftar sekolah memuat NPSN 10210873 (SMAN 1 MEDAN) dan 10210853 (SMAN 2 MEDAN).",
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Daftar administratif tidak menyediakan batas poligon dan tanggal pengamatan.",
+        "Kesesuaian identitas OSM perlu pemeriksaan alamat/NPSN."
+      ]
+    },
+    {
+      "id": "kemendikdasmen_sman3",
+      "agency": "Kementerian Pendidikan Dasar dan Menengah",
+      "url": "https://referensi.data.kemendikdasmen.go.id/snpmb/site/akreditasi?wilayah=076014++",
+      "access_status": "search_index_content_read",
+      "reference_date": null,
+      "license": "Tidak dikonfirmasi.",
+      "evidence": "Daftar memuat NPSN 10210856, SMAN 3 MEDAN.",
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Hanya bukti nama/identitas; belum ada verifikasi temporal atau poligon."
+      ]
+    },
+    {
+      "id": "kemenkes_adam_malik",
+      "agency": "Direktorat Jenderal Kesehatan Lanjutan, Kementerian Kesehatan",
+      "url": "https://keslan.kemkes.go.id/uptkami/detail/11",
+      "access_status": "page_content_read",
+      "reference_date": null,
+      "license": "Tidak dikonfirmasi; fakta dan tautan saja.",
+      "evidence": "RSUP H. Adam Malik dijelaskan sebagai rumah sakit kelas A milik Kementerian Kesehatan di Jl. Bunga Lau No.17 Medan.",
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Tidak menyediakan geometri footprint, tanggal survei, atau ketelitian posisi.",
+        "Kategori rumah sakit didukung sumber, tetapi kecocokan objek OSM belum disahkan per sampel."
+      ]
+    },
+    {
+      "id": "pemko_jkmb",
+      "agency": "Pemerintah Kota Medan",
+      "url": "https://portal.medan.go.id/storage/files/6/DAFTAR_RUMAH_SAKIT_MELAYANI_PROGRAM_JKMB/Daftar_Rumah_Sakit_Kota_Medan_Yang_Melayani_JKMB.pdf",
+      "landing_url": "https://portal.medan.go.id/menu/pemerintahan/daftar-rumah-sakit-dalam-kota-medan-yang-melayani-program-jkmb",
+      "access_status": "downloaded_pdf_and_content_read",
+      "local_file": "data/references/medan_jkmb_hospitals.pdf",
+      "sha256": "3ef4b038c22e53591dbb388c015811f8b383226705d578927f2af2dfcf69cc57",
+      "reference_date": null,
+      "license": "Tidak dinyatakan; dokumen publik instansi dipertahankan sebagai bukti, tidak diberi lisensi ODbL.",
+      "official_record_count": 44,
+      "evidence": "Daftar resmi 44 rumah sakit peserta program JKMB di Kota Medan.",
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Cakupan peserta JKMB, bukan seluruh rumah sakit atau seluruh fasilitas kesehatan.",
+        "PDF tidak mencantumkan tanggal pendataan, ID instansi, alamat, atau koordinat.",
+        "Tidak dapat dipakai sebagai denominator completeness seluruh fasilitas kesehatan."
+      ]
+    },
+    {
+      "id": "kemenhub_km109_2019",
+      "agency": "Kementerian Perhubungan",
+      "url": "https://jdih.dephub.go.id/api/media?data=Aph2v4cib8v6R1zKRmmG5M8gdu9U7eoOU4J9OUK8OYza4E1BnTJ7x0i8m0jweyernn4ZBYZXB9FOV8hf5YMegx4G48h9b9h3wPB8Vyb6skLbXl2ugF6NOGPkd9KcDsGshHeC0sJ5HlnJnKrH61ljqRvalzKf7jB0LJ9L514mYaSweAhD8MsN46lHHFQGAhXynmby3g2z9lKAU8dBY0XvzPOUb5iZ",
+      "access_status": "downloaded_pdf_and_content_read",
+      "local_file": "data/references/kemenhub_km109_2019.pdf",
+      "sha256": "64fa312754034733e3ced6c3cf505e7bfeaee7de250c5b0856e2d1cd66c9bb90",
+      "reference_date": "2019-05-20",
+      "license": "Dokumen keputusan pemerintah; jangan mewariskan lisensi ODbL.",
+      "evidence": "KM 109/2019 menetapkan terminal tipe A; lampiran halaman 5-6 memuat Terminal Amplas dan Terminal Pinang Baris di Kota Medan.",
+      "geometric_accuracy_m": null,
+      "crs": null,
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Tahun dokumen 2019 berbeda dengan snapshot OSM 2026.",
+        "Datum, metode pengukuran, ketelitian dan makna titik lokasi tidak dinyatakan pada tabel.",
+        "Koordinat lokasi terminal bukan otomatis titik sudut/gerbang yang homolog dengan OSM."
+      ]
+    },
+    {
+      "id": "pemko_taman_2022",
+      "agency": "Pemerintah Kota Medan",
+      "url": "https://portal.medan.go.id/berita/ruang-publik-kian-bersih-warga-makin-ramai-berkunjung__read2217.html",
+      "access_status": "page_content_read",
+      "reference_date": "2022-10-12",
+      "license": "Tidak dikonfirmasi; ringkasan fakta dan tautan saja.",
+      "evidence": "Berita Pemko mengidentifikasi Taman Beringin di Jalan Teuku Cik Di Tiro dan Taman Ahmad Yani di Jalan Imam Bonjol sebagai ruang publik.",
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Berita 2022 tidak menyediakan polygon, koordinat kontrol, ketelitian, atau kondisi 2026.",
+        "Hanya dapat mendukung pemeriksaan kategori dan identitas."
+      ]
+    },
+    {
+      "id": "pemko_lkjip_rth2023",
+      "agency": "PPID Pemerintah Kota Medan",
+      "url": "https://ppid.medan.go.id/storage/dokumen/LIgFi9Dg4aDYyY1u7SswXUJgBR5ybHHLYclPVfDg.pdf",
+      "access_status": "search_index_content_read_direct_open_failed",
+      "reference_date": "2023",
+      "license": "Tidak dikonfirmasi.",
+      "evidence": "Indeks PDF LKjIP memuat tabel 1.5 pengelolaan RTH tahun 2023 termasuk Taman Ahmad Yani, Taman KONI Gajah Mada, dan Taman Beringin.",
+      "eligible_for_metrics": false,
+      "limitations": [
+        "PDF belum berhasil diakses langsung; jangan menganggap indeks pencarian sebagai snapshot dataset lengkap.",
+        "Luas administratif tidak sama dengan geometri batas ukur dan tidak otomatis sebanding dengan poligon OSM."
+      ]
+    },
+    {
+      "id": "big_rbi_index",
+      "agency": "Badan Informasi Geospasial",
+      "url": "https://geoportal.big.go.id/indekspetarbi/",
+      "access_status": "page_content_read_no_medan_dataset_downloaded",
+      "reference_date": null,
+      "license": "Mengikuti syarat data BIG pada dataset yang kelak diunduh; belum dipastikan untuk produk Medan.",
+      "evidence": "Portal resmi indeks RBI menyediakan filter skala, wilayah, tahun, dan metode pembuatan.",
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Belum ada lembar/data Medan dengan metadata ketelitian yang diterima dalam penelitian.",
+        "Basemap pada portal dapat berasal dari penyedia berbeda; tampilan portal BIG tidak otomatis menjadikan basemap ICP independen.",
+        "Perlu unduh produk dan metadata, identifikasi datum/epoch, ketelitian dan izin penggunaan."
+      ]
+    },
+    {
+      "id": "big_accuracy_reference",
+      "agency": "Badan Informasi Geospasial",
+      "url": "https://www.big.go.id/uploads/ebook/EBookGeospasial/2/FAIsi_KEBIJAKANSATUPETA-REV-nwd.pdf",
+      "access_status": "search_index_content_read",
+      "reference_date": "2018",
+      "role": "method_reference_only",
+      "license": "Tidak dikonfirmasi; rujukan metodologi saja.",
+      "evidence": "Tabel 2.1-2.2 merujuk BIG 2018; CE90 = 1.5175 × RMSEr. Ambang harus dipilih menurut skala dan kelas; bukan bukti bahwa data GeoMedan lulus.",
+      "eligible_for_metrics": false,
+      "limitations": [
+        "Rujukan metode tidak menyediakan pengamatan ground truth.",
+        "Pemilihan skala target dan penerapan asumsi distribusi harus dinyatakan."
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "ref_sman1",
+      "name": "SMAN 1 MEDAN",
+      "category": "pendidikan",
+      "official_id": "10210873",
+      "source_ids": [
+        "kemendikdasmen_polonia"
+      ],
+      "osm_candidates": [
+        "way/1257058768"
+      ],
+      "match_status": "name_candidate_only",
+      "reference_coordinates": null
+    },
+    {
+      "id": "ref_sman2",
+      "name": "SMAN 2 MEDAN",
+      "category": "pendidikan",
+      "official_id": "10210853",
+      "source_ids": [
+        "kemendikdasmen_sman2"
+      ],
+      "osm_candidates": [
+        "node/577493625",
+        "way/629308304"
+      ],
+      "match_status": "ambiguous_node_and_polygon",
+      "reference_coordinates": {
+        "latitude": 3.546275,
+        "longitude": 98.682153,
+        "crs": null,
+        "accuracy_m": null,
+        "source_locator": "Bagian Peta pada indeks halaman NPSN",
+        "usable_for_rmse": false
+      }
+    },
+    {
+      "id": "ref_sman3",
+      "name": "SMAN 3 MEDAN",
+      "category": "pendidikan",
+      "official_id": "10210856",
+      "source_ids": [
+        "kemendikdasmen_sman3"
+      ],
+      "osm_candidates": [
+        "way/998417353"
+      ],
+      "match_status": "name_candidate_only",
+      "reference_coordinates": null
+    },
+    {
+      "id": "ref_adam_malik",
+      "name": "RSUP H. Adam Malik",
+      "category": "kesehatan",
+      "source_ids": [
+        "kemenkes_adam_malik",
+        "pemko_jkmb"
+      ],
+      "osm_candidates": [
+        "way/275295457"
+      ],
+      "match_status": "name_candidate_only",
+      "reference_coordinates": null
+    },
+    {
+      "id": "ref_amplas",
+      "name": "Terminal Amplas",
+      "category": "transportasi",
+      "source_ids": [
+        "kemenhub_km109_2019"
+      ],
+      "osm_candidates": [
+        "node/2170570714",
+        "node/12299728929"
+      ],
+      "match_status": "ambiguous_terminal_objects",
+      "reference_coordinates": {
+        "latitude": 3.539207,
+        "longitude": 98.718201,
+        "crs": null,
+        "accuracy_m": null,
+        "source_locator": "Lampiran halaman 5, baris 10",
+        "usable_for_rmse": false
+      }
+    },
+    {
+      "id": "ref_pinang_baris",
+      "name": "Terminal Pinang Baris",
+      "category": "transportasi",
+      "source_ids": [
+        "kemenhub_km109_2019"
+      ],
+      "osm_candidates": [],
+      "match_status": "not_confirmed_do_not_match_nearby_stop",
+      "reference_coordinates": {
+        "latitude": 3.588932,
+        "longitude": 98.610151,
+        "crs": null,
+        "accuracy_m": null,
+        "source_locator": "Lampiran halaman 6, baris 11",
+        "usable_for_rmse": false
+      },
+      "note": "Simpang Terminal Pinang Baris dan halte bukan otomatis objek terminal yang sama."
+    },
+    {
+      "id": "ref_beringin",
+      "name": "Taman Beringin",
+      "category": "ruang_terbuka",
+      "source_ids": [
+        "pemko_taman_2022",
+        "pemko_lkjip_rth2023"
+      ],
+      "osm_candidates": [
+        "way/427989426"
+      ],
+      "match_status": "name_candidate_only",
+      "reference_coordinates": null
+    },
+    {
+      "id": "ref_ahmad_yani",
+      "name": "Taman Ahmad Yani",
+      "category": "ruang_terbuka",
+      "source_ids": [
+        "pemko_taman_2022",
+        "pemko_lkjip_rth2023"
+      ],
+      "osm_candidates": [
+        "relation/7148314"
+      ],
+      "match_status": "name_candidate_only",
+      "reference_coordinates": null
+    },
+    {
+      "id": "ref_gajah_mada",
+      "name": "Taman KONI Gajah Mada",
+      "category": "ruang_terbuka",
+      "source_ids": [
+        "pemko_lkjip_rth2023"
+      ],
+      "osm_candidates": [
+        "way/316746852",
+        "way/337026960"
+      ],
+      "match_status": "ambiguous_names_require_address_check",
+      "reference_coordinates": null
+    }
+  ],
+  "acceptance_requirements": [
+    "Cocokkan ID resmi dan alamat dengan satu objek yang sama; rekam peninjau serta keputusan.",
+    "Pastikan referensi tidak bersumber dari OSM dan tulis lineage geometrinya.",
+    "Samakan tanggal/epoch atau dokumentasikan perubahan objek.",
+    "Posisi: titik harus homolog (misalnya gerbang yang sama), datum/CRS jelas, ketelitian referensi terukur dan lebih baik dari target.",
+    "Tematik: label referensi diputuskan tanpa melihat label uji, pada sampel yang sudah dipilih; simpan bukti dan tanggal.",
+    "Jangan menghitung OA dari kandidat yang dipilih hanya karena namanya cocok; jangan menghitung completeness populasi dari daftar program terbatas."
+  ]
+}

@@ -1,0 +1,51 @@
+﻿id_a,id_b,name_a,name_b,distance_m,same_normalized_name,node_inside_area,status
+relation/3822013,node/2725909552,SMAN 5 Medan,SMAN 5 Medan,15.798219367403194,True,False,Perlu penelaahan identitas; tidak dihapus
+relation/3822013,node/2725909551,SMAN 5 Medan,SMAN 5 Medan,14.041201495331313,True,False,Perlu penelaahan identitas; tidak dihapus
+relation/7148314,node/10991755083,Taman Ahmad Yani,Taman Bermain,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/577449434,node/12299715379,universitas islam sumatera utara,Universitas Islam Sumatera Utara,3.9133419318133313,True,False,Perlu penelaahan identitas; tidak dihapus
+node/577449434,way/945330536,universitas islam sumatera utara,Universitas Islam Sumatera Utara,0.0,True,True,Perlu penelaahan identitas; tidak dihapus
+node/577449434,way/267124981,universitas islam sumatera utara,Universitas Islam Sumatera Utara,33.551396439630686,True,False,Perlu penelaahan identitas; tidak dihapus
+node/577459204,way/289687591,PAUD,PAUD,0.0,True,True,Perlu penelaahan identitas; tidak dihapus
+node/577493625,way/629308304,SMA Negeri 2 Medan,SMA Negeri 2 Medan,30.292640079733136,True,False,Perlu penelaahan identitas; tidak dihapus
+node/797213042,way/204977937,Airport Arrivals,Pangkalan Udara Soewondo,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/2725907609,way/1029504980,Puskesmas,UPT Puskesmas Teladan,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/2725907609,way/267123671,Puskesmas,,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/2725909551,node/2725909552,SMAN 5 Medan,SMAN 5 Medan,52.610940896384136,True,False,Perlu penelaahan identitas; tidak dihapus
+node/2725913942,way/267157006,Stt Harapan,STT Harapan,0.0,True,True,Perlu penelaahan identitas; tidak dihapus
+node/2921498408,way/945330536,SMA UISU,Universitas Islam Sumatera Utara,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/3042894054,way/1040556924,Universitas Muhammdiyah Sumatera Utara,Universitas Muhammadiyah Sumatera Utara,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/3227825523,way/326373079,Apotek Kimia Farma,RSUD Dr Pirngadi,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/3687942161,way/275238208,Rumah Sakit Umum Methodist,Rumah Sakit Susana Wesley,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/4364990333,way/1042977173,RS Martha Friska,RS Martha Friska,0.0,True,True,Perlu penelaahan identitas; tidak dihapus
+node/7450425131,way/783081946,Apotek RS USU,RS Universitas Sumatera Utara,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/7913372797,way/1526903918,Medan,,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9220703666,way/998685843,SMP Sutomo 1 Medan,SMP-SMA Sutomo 1 Medan,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9391403002,way/636709106,Puskesmas Glugur Kota,,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9465759460,way/1058917733,RS Mitra Medika Premiere,,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9467717230,way/1026908973,TK Sutomo 2,Yayasan Perguruan Sutomo 2,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9467717231,way/1026908973,SD-SMP Sutomo 2,Yayasan Perguruan Sutomo 2,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9467717233,way/1026908973,SMA Sutomo 2,Yayasan Perguruan Sutomo 2,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9778402559,way/1026904057,Yayasan Perguruan SMA Pertiwi,SD Swasta Pertiwi,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9780767332,way/267157755,Sekolah Menengah Pertama Parulian,,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9805210503,way/438818873,SMA Dharmawangsa Medan,Universitas Dharmawangsa,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9805340911,way/630373631,SMP Muhammadiyah 7 Medan,MDA Muhammadiyah 27 Medan,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9805340912,way/630373631,SD Muhammadiyah 18 Medan,MDA Muhammadiyah 27 Medan,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9807695018,way/288598391,SMP Swasta Katolik Trisakti I Medan,"Yayasan (TK,SD,SMP,SMA)",0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9807695623,way/288598391,SD Swasta ST Antonius - 5,"Yayasan (TK,SD,SMP,SMA)",0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/9841065726,way/636523469,Klinik Rawat Inap Bukit Permai,Klinik Rawat Inap Bukit Permai,7.502704630027899,True,False,Perlu penelaahan identitas; tidak dihapus
+node/9849379443,way/1044506979,Unika ST Thomas,Unversitas Katolik Santo Thomas,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/12299715379,way/945330536,Universitas Islam Sumatera Utara,Universitas Islam Sumatera Utara,0.0,True,True,Perlu penelaahan identitas; tidak dihapus
+node/12299715379,way/267124981,Universitas Islam Sumatera Utara,Universitas Islam Sumatera Utara,36.1622976130479,True,False,Perlu penelaahan identitas; tidak dihapus
+node/12299719354,way/204977937,Pangkalan udara lanud suwondo,Pangkalan Udara Soewondo,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/12299724560,way/326373079,RSUD Pringadi medan,RSUD Dr Pirngadi,0.0,False,True,Perlu penelaahan identitas; tidak dihapus
+node/12299728930,way/428002227,Universitas sumatera Utara,Universitas Sumatera Utara,0.0,True,True,Perlu penelaahan identitas; tidak dihapus
+way/267124981,way/945330536,Universitas Islam Sumatera Utara,Universitas Islam Sumatera Utara,0.0,True,False,Perlu penelaahan identitas; tidak dihapus
+way/288593822,way/288593823,Taman Pendidikan Islam,Taman Pendidikan Islam,2.0088037264574448,True,False,Perlu penelaahan identitas; tidak dihapus
+way/292809860,way/292809862,SDN 060947,SDN 060947,10.134881096496693,True,False,Perlu penelaahan identitas; tidak dihapus
+way/292809860,way/292809861,SDN 060947,SDN 060947,2.5478040515496043,True,False,Perlu penelaahan identitas; tidak dihapus
+way/292809861,way/292809862,SDN 060947,SDN 060947,0.6253159855532103,True,False,Perlu penelaahan identitas; tidak dihapus
+way/292971988,way/292971990,SMP Diana,SMP Diana,3.815631473983014,True,False,Perlu penelaahan identitas; tidak dihapus
+way/292971988,way/292971989,SMP Diana,SMP Diana,1.4704449117197478,True,False,Perlu penelaahan identitas; tidak dihapus
+way/292971989,way/292971990,SMP Diana,SMP Diana,0.0,True,False,Perlu penelaahan identitas; tidak dihapus
+way/438818873,way/636731414,Universitas Dharmawangsa,Universitas Dharmawangsa,30.134393522341778,True,False,Perlu penelaahan identitas; tidak dihapus
+way/783795177,way/1028878735,RS Hermina Medan,RS Hermina Medan,0.0,True,False,Perlu penelaahan identitas; tidak dihapus

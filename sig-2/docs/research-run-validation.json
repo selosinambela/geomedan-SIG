@@ -1,0 +1,58 @@
+{
+  "run_id": "3051aa05f475",
+  "recorded_at": "2026-12-03T04:55:41.560Z",
+  "data": {
+    "status": "PASS",
+    "actual_objects": 921,
+    "samples": 150,
+    "qgis_layers_reopened": {
+      "boundary": 1,
+      "boundary_reference": 1,
+      "polygons": 568,
+      "points": 353,
+      "school_register_polygons": 104,
+      "topology_overlaps": 40,
+      "reference_education": 260,
+      "reference_rth": 1074,
+      "sample_polygons": 100,
+      "sample_points": 50,
+      "boundary_difference": 1,
+      "school_agreement_lines": 20
+    },
+    "accepted_references": 17,
+    "checks": [
+      "source identity and original tags",
+      "validity and exact boundary clip",
+      "original point coordinates",
+      "sample uniqueness",
+      "metric recomputation",
+      "QGIS reopen / CRS / counts / valid geometries",
+      "output SHA-256"
+    ]
+  },
+  "browser": {
+    "run_id": "3051aa05f475",
+    "status": "PASS",
+    "checks": [
+      {
+        "width": 1440,
+        "height": 900,
+        "pass": true
+      },
+      {
+        "width": 320,
+        "height": 640,
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 420,
+        "pass": true
+      }
+    ],
+    "page_errors": []
+  },
+  "school_audit_check": "Ledger magnitude RMS independently recomputed; register supports 104 polygon matches and 20 coordinate pairs; QGIS counts agree; no position ground truth or CE90 claimed.",
+  "site_build": "PASS (npm test and npm run build)",
+  "scientific_status": "Validasi parsial; cakupan dan asumsi perlu ditinjau"
+}

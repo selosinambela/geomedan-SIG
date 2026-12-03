@@ -1,0 +1,76 @@
+{
+  "registry_pages": 63,
+  "registry_institutions": 2985,
+  "scope": {
+    "Poligon": 276,
+    "Titik": 134
+  },
+  "matched": {
+    "Poligon": 104,
+    "Titik": 47
+  },
+  "matched_unique_institutions": 149,
+  "identity_rules": {
+    "Nama unik setelah normalisasi": 151,
+    "Tidak cocok": 253,
+    "Tertahan: lebih dari satu objek OSM sejenis untuk institusi ini": 5,
+    "Nama ambigu": 1
+  },
+  "pairs_before_exact_coordinate_exclusion": 20,
+  "coordinate_sources": {
+    "Tabel Pemko": 15,
+    "BKAD": 5
+  },
+  "agreement_m": {
+    "n": 20,
+    "rmse_x": 948.3034010563927,
+    "rmse_y": 4590.145763564659,
+    "rmse_2d": 4687.079844767498,
+    "p90_empirical": 7816.804672329359,
+    "mean_dx": -178.38096003438113,
+    "mean_dy": -2039.9726760844874,
+    "bias_m": 2047.7568913506536,
+    "sd_x": 955.5706884272896,
+    "sd_y": 4218.748830686688,
+    "median_m": 237.66671584476015
+  },
+  "spatial_pattern": {
+    "i": 0.29890860434840844,
+    "p_value": 0.002,
+    "expected": -0.05263157894736842,
+    "permutations": 999,
+    "seed": 42,
+    "weights": "symmetric binary 4-NN; no row standardization",
+    "interpretation": "Eksploratif pada pasangan yang dapat dicocokkan; sumber, konsentrasi wilayah dan periode dapat berkontribusi."
+  },
+  "operator_labels": [
+    "NEGERI",
+    "SWASTA"
+  ],
+  "operator_subset": {
+    "n": 3,
+    "matrix": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "orientation": "rows=reference; columns=OSM",
+    "oa": 1.0,
+    "pe": 0.5555555555555556,
+    "kappa": 1.0,
+    "pa": [
+      1.0,
+      1.0
+    ],
+    "ua": [
+      1.0,
+      1.0
+    ]
+  },
+  "limitation": "Kecocokan daftar institusi dan selisih titik antarsumber; tidak mengesahkan batas poligon, status operasi lapangan, titik homolog, atau akurasi absolut."
+}
