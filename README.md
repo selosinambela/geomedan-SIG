@@ -1,8 +1,17 @@
 # GeoMedan SIG
 
-**[Buka peta interaktif](https://selosinambela.github.io/geomedan-SIG/)**
+GeoMedan SIG memetakan fasilitas publik dan ruang terbuka di Kota Medan. Kedua tahap bisa dibuka secara terpisah.
 
-GeoMedan SIG adalah peta web interaktif yang menampilkan 31 fasilitas publik dan ruang terbuka di Kota Medan. Peta ini dirancang untuk memudahkan pengunjung mengeksplorasi sebaran lokasi, membaca informasi fasilitas, dan melakukan analisis spasial sederhana.
+| Tahap | Link demo | Isi |
+| --- | --- | --- |
+| **Tahap 1** | [Buka GeoMedan SIG — Tahap 1](https://selosinambela.github.io/geomedan-SIG/) | Peta interaktif 31 fasilitas pilihan, dengan pencarian, filter, dan alat ukur. |
+| **Tahap 2 · terbaru** | [Buka GeoMedan SIG 2.0 — Tahap 2](https://selosinambela.github.io/geomedan-SIG/sig-2/) | 921 fitur OpenStreetMap, evaluasi klasifikasi dan perbandingan posisi antarsumber, peta, serta laporan. |
+
+Tahap 2 tersedia di alamat terpisah dan tidak menggantikan Tahap 1. Uji akurasi posisi absolut belum dapat disimpulkan karena titik kontrol yang memenuhi syarat belum tersedia.
+
+## Panduan Tahap 1
+
+Tahap 1 adalah peta web interaktif yang menampilkan 31 fasilitas publik dan ruang terbuka di Kota Medan. Peta ini dirancang untuk memudahkan pengunjung mengeksplorasi sebaran lokasi, membaca informasi fasilitas, dan melakukan analisis spasial sederhana.
 
 ## Mengapa peta ini dibuat?
 
