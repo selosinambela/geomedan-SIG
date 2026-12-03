@@ -1,0 +1,94 @@
+{
+  "catalog_datasets": 1239,
+  "catalog_resources": 2986,
+  "screening": {
+    "object_records": 1402,
+    "resources": 38,
+    "categories": {
+      "Kesehatan": 174,
+      "Pendidikan": 1228
+    },
+    "coordinates_available": 799,
+    "coordinate_issues": 13,
+    "aggregate_or_unsupported": [
+      {
+        "resource_id": "01jps7m8nm6aw4jja1djh4jewm",
+        "name": "Data Sekolah Sekota Medan.",
+        "reason": "No object name header; aggregate or unsupported table"
+      },
+      {
+        "resource_id": "01k47aty6rdgqxam2mrjgcsb7h",
+        "name": "Data Sekolah Dikecamatan Medan Labuhan",
+        "reason": "No object name header; aggregate or unsupported table"
+      },
+      {
+        "resource_id": "01kbbswwzk053yvwsdc1f12xeq",
+        "name": "Daftar Rumah Sakit Di Luar Kota Medan Yang Melayani Warga Kota Medan Desember 2022 - April 2024.",
+        "reason": "No object name header; aggregate or unsupported table"
+      }
+    ],
+    "matched_osm_candidates": 542,
+    "matched_sample_candidates": 65,
+    "accepted_position": 0,
+    "note": "Rows across resources can repeat the same institution; counts are reference records, not unique facilities. Matches are not validation."
+  },
+  "geometry": {
+    "PENDIDIKAN_PT_50K": {
+      "features": 260,
+      "crs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+      "processing": "EPSG authority lat/lon axes swapped to GeoJSON lon/lat; original ZIP retained; no rounding or geometry repair",
+      "invalid_geometry": 0,
+      "types": {
+        "Point": 260
+      },
+      "classes": null,
+      "position_eligible": false,
+      "reason": "No survey date/accuracy/physical point definition; education layer designated 50K. Publication 2025-01-01 is not survey date."
+    },
+    "RTH_KOTA_MEDAN_AR": {
+      "features": 1074,
+      "crs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+      "processing": "EPSG authority lat/lon axes swapped to GeoJSON lon/lat; original ZIP retained; no rounding or geometry repair",
+      "invalid_geometry": 0,
+      "types": {
+        "Polygon": 1071,
+        "MultiPolygon": 3
+      },
+      "classes": {
+        "Pemakaman": 142,
+        "Taman Kota": 328,
+        "Rimba Kota": 89,
+        "Taman Kelurahan": 235,
+        "Taman Kecamatan": 67,
+        "Kawasan Perlindungan Setempat": 212,
+        "Jalur Hijau": 1
+      },
+      "position_eligible": false,
+      "reason": "No survey date/accuracy/physical point definition; education layer designated 50K. Publication 2025-01-01 is not survey date."
+    }
+  },
+  "reviewed_new_labels": 16,
+  "enriched_objects": 16,
+  "enriched_fields": 29,
+  "rth_samples_with_intersection": 13,
+  "unresolved_discrepancies": [
+    {
+      "id": "way/270038121",
+      "npsn": "10209861",
+      "status": "Merger / Tidak Aktif",
+      "source_file": "bulk/school_current_10209861.html",
+      "source_sha256": "3ea409da09fd1a556b27b557a5c8a2aa9b98f1ba96acb1420c1c3e32ac0feda1",
+      "decision": "Hold. Do not relabel as outside scope: the former campus may remain educational under a successor. Need successor identity and current use."
+    }
+  ],
+  "position_accepted": 0,
+  "limitation": "Institutional document labels do not validate footprint, current licence or surveyed position. Bulk coordinates have no documented accuracy/homology; no position score is calculated.",
+  "scope_decision": "Keep four categories and existing sample. Education-only research would need a revised question, new sampling frame/allocation and explicit approval; it would not fix missing positional truth.",
+  "pair_review": {
+    "overlap_pairs": 40,
+    "duplicate_pairs": 50,
+    "pairs_with_reference_candidates": 17,
+    "confirmed_deletions": 0,
+    "rule": "Independent candidate links are evidence for review, not automatic duplicate or topology decisions."
+  }
+}

@@ -1,0 +1,2359 @@
+{
+  "checked_at": "2026-12-02T23:32:51.250044+00:00",
+  "sample_count": 150,
+  "searched_school_samples": 44,
+  "samples_with_candidates": 23,
+  "accepted_for_metrics": 0,
+  "note": "Pencarian berdasarkan nama dapat ambigu. Tanggal akses bukan tanggal survei. Koordinat portal tanpa ketelitian/titik homolog tidak diterima untuk RMSE.",
+  "results": [
+    {
+      "id": "relation/7148314",
+      "name": "Taman Ahmad Yani",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "relation/8759835",
+      "name": "RS Tni Angkatan ara dr Abdul Malik Mdn",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "relation/8780690",
+      "name": "Puskesmas Glugur Darat",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/577452683",
+      "name": "Terminal Sambu",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/577459206",
+      "name": "STM 4",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=STM+4+Medan",
+      "evidence_file": "school_search/node_577459206.html",
+      "sha256": "3f53c225c302144ff62af2d0802365401e60931c63c9fa1249b585e35a1e7372",
+      "candidates": [
+        {
+          "name": "UPT SD NEGERI 064034",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10209806?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSTM%25204%2520Medan",
+          "official_id": "10209806"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "node/797213042",
+      "name": "Airport Arrivals",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/2170570714",
+      "name": "Terminal Terpadu Amplas",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/2725913942",
+      "name": "Stt Harapan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Stt+Harapan+Medan",
+      "evidence_file": "school_search/node_2725913942.html",
+      "sha256": "f54ffa003de8f274a61c0734853c6688c83d495ed4884b40847f3fbde58f7c29",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/2921473440",
+      "name": "Dr. Amri Mubarok Hasibuan",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/3230002508",
+      "name": "Rumah Sakit Umum Melati",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/4283487789",
+      "name": "SD St. Antonius II",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SD+St.+Antonius+II+Medan",
+      "evidence_file": "school_search/node_4283487789.html",
+      "sha256": "8e853a2383bef5144a19ca5d16bb5682daf9f02140f8a6b0a544eef1b21ca950",
+      "candidates": [
+        {
+          "name": "SD SWASTA ST. ANTONIUS II",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210509?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSD%2520St.%2520Antonius%2520II%2520Medan",
+          "official_id": "10210509"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "node/4330501017",
+      "name": "asrama al azhar",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=asrama+al+azhar+Medan",
+      "evidence_file": "school_search/node_4330501017.html",
+      "sha256": "b86788d06b61eb9d29e3cc683b37383e962c182f38a61b221902128e389d675b",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/4548041623",
+      "name": "SMK Negeri 1 Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMK+Negeri+1+Medan",
+      "evidence_file": "school_search/node_4548041623.html",
+      "sha256": "f13fd61b38614a2e600ee03b7a5dbef218d1aaca715a48946bb6b28ff885513e",
+      "candidates": [
+        {
+          "name": "SMK NEGERI 1 MEDANG DERAS",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69948251?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "69948251"
+        },
+        {
+          "name": "SMK NEGERI 1 BANDAR BARU",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10112855?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10112855"
+        },
+        {
+          "name": "SMK Negeri 1 Dolok Merawan",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69852824?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "69852824"
+        },
+        {
+          "name": "SMK NEGERI 1 IDI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10110578?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10110578"
+        },
+        {
+          "name": "SMK NEGERI 1 JEUMPA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10107109?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10107109"
+        },
+        {
+          "name": "SMK NEGERI 1 JEUNIEB",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10107107?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10107107"
+        },
+        {
+          "name": "SMK NEGERI 1 LHOKSUKON",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10101355?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10101355"
+        },
+        {
+          "name": "SMK NEGERI 1 PASIE RAJA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10102772?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10102772"
+        },
+        {
+          "name": "SMK NEGERI 1 PERCUT SEI TUAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10214028?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10214028"
+        },
+        {
+          "name": "SMK NEGERI 1 PEUREULAK",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10113344?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10113344"
+        },
+        {
+          "name": "SMK NEGERI 1 PEUREULAK TIMUR",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10113346?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10113346"
+        },
+        {
+          "name": "SMK NEGERI 1 SIMPANG MAMPLAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69757212?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "69757212"
+        },
+        {
+          "name": "SMK NEGERI 1 SIMPANG ULIM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10110606?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10110606"
+        },
+        {
+          "name": "SMK NEGERI 1 TRUMON TIMUR",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10102743?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10102743"
+        },
+        {
+          "name": "SMK NEGERI 13 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69728769?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "69728769"
+        },
+        {
+          "name": "SMK NEGERI 14 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69727923?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "69727923"
+        },
+        {
+          "name": "SMK SWASTA BINA TARUNA 1 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211072?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211072"
+        },
+        {
+          "name": "SMK SWASTA DWITUNGGAL 1 TANJUNG MORAWA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10214036?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10214036"
+        },
+        {
+          "name": "SMK Swasta Harapan Mekar 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211208?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211208"
+        },
+        {
+          "name": "SMK SWASTA NUR HASANAH 1 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259152?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10259152"
+        },
+        {
+          "name": "SMK SWASTA TELADAN SUMATERA UTARA 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210781?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10210781"
+        },
+        {
+          "name": "SMKN 1 BUAHDUA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20251887?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "20251887"
+        },
+        {
+          "name": "SMKN 1 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210976?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10210976"
+        },
+        {
+          "name": "SMKN 1 PERBAUNGAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10262365?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10262365"
+        },
+        {
+          "name": "SMKN 1 RAO SELATAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10307598?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10307598"
+        },
+        {
+          "name": "SMKN 1 SIABU",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10260042?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10260042"
+        },
+        {
+          "name": "SMKN 1 SITIUNG",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69853536?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "69853536"
+        },
+        {
+          "name": "SMKN 1 SUMEDANG",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20208393?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "20208393"
+        },
+        {
+          "name": "SMKN 10 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211074?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211074"
+        },
+        {
+          "name": "SMKN 11 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210774?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10210774"
+        },
+        {
+          "name": "SMKN 12 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10258082?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10258082"
+        },
+        {
+          "name": "SMKN PERTANIAN PEMBANGUNAN 1 KUALUH SELATAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10261408?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10261408"
+        },
+        {
+          "name": "SMKS AL-WASHLIYAH PASAR SENEN 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210979?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10210979"
+        },
+        {
+          "name": "SMKS BINA BERSAUDARA 1 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211247?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211247"
+        },
+        {
+          "name": "SMKS INDONESIA MEMBANGUN 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211211?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211211"
+        },
+        {
+          "name": "SMKS MAARIF 1 SUMEDANG",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20235637?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "20235637"
+        },
+        {
+          "name": "SMKS MARKUS 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211276?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211276"
+        },
+        {
+          "name": "SMKS MUHAMADIYAH 1 SUMEDANG",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20208397?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "20208397"
+        },
+        {
+          "name": "SMKS PARULIAN 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211262?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211262"
+        },
+        {
+          "name": "SMKS PATRIOT 1 BEKASI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20223134?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "20223134"
+        },
+        {
+          "name": "SMKS PENCAWAN 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211265?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211265"
+        },
+        {
+          "name": "SMKS PERKASA 1 SUMEDANG",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20208403?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "20208403"
+        },
+        {
+          "name": "SMKS PRAYATNA 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259044?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10259044"
+        },
+        {
+          "name": "SMKS RAKSANA 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210788?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10210788"
+        },
+        {
+          "name": "SMKN 13 KOTA BEKASI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69973606?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "69973606"
+        },
+        {
+          "name": "SMKS 1 TI MEDAN PUTRI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211205?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211205"
+        },
+        {
+          "name": "SMKS BAYU PERTIWI 1 BM SUNGGAL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10214031?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10214031"
+        },
+        {
+          "name": "SMKS DHARMA BAKTI 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211256?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211256"
+        },
+        {
+          "name": "SMKS DWIWARNA 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211258?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211258"
+        },
+        {
+          "name": "SMKS MEDAN AREA 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211277?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211277"
+        },
+        {
+          "name": "SMKS NAHDATUL ULAMA 1 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/60728991?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "60728991"
+        },
+        {
+          "name": "SMKS NAHDLATUL ULAMA 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211287?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10211287"
+        },
+        {
+          "name": "SMKS SILOAM 1",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210779?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Negeri%25201%2520Medan",
+          "official_id": "10210779"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "node/4908742230",
+      "name": "Medan-Banda Aceh",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/6813348786",
+      "name": "PT. Bintang Utara 1968 Harjosari I",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/7428850497",
+      "name": "Apotek K24",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/7913372797",
+      "name": "Medan",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9467717231",
+      "name": "SD-SMP Sutomo 2",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SD-SMP+Sutomo+2+Medan",
+      "evidence_file": "school_search/node_9467717231.html",
+      "sha256": "37f766e9fccf0105bc63ed8d5f884a7f8079d47ffa4445e6066c5d5fbdab3621",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/9468196104",
+      "name": "Apotek New Harapan",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9648346863",
+      "name": "Bintang I",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9776374585",
+      "name": "Apotek Dety",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9776396509",
+      "name": "Inti",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9776407349",
+      "name": "Kimia Farma",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9778329089",
+      "name": "Universitas Sari Mutiara Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Universitas+Sari+Mutiara+Medan",
+      "evidence_file": "school_search/node_9778329089.html",
+      "sha256": "56290dbdc6a330ec40eeb164453395bd08a09b46310e525eee97c855f1eb4b9f",
+      "candidates": [
+        {
+          "name": "Universitas Sari Mutiara Indonesia",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/011045?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DUniversitas%2520Sari%2520Mutiara%2520Medan",
+          "official_id": "011045"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "node/9780654914",
+      "name": "TK Islam",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=TK+Islam+Medan",
+      "evidence_file": "school_search/node_9780654914.html",
+      "sha256": "170206c839421141d07fbd4e4265908e332e9988fd2706dfa570086fbef111eb",
+      "candidates": [
+        {
+          "name": "TAMAN KANAK-KANAK SWASTA ISLAM TERPADU ARISA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69796536?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69796536"
+        },
+        {
+          "name": "TK  SWASTA ISLAM TERPADU IQRA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69913736?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69913736"
+        },
+        {
+          "name": "TK ALAM ISLAM TERPADU An Naas",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70060002?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70060002"
+        },
+        {
+          "name": "TK ANNAJWA ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70064310?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70064310"
+        },
+        {
+          "name": "TK AT THORIQ ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70060909?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70060909"
+        },
+        {
+          "name": "TK BANI UMAR ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70046618?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70046618"
+        },
+        {
+          "name": "TK CIKAL CENDIKIA ISLAMI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70047557?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70047557"
+        },
+        {
+          "name": "TK INKLUSI INSPIRASI ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70035511?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70035511"
+        },
+        {
+          "name": "TK ISLAM ADDINI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259205?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259205"
+        },
+        {
+          "name": "TK ISLAM AL ANSHAR",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69912633?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69912633"
+        },
+        {
+          "name": "TK ISLAM AL AZKA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70062845?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70062845"
+        },
+        {
+          "name": "TK ISLAM AL HIDAYAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20616557?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20616557"
+        },
+        {
+          "name": "TK ISLAM AL HUMAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70048208?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70048208"
+        },
+        {
+          "name": "TK ISLAM AL IKHLASH TAQWA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10260225?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10260225"
+        },
+        {
+          "name": "TK ISLAM AL-ACHNAT",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69828563?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69828563"
+        },
+        {
+          "name": "TK ISLAM AL-AZHAR HARAPAN INDAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69881171?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69881171"
+        },
+        {
+          "name": "TK ISLAM AL-IKHLAS",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69828546?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69828546"
+        },
+        {
+          "name": "TK ISLAM AL-INAYAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20259752?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20259752"
+        },
+        {
+          "name": "TK ISLAM ALBAROKAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70034836?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70034836"
+        },
+        {
+          "name": "TK ISLAM ALCHOIR II",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20266019?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20266019"
+        },
+        {
+          "name": "TK ISLAM ALHAFI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70052532?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70052532"
+        },
+        {
+          "name": "TK ISLAM AN-NIDA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259301?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259301"
+        },
+        {
+          "name": "TK ISLAM ANANDA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20266027?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20266027"
+        },
+        {
+          "name": "TK ISLAM AQILA ZAHRA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69803576?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69803576"
+        },
+        {
+          "name": "TK ISLAM AR RAAFI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70023965?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70023965"
+        },
+        {
+          "name": "TK ISLAM ASSALAAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20259696?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20259696"
+        },
+        {
+          "name": "TK ISLAM DAYAH TGK.MUHAMMAD DAWOD BEUREU EH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69918899?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69918899"
+        },
+        {
+          "name": "TK ISLAM FAJAR MEUTIA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69909450?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69909450"
+        },
+        {
+          "name": "TK ISLAM FIRDAUS",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20615276?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20615276"
+        },
+        {
+          "name": "TK ISLAM GEMA NURANI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69802508?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69802508"
+        },
+        {
+          "name": "TK ISLAM HIDAYATURRAHMAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/74689700?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "74689700"
+        },
+        {
+          "name": "TK ISLAM IBNU QOYYIM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/73883829?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "73883829"
+        },
+        {
+          "name": "TK ISLAM KREATIF MENTARI MADANI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69992424?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69992424"
+        },
+        {
+          "name": "TK ISLAM MADINAH SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70045453?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70045453"
+        },
+        {
+          "name": "TK ISLAM MUDA PUTU",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69892345?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69892345"
+        },
+        {
+          "name": "TK ISLAM NURUL FADHILAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20266055?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20266055"
+        },
+        {
+          "name": "TK ISLAM NURUL HIDAYAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70011525?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70011525"
+        },
+        {
+          "name": "TK ISLAM PLUS AL IHSAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69900277?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69900277"
+        },
+        {
+          "name": "TK ISLAM PLUS DARUL QURAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69931556?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69931556"
+        },
+        {
+          "name": "TK ISLAM PLUS YA BUNAYYA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69931606?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69931606"
+        },
+        {
+          "name": "TK ISLAM PONDOK SAKINAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69902721?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69902721"
+        },
+        {
+          "name": "TK ISLAM PUNTEUET",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69910896?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69910896"
+        },
+        {
+          "name": "TK ISLAM RAIHAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20259882?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20259882"
+        },
+        {
+          "name": "TK ISLAM RUMAH BASMAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70038152?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70038152"
+        },
+        {
+          "name": "TK Islam Sejahtera VI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69792108?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69792108"
+        },
+        {
+          "name": "TK ISLAM TERPADU AL JABAR",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70004868?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70004868"
+        },
+        {
+          "name": "TK ISLAM TERPADU AL QAHERA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70040105?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70040105"
+        },
+        {
+          "name": "TK ISLAM TERPADU AZHURA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70060213?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70060213"
+        },
+        {
+          "name": "TK ISLAM TERPADU CENDIKIA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69937867?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69937867"
+        },
+        {
+          "name": "TK ISLAM TERPADU DARUL MUKHLISHIN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69828509?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69828509"
+        },
+        {
+          "name": "TK ISLAM TERPADU GERANIO",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70027942?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70027942"
+        },
+        {
+          "name": "TK ISLAM TERPADU SJECH MAHMUD AIR JAMBU",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70050866?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70050866"
+        },
+        {
+          "name": "TK ISLAM TGK CHIK DIPUTU",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69892346?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69892346"
+        },
+        {
+          "name": "TK NA.ZI.FA 2 ISLAMIC INTELLIGENT SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70061594?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70061594"
+        },
+        {
+          "name": "TK NA.ZI.FA ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70001820?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70001820"
+        },
+        {
+          "name": "TK NURUL ISLAM INDONESIA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259304?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259304"
+        },
+        {
+          "name": "TK PEMBANGUN DIDIKAN ISLAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259220?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259220"
+        },
+        {
+          "name": "TK SEMESTA MANDIRI ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70034540?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70034540"
+        },
+        {
+          "name": "TK SWASTA AR-RAHMAH ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69974271?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69974271"
+        },
+        {
+          "name": "TK SWASTA HARAPAN ISLAMIYAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259140?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259140"
+        },
+        {
+          "name": "TK SWASTA HARAPAN ISLAMIYAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69936140?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69936140"
+        },
+        {
+          "name": "TK SWASTA ISLAM AL-AZHAR ASY-SYARIF MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70064577?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70064577"
+        },
+        {
+          "name": "TK SWASTA ISLAM AULIA SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69972194?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69972194"
+        },
+        {
+          "name": "TK SWASTA ISLAM BINA TARUNA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69985235?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69985235"
+        },
+        {
+          "name": "TK SWASTA ISLAM DERMAWAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69797405?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69797405"
+        },
+        {
+          "name": "TK SWASTA ISLAM KHAIRUL IMAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69797325?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69797325"
+        },
+        {
+          "name": "TK SWASTA ISLAM NUR IHSAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69797323?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69797323"
+        },
+        {
+          "name": "TK SWASTA ISLAM PERMATA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69902784?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69902784"
+        },
+        {
+          "name": "TK SWASTA ISLAM SAHARA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259303?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259303"
+        },
+        {
+          "name": "TK SWASTA ISLAM SITI HAJAR",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69797415?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69797415"
+        },
+        {
+          "name": "TK SWASTA ISLAM TERPADU AL KHALISH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69964978?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69964978"
+        },
+        {
+          "name": "TK SWASTA ISLAM TERPADU HIKMATUL FADHILLAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69797308?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69797308"
+        },
+        {
+          "name": "TK SWASTA ISLAMIYAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/70054378?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "70054378"
+        },
+        {
+          "name": "TK SWASTA PLUS ULUL ILMI ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69966294?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69966294"
+        },
+        {
+          "name": "TK SWASTA SYARIF AR RASYID ISLAMIC SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69963686?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69963686"
+        },
+        {
+          "name": "TK. ISLAM ALHIDAYATUL MUNAWWAROH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69792123?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69792123"
+        },
+        {
+          "name": "ISLAM AL-ACHNAT",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69793331?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69793331"
+        },
+        {
+          "name": "Islam Ananda",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20271953?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20271953"
+        },
+        {
+          "name": "ISLAM DARUL MUKHLISHIN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69793306?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69793306"
+        },
+        {
+          "name": "Islam Nurul Fadhillah",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20271961?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20271961"
+        },
+        {
+          "name": "Islam Plus Al Ihsan",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20271952?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20271952"
+        },
+        {
+          "name": "Islam Plus Dhiya Ulhaq",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20271942?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20271942"
+        },
+        {
+          "name": "Islam Sejahtera VI",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20271954?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20271954"
+        },
+        {
+          "name": "Islam Terpadu Gema Nurani",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20271946?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20271946"
+        },
+        {
+          "name": "Islam Terpadu Khaerunnisa",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20271955?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20271955"
+        },
+        {
+          "name": "THE BEST ISLAMIC GENERATION",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69797382?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69797382"
+        },
+        {
+          "name": "TK ISLAM AFIFIYAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10260056?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10260056"
+        },
+        {
+          "name": "TK ISLAM AL- IHSAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20259751?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20259751"
+        },
+        {
+          "name": "TK ISLAM AN - NUR",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259228?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259228"
+        },
+        {
+          "name": "TK ISLAM AN-NUR",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259877?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259877"
+        },
+        {
+          "name": "TK ISLAM ANANDA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20266026?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20266026"
+        },
+        {
+          "name": "TK ISLAM AR-RIZKY",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10261414?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10261414"
+        },
+        {
+          "name": "TK ISLAM AS SOFRYIN MUQYT MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69912119?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69912119"
+        },
+        {
+          "name": "TK ISLAM AS-SYIFA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/20266033?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "20266033"
+        },
+        {
+          "name": "TK ISLAM DARUL BAHAR",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69909454?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69909454"
+        },
+        {
+          "name": "TK ISLAM JAMIATUL RAHMAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10309091?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10309091"
+        },
+        {
+          "name": "TK ISLAM MUKHLIS HIDAYAH",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10496673?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10496673"
+        },
+        {
+          "name": "TK ISLAM NUR IHSAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259967?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10259967"
+        },
+        {
+          "name": "TK ISLAM NURUL IKHLAS KAUMAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10310605?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "10310605"
+        },
+        {
+          "name": "TK ISLAM NURUL IMAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69849916?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Islam%2520Medan",
+          "official_id": "69849916"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "node/9780827923",
+      "name": "Praktek Drg. D. Etymurti M",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9780827928",
+      "name": "TK SD SMP SMA Wage Rudolf Supratman 2",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=TK+SD+SMP+SMA+Wage+Rudolf+Supratman+2+Medan",
+      "evidence_file": "school_search/node_9780827928.html",
+      "sha256": "ce9e0f33f837b1618ad2009898e103ae713d5f2eb52ea9aa96b5e813a7d68bd0",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/9781068686",
+      "name": "Praktek Dr. Risman F. Kaban, SpOG",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9781068690",
+      "name": "Apotek Citra Aganta",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9781068700",
+      "name": "Universitas MBP Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Universitas+MBP+Medan",
+      "evidence_file": "school_search/node_9781068700.html",
+      "sha256": "2b4422441e0d915d929244aab404d4f380457fca8240b1838ebe3fae3a8cbafa",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/9800497923",
+      "name": "Taman Kanak-Kanak Letjen Haryono",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Taman+Kanak-Kanak+Letjen+Haryono+Medan",
+      "evidence_file": "school_search/node_9800497923.html",
+      "sha256": "ba655a2e481d4ec7e386b5dd13b9f7426e141b6a5d0728fad3278d89ca8a4956",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/9800866124",
+      "name": "Praktek Kasih Ibu Tanjung Rejo",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9801758280",
+      "name": "Halte Medan Mall",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9803203500",
+      "name": "Bimbel SSC Iskandar Muda 2",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Bimbel+SSC+Iskandar+Muda+2+Medan",
+      "evidence_file": "school_search/node_9803203500.html",
+      "sha256": "6e4341568c94c5dcff9bcbb70347d7e5e8d6e4832b5239842c7b2ca11a47cb75",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/9803490757",
+      "name": "Halte Ramayana Pringgan",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9805340911",
+      "name": "SMP Muhammadiyah 7 Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMP+Muhammadiyah+7+Medan",
+      "evidence_file": "school_search/node_9805340911.html",
+      "sha256": "a0b163c76a1f5aebc89a42a99198ea773a7af2dd6be8cfc68917b5066d141c9d",
+      "candidates": [
+        {
+          "name": "SMP MUHAMMADIYAH 47 SUNGGAL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10213868?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMP%2520Muhammadiyah%25207%2520Medan",
+          "official_id": "10213868"
+        },
+        {
+          "name": "SMP MUHAMMADIYAH 57",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10239054?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMP%2520Muhammadiyah%25207%2520Medan",
+          "official_id": "10239054"
+        },
+        {
+          "name": "SMP MUHAMMADIYAH 7",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10257325?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMP%2520Muhammadiyah%25207%2520Medan",
+          "official_id": "10257325"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "node/9805542679",
+      "name": "SMA Muhammadiyah 1 Majelis Pendidikan Dasar Dan Menengah Muhammadiyah Kota Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMA+Muhammadiyah+1+Majelis+Pendidikan+Dasar+Dan+Menengah+Muhammadiyah+Kota+Medan",
+      "evidence_file": "school_search/node_9805542679.html",
+      "sha256": "acaf8025d218f118f344cad512fb7807c41c403241808a5230ff3ab7f4c9419c",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/9805692600",
+      "name": "Bimbingan Belajar Eureka",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Bimbingan+Belajar+Eureka+Medan",
+      "evidence_file": "school_search/node_9805692600.html",
+      "sha256": "6d0719febbef254e5ef9a9f70dd1033c69f450d704234a09d912fca2849d6ef5",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "node/9807670530",
+      "name": "Dr. Amir, SpKJ",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/9807736668",
+      "name": "Dr. Beaute Kota Matsum III",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/10270743096",
+      "name": "",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "node/10270743097",
+      "name": "",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "node/10991755083",
+      "name": "Taman Bermain",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/11043261306",
+      "name": "Local buses to Berastagi",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/11242557638",
+      "name": "BTN bus to Kutacane - 100000Rp - leave when full",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/11666853870",
+      "name": "Halte Terminal Pinang Baris",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/11670308723",
+      "name": "Halte SM Raja",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/12299718595",
+      "name": "Taman Sri deli",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/12299728929",
+      "name": "Terminal amplas",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/13586572210",
+      "name": "Helvetia",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/13609535000",
+      "name": "Cipta Sehat",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/13691709633",
+      "name": "Klink Romauli ZR",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "node/14067456715",
+      "name": "SDN 060815",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SDN+060815+Medan",
+      "evidence_file": "school_search/node_14067456715.html",
+      "sha256": "450c24d480934502243519867208441a56470af677752e5b36841100e849a721",
+      "candidates": [
+        {
+          "name": "UPT SD NEGERI 060815",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10209892?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSDN%2520060815%2520Medan",
+          "official_id": "10209892"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/28896327",
+      "name": "Lapangan Merdeka",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/204977937",
+      "name": "Pangkalan Udara Soewondo",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/229238534",
+      "name": "Yayasan Timbul Jaya",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Yayasan+Timbul+Jaya+Medan",
+      "evidence_file": "school_search/way_229238534.html",
+      "sha256": "46d30df1d5e372517947b14f3147bd775385f77043cc1bc34836dde468a2564e",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/242781995",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/265390915",
+      "name": "Taman Teladan",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/267138155",
+      "name": "",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/267138157",
+      "name": "",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/267277055",
+      "name": "Prime One School Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Prime+One+School+Medan",
+      "evidence_file": "school_search/way_267277055.html",
+      "sha256": "b741694670262cefa83b15c16451e19896bc47b36338952a25bb9a47013d9959",
+      "candidates": [
+        {
+          "name": "Sekolah Menengah Pertama Primeone School",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10257986?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPrime%2520One%2520School%2520Medan",
+          "official_id": "10257986"
+        },
+        {
+          "name": "Sekolah Dasar Primeone School",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10257985?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPrime%2520One%2520School%2520Medan",
+          "official_id": "10257985"
+        },
+        {
+          "name": "Sekolah Menengah Atas Primeone School",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10259956?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPrime%2520One%2520School%2520Medan",
+          "official_id": "10259956"
+        },
+        {
+          "name": "TK SWASTA PRIMEONE SCHOOL",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69932701?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPrime%2520One%2520School%2520Medan",
+          "official_id": "69932701"
+        },
+        {
+          "name": "Prime One School",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/90101081?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPrime%2520One%2520School%2520Medan",
+          "official_id": "90101081"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/267277057",
+      "name": "Taman Asrama Haji",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/270038121",
+      "name": "SDN IMPRES 064992",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SDN+IMPRES+064992+Medan",
+      "evidence_file": "school_search/way_270038121.html",
+      "sha256": "65ab14333ca3efdc5b20610d634c195f37629eb08288ec50c67178ec9efd4717",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/275294003",
+      "name": "Pesantren Ar-Raudatul Hasanah",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Pesantren+Ar-Raudatul+Hasanah+Medan",
+      "evidence_file": "school_search/way_275294003.html",
+      "sha256": "f843338e284533d6acb7d96cf538d78bb72b58a8621dfe14a41cd4b3d999614a",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/288138764",
+      "name": "Kebun Binatang Medan",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/288593823",
+      "name": "Taman Pendidikan Islam",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Taman+Pendidikan+Islam+Medan",
+      "evidence_file": "school_search/way_288593823.html",
+      "sha256": "c6a808ccad9156ead58abd7d83e6135addcf2742e6d78ecf6bbae108d07432b2",
+      "candidates": [
+        {
+          "name": "MAS TAMAN PENDIDIKAN ISLAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/60728320?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTaman%2520Pendidikan%2520Islam%2520Medan",
+          "official_id": "60728320"
+        },
+        {
+          "name": "MTSS TAMAN PENDIDIKAN ISLAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/60727908?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTaman%2520Pendidikan%2520Islam%2520Medan",
+          "official_id": "60727908"
+        },
+        {
+          "name": "SD SWASTA TAMAN PENDIDIKAN ISLAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210491?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTaman%2520Pendidikan%2520Islam%2520Medan",
+          "official_id": "10210491"
+        },
+        {
+          "name": "SLB ABC TAMAN PENDIDIKAN ISLAM",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10261798?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTaman%2520Pendidikan%2520Islam%2520Medan",
+          "official_id": "10261798"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/288595703",
+      "name": "Yayasan Madrasah Diniyah",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Yayasan+Madrasah+Diniyah+Medan",
+      "evidence_file": "school_search/way_288595703.html",
+      "sha256": "8941e1d55c2461e46e04a4d8256ac4b07cfce5836164400c12f7318c39181700",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/288596118",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/288596135",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/288596702",
+      "name": "Apotek Bangka Farma",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/288721154",
+      "name": "Rumah Sakit Setia Budi",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/288728180",
+      "name": "Apotik Harapan",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/289102197",
+      "name": "Politeknik Negeri Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Politeknik+Negeri+Medan",
+      "evidence_file": "school_search/way_289102197.html",
+      "sha256": "18808dccda8032b2659ce3914d541d64b8fd5058f04f2244aba6c21470db87e1",
+      "candidates": [
+        {
+          "name": "Politeknik Negeri Medan",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/005003?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPoliteknik%2520Negeri%2520Medan",
+          "official_id": "005003"
+        },
+        {
+          "name": "POLITEKNIK NEGERI MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10215346?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPoliteknik%2520Negeri%2520Medan",
+          "official_id": "10215346"
+        },
+        {
+          "name": "Politeknik Negeri Lhokseumawe",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/005016?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPoliteknik%2520Negeri%2520Medan",
+          "official_id": "005016"
+        },
+        {
+          "name": "POLITEKNIK NEGERI LHOKSEUMAWE",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10107573?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DPoliteknik%2520Negeri%2520Medan",
+          "official_id": "10107573"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/289693005",
+      "name": "Perguruan WR. Supratman",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Perguruan+WR.+Supratman+Medan",
+      "evidence_file": "school_search/way_289693005.html",
+      "sha256": "24c0eb31a2de85d384134624c2746456c1106eede5d7cdded2fe83a181d11ac1",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/326373072",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/331856258",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/337026960",
+      "name": "Lapangan Gajah Mada",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/339191129",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/427989438",
+      "name": "Taman Tjong Yong Hian",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/437300941",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/549866241",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/629323755",
+      "name": "Puskesmas Padang Bulan",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/630152919",
+      "name": "SD Negeri 060856 Medan Perjuangan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SD+Negeri+060856+Medan+Perjuangan",
+      "evidence_file": "school_search/way_630152919.html",
+      "sha256": "252e9be144db32bbf69e8748206f6b44aea58105f0dcf5189b24c4f50061447c",
+      "candidates": [
+        {
+          "name": "UPT SD NEGERI 060856",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10258045?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSD%2520Negeri%2520060856%2520Medan%2520Perjuangan",
+          "official_id": "10258045"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/630373631",
+      "name": "MDA Muhammadiyah 27 Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=MDA+Muhammadiyah+27+Medan",
+      "evidence_file": "school_search/way_630373631.html",
+      "sha256": "847c2cd077deadc806c9093040268371c514b1432d9d432faaa89b64e2d78635",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/630769784",
+      "name": "UPT Puskesmas Tegal Sari",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/631695399",
+      "name": "RS Umum Muhammadiyah",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/631930722",
+      "name": "PO Medan Jaya Harjosari II",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/632603621",
+      "name": "TK Jabal Rahmah Mulia",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=TK+Jabal+Rahmah+Mulia+Medan",
+      "evidence_file": "school_search/way_632603621.html",
+      "sha256": "8b5d18e248e6557a5d0bae3a4ba7efee2787f5af12a7a7addd466615bc459db2",
+      "candidates": [
+        {
+          "name": "TK SWASTA JABAL RAHMAH MULIA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69964982?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DTK%2520Jabal%2520Rahmah%2520Mulia%2520Medan",
+          "official_id": "69964982"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/633353469",
+      "name": "Klinik Jenda Malem",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/636180036",
+      "name": "RS Umum Ridos Medan Tenggara",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/636495118",
+      "name": "Klinik Pratama Kurnia Mega Mas",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/636495839",
+      "name": "Puskesmas Sukaramai",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/636709106",
+      "name": "",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/636709546",
+      "name": "Bambu Dua Clinic",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/636710926",
+      "name": "SMK Swasta Imelda",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMK+Swasta+Imelda+Medan",
+      "evidence_file": "school_search/way_636710926.html",
+      "sha256": "ae42c08d05d45068d7de2e721082b3aac59a35637922339c40e8bfd559a3ceac",
+      "candidates": [
+        {
+          "name": "SMK SWASTA  IMELDA MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69727256?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Swasta%2520Imelda%2520Medan",
+          "official_id": "69727256"
+        },
+        {
+          "name": "SMK SWASTA KESEHATAN IMELDA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69937371?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Swasta%2520Imelda%2520Medan",
+          "official_id": "69937371"
+        },
+        {
+          "name": "SMK SWASTA PARIWISATA IMELDA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/69938168?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMK%2520Swasta%2520Imelda%2520Medan",
+          "official_id": "69938168"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/636711524",
+      "name": "Dental Police",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/650635042",
+      "name": "",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/650842022",
+      "name": "RSIA Sri Ratu",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/650851297",
+      "name": "Universitas Prima Indonesia",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Universitas+Prima+Indonesia+Medan",
+      "evidence_file": "school_search/way_650851297.html",
+      "sha256": "1bce1d7b1fe30fca19987e5046955cf9a4aacb909425585fb73dd4e8c7741afa",
+      "candidates": [
+        {
+          "name": "Universitas Prima Indonesia",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/011033?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DUniversitas%2520Prima%2520Indonesia%2520Medan",
+          "official_id": "011033"
+        },
+        {
+          "name": "UNIVERSITAS PRIMA INDONESIA",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10215421?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DUniversitas%2520Prima%2520Indonesia%2520Medan",
+          "official_id": "10215421"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/670863686",
+      "name": "HALTE",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/674862364",
+      "name": "Taman Lingkaran Biru",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/674893888",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/675937664",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/680498834",
+      "name": "",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/782914980",
+      "name": "RSU Royal Prima",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/782970770",
+      "name": "Rumah Sakit Santa Elisabeth Medan",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/794617391",
+      "name": "Apotek K24",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/817165718",
+      "name": "Taman Raga Ria",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/907968663",
+      "name": "Stasiun Medan",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/959683079",
+      "name": "STMIK-STIE Mikroskil",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=STMIK-STIE+Mikroskil+Medan",
+      "evidence_file": "school_search/way_959683079.html",
+      "sha256": "6ea98dc5d4c7c99a735c138f057d0803f4cb0a0065bd236e18735295cff859f3",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/959683084",
+      "name": "Mikroskil Robotic Centre-Kampus B",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Mikroskil+Robotic+Centre-Kampus+B+Medan",
+      "evidence_file": "school_search/way_959683084.html",
+      "sha256": "93e842f70cc2b2ec3577246b3ba94392ff877a6cb1e71bb302a8a78f7e5bec88",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/959706645",
+      "name": "Klinik Medica",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/960013354",
+      "name": "Pool Bus Kurnia Sei Sikambing B",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/960632624",
+      "name": "TK - SD - SMP - Perguruan Katolik Assisi",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=TK+-+SD+-+SMP+-+Perguruan+Katolik+Assisi+Medan",
+      "evidence_file": "school_search/way_960632624.html",
+      "sha256": "dd8c2b1c949cfc845c54b144304aacb67ad3ecfd0d774ee1e5fcfac042a457e3",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/961515385",
+      "name": "Klinik Adisma Husada",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/961782713",
+      "name": "Laboratorium RSU Bunda Thamrin Medan",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/961788761",
+      "name": "Dr Adrian Khu",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/961904112",
+      "name": "Sekolah Budi Murni Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=Sekolah+Budi+Murni+Medan",
+      "evidence_file": "school_search/way_961904112.html",
+      "sha256": "8fc65ba585fc5b1c247323bfc508262cea5f247345441a6218e0dc151c82cf42",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/962091719",
+      "name": "Royal Maternity General Hospital",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/962164958",
+      "name": "Rumah Sakit Materna",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/971856776",
+      "name": "Klinik Helvetia III",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/993846922",
+      "name": "SMK Farmasi Pharmaca",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMK+Farmasi+Pharmaca+Medan",
+      "evidence_file": "school_search/way_993846922.html",
+      "sha256": "078b8df723cb6e5f137b5a8985fd02a6f6f0de2323142cecf3e22fb419fad72a",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/1012463935",
+      "name": "City Railway Station",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1026671819",
+      "name": "SMP Swasta Santo Thomas 1 Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMP+Swasta+Santo+Thomas+1+Medan",
+      "evidence_file": "school_search/way_1026671819.html",
+      "sha256": "e18237a84361849b3151166d0306cf2b7fdb21747989414ea57b15b4a59f7f6d",
+      "candidates": [
+        {
+          "name": "SMP SWASTA SANTO THOMAS 1 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10211008?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMP%2520Swasta%2520Santo%2520Thomas%25201%2520Medan",
+          "official_id": "10211008"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1040541158",
+      "name": "SMP Negeri 45 Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMP+Negeri+45+Medan",
+      "evidence_file": "school_search/way_1040541158.html",
+      "sha256": "1bdd69aa7d9b1fdde26f7c67534fe247920b2d3b403141dc2cfe7bbbdc892eb2",
+      "candidates": [
+        {
+          "name": "UPT SMP NEGERI 45 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210995?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMP%2520Negeri%252045%2520Medan",
+          "official_id": "10210995"
+        },
+        {
+          "name": "SMP YAPENA 45",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10220937?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMP%2520Negeri%252045%2520Medan",
+          "official_id": "10220937"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1040550840",
+      "name": "SMA Swasta Hangtuah",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMA+Swasta+Hangtuah+Medan",
+      "evidence_file": "school_search/way_1040550840.html",
+      "sha256": "16905f59cde70ba0cb4e07a7ad5c2541d0297e3a30d83077f8620b3261ff7f54",
+      "candidates": [],
+      "search_status": "No candidate returned"
+    },
+    {
+      "id": "way/1040556927",
+      "name": "SMP Negeri 25 Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMP+Negeri+25+Medan",
+      "evidence_file": "school_search/way_1040556927.html",
+      "sha256": "92f8d8aaa700cebedc3989a8ee2c5e743cd23700ea81b96434a5b6de1d0e53af",
+      "candidates": [
+        {
+          "name": "UPT SMP NEGERI 25 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210944?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMP%2520Negeri%252025%2520Medan",
+          "official_id": "10210944"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1040558133",
+      "name": "Taman Maharani",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1040760659",
+      "name": "SD Negeri 060799",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SD+Negeri+060799+Medan",
+      "evidence_file": "school_search/way_1040760659.html",
+      "sha256": "473e2b949ab75c8e33488599b0c39fbd3795028e844b561c392cb7af08346584",
+      "candidates": [
+        {
+          "name": "UPT SD NEGERI 060799",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10209911?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSD%2520Negeri%2520060799%2520Medan",
+          "official_id": "10209911"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1042974510",
+      "name": "Warna Warna",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1044794043",
+      "name": "RS Eshmun",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1044794048",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/1052345515",
+      "name": "RS Murni Teguh",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1052882246",
+      "name": "Toko Obat Murni",
+      "category": "Kesehatan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1054988235",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/1057832145",
+      "name": "Katamso Land",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1330877388",
+      "name": "TAMAN RUSA USU",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1342068523",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/1393445376",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/1399479079",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/1399479080",
+      "name": "",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/1446646603",
+      "name": "Taman Kompleks Perumahan Pegawai Pemdasu",
+      "category": "Ruang Terbuka",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Needs agency/survey evidence"
+    },
+    {
+      "id": "way/1455701764",
+      "name": "SD Negeri 067265",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SD+Negeri+067265+Medan",
+      "evidence_file": "school_search/way_1455701764.html",
+      "sha256": "d3553c71c82e37d7deccb4b5462bf1bc0987616fdcfb04c7132d26de43ca57c3",
+      "candidates": [
+        {
+          "name": "UPT SD NEGERI 067265",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210148?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSD%2520Negeri%2520067265%2520Medan",
+          "official_id": "10210148"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1455767185",
+      "name": "SD Negeri 060953",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SD+Negeri+060953+Medan",
+      "evidence_file": "school_search/way_1455767185.html",
+      "sha256": "38ec96dbadcb0170b19c4833c54b6c606e9c5b32d40da5b78218690e68cdef24",
+      "candidates": [
+        {
+          "name": "UPT SD NEGERI 060953",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10209831?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSD%2520Negeri%2520060953%2520Medan",
+          "official_id": "10209831"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1455930330",
+      "name": "SD Negeri 064009",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SD+Negeri+064009+Medan",
+      "evidence_file": "school_search/way_1455930330.html",
+      "sha256": "b0b79d2169a8ea8949a1a2f3ea7f5fc902b68932a9de87f53f83008ad1e1ca16",
+      "candidates": [
+        {
+          "name": "UPT SD NEGERI 064009",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10209793?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSD%2520Negeri%2520064009%2520Medan",
+          "official_id": "10209793"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1456025639",
+      "name": "SD Negeri 067261",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SD+Negeri+067261+Medan",
+      "evidence_file": "school_search/way_1456025639.html",
+      "sha256": "f71b48bc43ddb37ee22759a9389cab6b6b8f7c67acf83bd73bac20dd336667f4",
+      "candidates": [
+        {
+          "name": "UPT SD NEGERI 067261",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10220846?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSD%2520Negeri%2520067261%2520Medan",
+          "official_id": "10220846"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1460004798",
+      "name": "SMP Negeri 32 Medan",
+      "category": "Pendidikan",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/cari?q=SMP+Negeri+32+Medan",
+      "evidence_file": "school_search/way_1460004798.html",
+      "sha256": "af43d2fd0b0dd15d99d8e351bc8d376bd613c3772b8413939e5a1367982acec3",
+      "candidates": [
+        {
+          "name": "UPT SMP NEGERI 32 MEDAN",
+          "url": "https://referensi.data.kemendikdasmen.go.id/satpen/detail/10210952?kembali=https%3A%2F%2Freferensi.data.kemendikdasmen.go.id%2Fsatpen%2Fcari%3Fq%3DSMP%2520Negeri%252032%2520Medan",
+          "official_id": "10210952"
+        }
+      ],
+      "search_status": "Candidates found"
+    },
+    {
+      "id": "way/1526903918",
+      "name": "",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/1564499661",
+      "name": "",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    },
+    {
+      "id": "way/1564519606",
+      "name": "",
+      "category": "Transportasi",
+      "accepted": false,
+      "reason": "Identitas, tahun dan referensi fisik belum disahkan; kandidat bukan ground truth.",
+      "search_status": "Unnamed object needs field/imagery identification"
+    }
+  ]
+}

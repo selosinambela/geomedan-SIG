@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "original_checksums": 51,
+  "polygons": 104,
+  "label_matches": 102,
+  "relative_point_pairs": 50,
+  "pair_frame": 61,
+  "area_comparisons": 67,
+  "gpkg_layers": {
+    "klasifikasi_104": 104,
+    "posisi_rel_50": 50,
+    "posisi_bkad_50": 50,
+    "posisi_pemko_50": 50,
+    "titik_terhadap_area": 67,
+    "area_sekolah_pembanding": 67
+  },
+  "absolute_position_status": "not validated"
+}

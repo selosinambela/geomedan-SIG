@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6823066,
+          3.5462767
+        ]
+      },
+      "properties": {
+        "osm_id": "node/577493625",
+        "npsn": "10210853",
+        "registry_name": "SMAN 2 MEDAN",
+        "registry_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076008/3?jalur=jf&status=all"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6988787,
+          3.5654049
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2725909551",
+        "npsn": "10210858",
+        "registry_name": "SMAN 5 MEDAN",
+        "registry_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6984122,
+          3.5653222
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2725909552",
+        "npsn": "10210858",
+        "registry_name": "SMAN 5 MEDAN",
+        "registry_url": "https://referensi.data.kemendikdasmen.go.id/satpen/dikmen/076006/3?jalur=jf&status=all"
+      }
+    }
+  ]
+}

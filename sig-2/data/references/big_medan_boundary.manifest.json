@@ -1,0 +1,10 @@
+{
+  "source_url": "https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KABKOTA_AR/MapServer/0/query?where=NAMOBJ+%3D+%27Kota+Medan%27+OR+NAMOBJ+%3D+%27Medan%27&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=false&f=geojson",
+  "agency": "Badan Informasi Geospasial",
+  "edition": "Geodatabase data batas wilayah administrasi nasional edisi Juni 2026",
+  "crs": "EPSG:4326",
+  "sha256": "fee60bc67282d9c6571ef31c3893f4cca6042e12dbec547b3b898d9c251e8c2a",
+  "acquired_at": "2026-12-02T23:17:05.240942+00:00",
+  "license": "Ketentuan BIG; tidak diberi lisensi ODbL",
+  "role": "Independent boundary comparison; not facility positional ground truth"
+}

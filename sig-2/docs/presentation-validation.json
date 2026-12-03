@@ -1,0 +1,268 @@
+{
+  "run_id": "3051aa05f475",
+  "checked_at": "2026-12-03T05:23:38.832Z",
+  "research_outputs_checked": 51,
+  "qgis_layers": 12,
+  "browser": {
+    "status": "PASS",
+    "run_id": "3051aa05f475",
+    "base_url": "http://127.0.0.1:8012/dist/index.html",
+    "checked_at": "2026-12-03T05:23:00.888Z",
+    "routes": [
+      {
+        "width": 1440,
+        "height": 1000,
+        "route": "beranda",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 1000,
+        "route": "peta",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 1000,
+        "route": "metodologi",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 1000,
+        "route": "evaluasi",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 1000,
+        "route": "kesimpulan",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 1000,
+        "route": "dokumentasi",
+        "pass": true
+      },
+      {
+        "width": 768,
+        "height": 1000,
+        "route": "beranda",
+        "pass": true
+      },
+      {
+        "width": 768,
+        "height": 1000,
+        "route": "peta",
+        "pass": true
+      },
+      {
+        "width": 768,
+        "height": 1000,
+        "route": "metodologi",
+        "pass": true
+      },
+      {
+        "width": 768,
+        "height": 1000,
+        "route": "evaluasi",
+        "pass": true
+      },
+      {
+        "width": 768,
+        "height": 1000,
+        "route": "kesimpulan",
+        "pass": true
+      },
+      {
+        "width": 768,
+        "height": 1000,
+        "route": "dokumentasi",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 1000,
+        "route": "beranda",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 1000,
+        "route": "peta",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 1000,
+        "route": "metodologi",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 1000,
+        "route": "evaluasi",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 1000,
+        "route": "kesimpulan",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 1000,
+        "route": "dokumentasi",
+        "pass": true
+      },
+      {
+        "width": 320,
+        "height": 640,
+        "route": "beranda",
+        "pass": true
+      },
+      {
+        "width": 320,
+        "height": 640,
+        "route": "peta",
+        "pass": true
+      },
+      {
+        "width": 320,
+        "height": 640,
+        "route": "metodologi",
+        "pass": true
+      },
+      {
+        "width": 320,
+        "height": 640,
+        "route": "evaluasi",
+        "pass": true
+      },
+      {
+        "width": 320,
+        "height": 640,
+        "route": "kesimpulan",
+        "pass": true
+      },
+      {
+        "width": 320,
+        "height": 640,
+        "route": "dokumentasi",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 420,
+        "route": "beranda",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 420,
+        "route": "peta",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 420,
+        "route": "metodologi",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 420,
+        "route": "evaluasi",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 420,
+        "route": "kesimpulan",
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 420,
+        "route": "dokumentasi",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 450,
+        "route": "beranda",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 450,
+        "route": "peta",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 450,
+        "route": "metodologi",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 450,
+        "route": "evaluasi",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 450,
+        "route": "kesimpulan",
+        "pass": true
+      },
+      {
+        "width": 1440,
+        "height": 450,
+        "route": "dokumentasi",
+        "pass": true
+      }
+    ],
+    "downloads": 12,
+    "console_errors": [],
+    "checks": [
+      "current research run",
+      "actual viewport dimensions",
+      "one visible page",
+      "no horizontal overflow",
+      "hero button below header",
+      "back navigation",
+      "Escape closes mobile menu",
+      "overlap and BIG layer toggles",
+      "sample filters 50/100",
+      "ID search and source popup",
+      "zero-result filter",
+      "all downloads HTTP 200"
+    ]
+  },
+  "evaluation": {
+    "run_id": "3051aa05f475",
+    "status": "PASS",
+    "checks": [
+      {
+        "width": 1440,
+        "height": 900,
+        "pass": true
+      },
+      {
+        "width": 320,
+        "height": 640,
+        "pass": true
+      },
+      {
+        "width": 390,
+        "height": 420,
+        "pass": true
+      }
+    ],
+    "page_errors": []
+  }
+}

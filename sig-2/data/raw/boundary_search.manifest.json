@@ -1,0 +1,10 @@
+{
+  "source_url": "https://overpass-api.de/api/interpreter",
+  "acquired_at": "2026-12-02T13:28:08.450749+00:00",
+  "osm_base": "2026-12-02T13:26:35Z",
+  "query": "[out:json][timeout:60];rel[\"boundary\"=\"administrative\"][\"name\"~\"^(Kota )?Medan$\"](3.3,98.4,4.1,99);out tags bb;",
+  "sha256": "58ed5a209af4486529c288b911db2b39b3d3b097ad658ed9651d2383f32e5594",
+  "license": "ODbL-1.0",
+  "crs": "EPSG:4326",
+  "failed_attempts": []
+}

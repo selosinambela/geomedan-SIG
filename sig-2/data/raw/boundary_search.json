@@ -1,0 +1,35 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T13:26:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 8484616,
+  "bounds": {
+    "minlat": 3.4799395,
+    "minlon": 98.5926323,
+    "maxlat": 3.8013181,
+    "maxlon": 98.7472107
+  },
+  "tags": {
+    "admin_level": "5",
+    "boundary": "administrative",
+    "name": "Kota Medan",
+    "name:ar": "ميدان",
+    "name:en": "City of Medan",
+    "name:ko": "므단",
+    "name:uk": "Медан",
+    "ref": "12.71",
+    "type": "boundary",
+    "wikidata": "Q5972",
+    "wikipedia": "id:Kota Medan"
+  }
+}
+
+  ]
+}

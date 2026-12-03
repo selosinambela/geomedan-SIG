@@ -1,0 +1,10 @@
+{
+  "source_url": "https://overpass-api.de/api/interpreter",
+  "acquired_at": "2026-12-02T13:30:36.394485+00:00",
+  "osm_base": "2026-12-02T13:28:38Z",
+  "query": "[out:json][timeout:180];rel(8484616);out meta geom;",
+  "sha256": "881af2571ba617b29d4e7b87c222fb907ff7636f470620fa7d8972b52482ab42",
+  "license": "ODbL-1.0",
+  "crs": "EPSG:4326",
+  "failed_attempts": []
+}

@@ -1,0 +1,2220 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/577452683",
+      "properties": {
+        "id": "node/577452683",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Terminal Sambu",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "name": "Terminal Sambu",
+          "public_transport": "platform"
+        },
+        "osm_version": 3,
+        "osm_timestamp": "2024-06-03T15:05:23Z",
+        "source_url": "https://www.openstreetmap.org/node/577452683",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6843833,
+          3.5888083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577459206",
+      "properties": {
+        "id": "node/577459206",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "STM 4",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "addr:housenumber": "12A",
+          "addr:postcode": "20217",
+          "addr:street": "Jl. STM",
+          "amenity": "school",
+          "email": "smkn2medan@yahoo.co.id",
+          "name": "STM 4",
+          "name:en": "BENGKEL SMK NEGERI 2 MEDAN",
+          "phone": "+62 61 7865520",
+          "website": "http://www.smkn2medan.sch.id"
+        },
+        "osm_version": 3,
+        "osm_timestamp": "2026-06-25T15:40:17Z",
+        "source_url": "https://www.openstreetmap.org/node/577459206",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6906688,
+          3.5514588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/797213042",
+      "properties": {
+        "id": "node/797213042",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Airport Arrivals",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "bus_station",
+          "name": "Airport Arrivals"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2013-08-06T20:19:38Z",
+        "source_url": "https://www.openstreetmap.org/node/797213042",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6778635,
+          3.5682821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2170570714",
+      "properties": {
+        "id": "node/2170570714",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Terminal Terpadu Amplas",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "bus_station",
+          "name": "Terminal Terpadu Amplas"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2022-06-24T10:42:01Z",
+        "source_url": "https://www.openstreetmap.org/node/2170570714",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7182474,
+          3.5391556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2725913942",
+      "properties": {
+        "id": "node/2725913942",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "Stt Harapan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "Stt Harapan"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2014-06-24T02:20:01Z",
+        "source_url": "https://www.openstreetmap.org/node/2725913942",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6948849,
+          3.56819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2921473440",
+      "properties": {
+        "id": "node/2921473440",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Dr. Amri Mubarok Hasibuan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "doctors",
+          "name": "Dr. Amri Mubarok Hasibuan"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2014-06-18T06:40:15Z",
+        "source_url": "https://www.openstreetmap.org/node/2921473440",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6992318,
+          3.5649926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3230002508",
+      "properties": {
+        "id": "node/3230002508",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Rumah Sakit Umum Melati",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "hospital",
+          "name": "Rumah Sakit Umum Melati"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2022-05-20T06:40:41Z",
+        "source_url": "https://www.openstreetmap.org/node/3230002508",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6782751,
+          3.6006524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4283487789",
+      "properties": {
+        "id": "node/4283487789",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "SD St. Antonius II",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "SD St. Antonius II",
+          "wikidata": "Q130214995"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2024-10-01T15:54:04Z",
+        "source_url": "https://www.openstreetmap.org/node/4283487789",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6636747,
+          3.5807987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4330501017",
+      "properties": {
+        "id": "node/4330501017",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "asrama al azhar",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "addr:street": "jl.pintu air",
+          "amenity": "school",
+          "name": "asrama al azhar"
+        },
+        "osm_version": 3,
+        "osm_timestamp": "2022-06-13T05:25:55Z",
+        "source_url": "https://www.openstreetmap.org/node/4330501017",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6539767,
+          3.5276114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4548041623",
+      "properties": {
+        "id": "node/4548041623",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "SMK Negeri 1 Medan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "SMK Negeri 1 Medan"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2016-12-10T15:21:31Z",
+        "source_url": "https://www.openstreetmap.org/node/4548041623",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6870306,
+          3.586752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4908742230",
+      "properties": {
+        "id": "node/4908742230",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Medan-Banda Aceh",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "bus_station",
+          "name": "Medan-Banda Aceh"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2022-11-23T02:36:20Z",
+        "source_url": "https://www.openstreetmap.org/node/4908742230",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6270549,
+          3.5920999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6813348786",
+      "properties": {
+        "id": "node/6813348786",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "PT. Bintang Utara 1968 Harjosari I",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "bus_station",
+          "name": "PT. Bintang Utara 1968 Harjosari I",
+          "public_transport": "station"
+        },
+        "osm_version": 4,
+        "osm_timestamp": "2022-11-23T02:36:20Z",
+        "source_url": "https://www.openstreetmap.org/node/6813348786",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7098936,
+          3.5377997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7428850497",
+      "properties": {
+        "id": "node/7428850497",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Apotek K24",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "pharmacy",
+          "name": "Apotek K24"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2020-04-21T08:00:43Z",
+        "source_url": "https://www.openstreetmap.org/node/7428850497",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.645142,
+          3.5980114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7913372797",
+      "properties": {
+        "id": "node/7913372797",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Medan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "addr:city": "Medan",
+          "addr:neighbourhood": "Kesawan",
+          "addr:postcode": "20111",
+          "addr:province": "Sumatera Utara",
+          "addr:street": "Jalan Kereta Api",
+          "addr:subdistrict": "Medan Barat",
+          "ele": "22",
+          "name": "Medan",
+          "network": "KAI",
+          "network:wikidata": "Q2745027",
+          "operator": "KAI",
+          "operator:website": "https://www.kai.id",
+          "operator:wikidata": "Q2745027",
+          "public_transport": "station",
+          "railway": "station",
+          "railway:ref": "MDN",
+          "train": "yes",
+          "wikidata": "Q2304047",
+          "wikipedia": "id:Stasiun Medan"
+        },
+        "osm_version": 6,
+        "osm_timestamp": "2026-10-28T23:17:04Z",
+        "source_url": "https://www.openstreetmap.org/node/7913372797",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.679854,
+          3.591048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9467717231",
+      "properties": {
+        "id": "node/9467717231",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "SD-SMP Sutomo 2",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "SD-SMP Sutomo 2"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-02-02T05:53:18Z",
+        "source_url": "https://www.openstreetmap.org/node/9467717231",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6650809,
+          3.6306194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9468196104",
+      "properties": {
+        "id": "node/9468196104",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Apotek New Harapan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "pharmacy",
+          "dispensing": "yes",
+          "healthcare": "pharmacy",
+          "name": "Apotek New Harapan"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-02-02T10:10:03Z",
+        "source_url": "https://www.openstreetmap.org/node/9468196104",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6691646,
+          3.6276873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9648346863",
+      "properties": {
+        "id": "node/9648346863",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Bintang I",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "pharmacy",
+          "dispensing": "yes",
+          "healthcare": "pharmacy",
+          "name": "Bintang I"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-04-07T11:04:37Z",
+        "source_url": "https://www.openstreetmap.org/node/9648346863",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6934552,
+          3.6900778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9776374585",
+      "properties": {
+        "id": "node/9776374585",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Apotek Dety",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "pharmacy",
+          "name": "Apotek Dety"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-28T07:03:02Z",
+        "source_url": "https://www.openstreetmap.org/node/9776374585",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6444002,
+          3.5947324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9776396509",
+      "properties": {
+        "id": "node/9776396509",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Inti",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "pharmacy",
+          "name": "Inti"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-28T07:24:03Z",
+        "source_url": "https://www.openstreetmap.org/node/9776396509",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6671266,
+          3.5869733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9776407349",
+      "properties": {
+        "id": "node/9776407349",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Kimia Farma",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "pharmacy",
+          "brand": "Kimia Farma",
+          "brand:wikidata": "Q11264892",
+          "healthcare": "pharmacy",
+          "name": "Kimia Farma"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2024-06-03T15:05:23Z",
+        "source_url": "https://www.openstreetmap.org/node/9776407349",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6603862,
+          3.5906889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9778329089",
+      "properties": {
+        "id": "node/9778329089",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "Universitas Sari Mutiara Medan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "university",
+          "name": "Universitas Sari Mutiara Medan"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-29T00:34:58Z",
+        "source_url": "https://www.openstreetmap.org/node/9778329089",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6430055,
+          3.5980799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9780654914",
+      "properties": {
+        "id": "node/9780654914",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "TK Islam",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "kindergarten",
+          "name": "TK Islam"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-30T03:57:18Z",
+        "source_url": "https://www.openstreetmap.org/node/9780654914",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6952335,
+          3.5611778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9780827923",
+      "properties": {
+        "id": "node/9780827923",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Praktek Drg. D. Etymurti M",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "dentist",
+          "name": "Praktek Drg. D. Etymurti M"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-30T04:55:43Z",
+        "source_url": "https://www.openstreetmap.org/node/9780827923",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6866343,
+          3.5446229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9780827928",
+      "properties": {
+        "id": "node/9780827928",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "TK SD SMP SMA Wage Rudolf Supratman 2",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "TK SD SMP SMA Wage Rudolf Supratman 2"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-30T04:55:43Z",
+        "source_url": "https://www.openstreetmap.org/node/9780827928",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6872619,
+          3.5457821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9781068686",
+      "properties": {
+        "id": "node/9781068686",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Praktek Dr. Risman F. Kaban, SpOG",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "doctors",
+          "name": "Praktek Dr. Risman F. Kaban, SpOG"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-30T08:06:34Z",
+        "source_url": "https://www.openstreetmap.org/node/9781068686",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6595172,
+          3.5495956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9781068690",
+      "properties": {
+        "id": "node/9781068690",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Apotek Citra Aganta",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "pharmacy",
+          "name": "Apotek Citra Aganta"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-30T08:06:34Z",
+        "source_url": "https://www.openstreetmap.org/node/9781068690",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6601582,
+          3.5518644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9781068700",
+      "properties": {
+        "id": "node/9781068700",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "Universitas MBP Medan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "university",
+          "name": "Universitas MBP Medan"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-05-30T08:06:34Z",
+        "source_url": "https://www.openstreetmap.org/node/9781068700",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6621135,
+          3.5596144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9800497923",
+      "properties": {
+        "id": "node/9800497923",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "Taman Kanak-Kanak Letjen Haryono",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "kindergarten",
+          "name": "Taman Kanak-Kanak Letjen Haryono"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2022-06-22T07:02:11Z",
+        "source_url": "https://www.openstreetmap.org/node/9800497923",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6129125,
+          3.5921546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9800866124",
+      "properties": {
+        "id": "node/9800866124",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Praktek Kasih Ibu Tanjung Rejo",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "clinic",
+          "healthcare": "clinic",
+          "name": "Praktek Kasih Ibu Tanjung Rejo"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-07T07:14:51Z",
+        "source_url": "https://www.openstreetmap.org/node/9800866124",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6427161,
+          3.5763176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9801758280",
+      "properties": {
+        "id": "node/9801758280",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Halte Medan Mall",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "shelter",
+          "bus": "yes",
+          "highway": "bus_stop",
+          "name": "Halte Medan Mall",
+          "public_transport": "platform"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-07T13:58:01Z",
+        "source_url": "https://www.openstreetmap.org/node/9801758280",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6870445,
+          3.5878224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9803203500",
+      "properties": {
+        "id": "node/9803203500",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "Bimbel SSC Iskandar Muda 2",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "Bimbel SSC Iskandar Muda 2"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-08T07:18:49Z",
+        "source_url": "https://www.openstreetmap.org/node/9803203500",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6610759,
+          3.5748423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9803490757",
+      "properties": {
+        "id": "node/9803490757",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Halte Ramayana Pringgan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "name": "Halte Ramayana Pringgan",
+          "public_transport": "platform"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-08T09:33:30Z",
+        "source_url": "https://www.openstreetmap.org/node/9803490757",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6609982,
+          3.5801716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805340911",
+      "properties": {
+        "id": "node/9805340911",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "SMP Muhammadiyah 7 Medan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "SMP Muhammadiyah 7 Medan"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-09T05:03:20Z",
+        "source_url": "https://www.openstreetmap.org/node/9805340911",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6827115,
+          3.6062366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805542679",
+      "properties": {
+        "id": "node/9805542679",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "SMA Muhammadiyah 1 Majelis Pendidikan Dasar Dan Menengah Muhammadiyah Kota Medan",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "SMA Muhammadiyah 1 Majelis Pendidikan Dasar Dan Menengah Muhammadiyah Kota Medan"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-09T07:08:03Z",
+        "source_url": "https://www.openstreetmap.org/node/9805542679",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.696868,
+          3.5741118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805692600",
+      "properties": {
+        "id": "node/9805692600",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "Bimbingan Belajar Eureka",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "school",
+          "name": "Bimbingan Belajar Eureka"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-09T08:23:27Z",
+        "source_url": "https://www.openstreetmap.org/node/9805692600",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6822782,
+          3.5756136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9807670530",
+      "properties": {
+        "id": "node/9807670530",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Dr. Amir, SpKJ",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "clinic",
+          "healthcare": "clinic",
+          "name": "Dr. Amir, SpKJ"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-10T03:12:28Z",
+        "source_url": "https://www.openstreetmap.org/node/9807670530",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6865125,
+          3.5695912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9807736668",
+      "properties": {
+        "id": "node/9807736668",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Dr. Beaute Kota Matsum III",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "clinic",
+          "healthcare": "clinic",
+          "name": "Dr. Beaute Kota Matsum III"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-06-10T04:25:38Z",
+        "source_url": "https://www.openstreetmap.org/node/9807736668",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6880853,
+          3.5746451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10270743096",
+      "properties": {
+        "id": "node/10270743096",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "public_transport": "platform"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-12-18T05:09:13Z",
+        "source_url": "https://www.openstreetmap.org/node/10270743096",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.673418,
+          3.6963806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10270743097",
+      "properties": {
+        "id": "node/10270743097",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "public_transport": "platform"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2022-12-18T05:09:13Z",
+        "source_url": "https://www.openstreetmap.org/node/10270743097",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6798199,
+          3.7077687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10991755083",
+      "properties": {
+        "id": "node/10991755083",
+        "category": "Ruang Terbuka",
+        "category_matches": [
+          "Ruang Terbuka"
+        ],
+        "name": "Taman Bermain",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "leisure": "playground",
+          "name": "Taman Bermain"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2023-06-20T10:13:29Z",
+        "source_url": "https://www.openstreetmap.org/node/10991755083",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6764466,
+          3.576796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11043261306",
+      "properties": {
+        "id": "node/11043261306",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Local buses to Berastagi",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "highway": "bus_stop",
+          "name": "Local buses to Berastagi"
+        },
+        "osm_version": 2,
+        "osm_timestamp": "2026-03-20T12:10:40Z",
+        "source_url": "https://www.openstreetmap.org/node/11043261306",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6535319,
+          3.5397376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11242557638",
+      "properties": {
+        "id": "node/11242557638",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "BTN bus to Kutacane - 100000Rp - leave when full",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "highway": "bus_stop",
+          "name": "BTN bus to Kutacane - 100000Rp - leave when full",
+          "name:fr": "BTN bus to Kutacane - 100000Rp - leave when full"
+        },
+        "osm_version": 3,
+        "osm_timestamp": "2026-03-20T12:10:40Z",
+        "source_url": "https://www.openstreetmap.org/node/11242557638",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6624567,
+          3.5645399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11666853870",
+      "properties": {
+        "id": "node/11666853870",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Halte Terminal Pinang Baris",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "name": "Halte Terminal Pinang Baris",
+          "public_transport": "platform"
+        },
+        "osm_version": 3,
+        "osm_timestamp": "2024-02-26T22:47:46Z",
+        "source_url": "https://www.openstreetmap.org/node/11666853870",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6105293,
+          3.5889516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11670308723",
+      "properties": {
+        "id": "node/11670308723",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Halte SM Raja",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "name": "Halte SM Raja",
+          "public_transport": "platform"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2024-02-27T22:53:43Z",
+        "source_url": "https://www.openstreetmap.org/node/11670308723",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7445754,
+          3.5318438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12299718595",
+      "properties": {
+        "id": "node/12299718595",
+        "category": "Ruang Terbuka",
+        "category_matches": [
+          "Ruang Terbuka"
+        ],
+        "name": "Taman Sri deli",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "addr:street": "jalan mesjid raya",
+          "leisure": "park",
+          "name": "Taman Sri deli"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2024-10-30T16:02:13Z",
+        "source_url": "https://www.openstreetmap.org/node/12299718595",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6865565,
+          3.5762146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12299728929",
+      "properties": {
+        "id": "node/12299728929",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Terminal amplas",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "addr:street": "jalan panglima denai",
+          "amenity": "bus_station",
+          "name": "Terminal amplas"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2024-10-30T16:02:08Z",
+        "source_url": "https://www.openstreetmap.org/node/12299728929",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7181893,
+          3.5391183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13586572210",
+      "properties": {
+        "id": "node/13586572210",
+        "category": "Transportasi",
+        "category_matches": [
+          "Transportasi"
+        ],
+        "name": "Helvetia",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "name": "Helvetia",
+          "railway": "station",
+          "wikidata": "Q117326709",
+          "wikipedia": "id:Stasiun Helvetia"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2026-02-21T10:57:52Z",
+        "source_url": "https://www.openstreetmap.org/node/13586572210",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6313567,
+          3.6024031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13609535000",
+      "properties": {
+        "id": "node/13609535000",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Cipta Sehat",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "clinic",
+          "healthcare": "clinic",
+          "name": "Cipta Sehat"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2026-03-01T15:01:04Z",
+        "source_url": "https://www.openstreetmap.org/node/13609535000",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6591044,
+          3.7057179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13691709633",
+      "properties": {
+        "id": "node/13691709633",
+        "category": "Kesehatan",
+        "category_matches": [
+          "Kesehatan"
+        ],
+        "name": "Klink Romauli ZR",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "amenity": "clinic",
+          "healthcare": "clinic",
+          "name": "Klink Romauli ZR"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2026-03-30T14:51:13Z",
+        "source_url": "https://www.openstreetmap.org/node/13691709633",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6645225,
+          3.7175504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14067456715",
+      "properties": {
+        "id": "node/14067456715",
+        "category": "Pendidikan",
+        "category_matches": [
+          "Pendidikan"
+        ],
+        "name": "SDN 060815",
+        "geometry_type": "Point",
+        "osm_type": "node",
+        "tags": {
+          "addr:city": "Kota Medan",
+          "addr:district": "Medan Kota",
+          "addr:postcode": "20217",
+          "addr:province": "Sumatera Utara",
+          "addr:street": "Jalan Halat",
+          "addr:subdistrict": "Pasar Merah Barat",
+          "amenity": "school",
+          "isced:level": "1",
+          "name": "SDN 060815",
+          "official_name": "UPTD Sekolah Dasar Negeri 060815",
+          "operator:type": "public",
+          "school:type": "elementary"
+        },
+        "osm_version": 1,
+        "osm_timestamp": "2026-08-02T03:03:20Z",
+        "source_url": "https://www.openstreetmap.org/node/14067456715",
+        "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+        "license": "ODbL-1.0",
+        "crs": "EPSG:4326",
+        "analysis_crs": "EPSG:32647",
+        "clipped": false,
+        "repaired": false,
+        "category_conflict": false,
+        "area_m2": null,
+        "validation_status": "Belum tervalidasi",
+        "history": [
+          "Assemble original OSM geometry",
+          "Reproject EPSG:4326 to EPSG:32647"
+        ],
+        "sample_position": true,
+        "sample_classification": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6925861,
+          3.5721342
+        ]
+      }
+    }
+  ]
+}

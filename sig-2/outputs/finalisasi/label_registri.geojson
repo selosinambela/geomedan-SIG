@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/961445921",
+        "npsn": "69919314",
+        "nama_osm": "TK Santo Yoseph Medan",
+        "kelas_osm": "Sekolah dasar/menengah",
+        "kelas_institusi_registri": "PAUD",
+        "bentuk_registri": "TK",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076007%20%20/3?jalur=all&status=all",
+        "source_sha256": "56aa218f3cebc1c4f84d5ed71a166df1b90e968180aef68dc5f14a1f1e9d225b",
+        "decision": "Kelas institusi turunan; tag/geometri OSM tidak diubah"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6818694,
+              3.5851503
+            ],
+            [
+              98.6819219,
+              3.585066
+            ],
+            [
+              98.6816376,
+              3.5848893
+            ],
+            [
+              98.681585,
+              3.5849736
+            ],
+            [
+              98.6818694,
+              3.5851503
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/560413653",
+        "npsn": "69797381",
+        "nama_osm": "Bharlind School",
+        "kelas_osm": "Sekolah dasar/menengah",
+        "kelas_institusi_registri": "PAUD",
+        "bentuk_registri": "TK",
+        "source_url": "https://referensi.data.kemendikdasmen.go.id/satpen/paud/076001%20%20/3?jalur=all&status=all",
+        "source_sha256": "72fbc3828da4a8ac50c3a6de4d4ce22f03293672b8e8a13a705081fb3b523f4f",
+        "decision": "Kelas institusi turunan; tag/geometri OSM tidak diubah"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6288843,
+              3.5256077
+            ],
+            [
+              98.6290564,
+              3.5252234
+            ],
+            [
+              98.6291441,
+              3.5252625
+            ],
+            [
+              98.6291007,
+              3.5253593
+            ],
+            [
+              98.62905,
+              3.5254726
+            ],
+            [
+              98.628972,
+              3.5256468
+            ],
+            [
+              98.6288843,
+              3.5256077
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

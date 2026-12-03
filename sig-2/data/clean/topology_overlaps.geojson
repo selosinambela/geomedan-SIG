@@ -1,0 +1,2401 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "relation/12919657",
+        "id_b": "way/1018228965",
+        "area_m2": 1419.2159064999735,
+        "name_a": "RS Putri Hijau Medan",
+        "name_b": "Rumah Sakit Putri Hijau",
+        "category_a": "Kesehatan",
+        "category_b": "Kesehatan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.02686103041671535,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/relation/12919657",
+        "source_b": "https://www.openstreetmap.org/way/1018228965",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6727493,
+              3.599580200000001
+            ],
+            [
+              98.6725501,
+              3.5995467999999993
+            ],
+            [
+              98.6725096,
+              3.5998232999999993
+            ],
+            [
+              98.6724593,
+              3.5998172
+            ],
+            [
+              98.67243850000001,
+              3.5999865
+            ],
+            [
+              98.6725624,
+              3.6000015999999992
+            ],
+            [
+              98.672568,
+              3.5999554
+            ],
+            [
+              98.67271220000002,
+              3.5999729
+            ],
+            [
+              98.6727152,
+              3.5999479000000005
+            ],
+            [
+              98.6727707,
+              3.5999545999999993
+            ],
+            [
+              98.6727854,
+              3.599834299999998
+            ],
+            [
+              98.6728218,
+              3.5998387999999992
+            ],
+            [
+              98.6728347,
+              3.599734000000001
+            ],
+            [
+              98.6728077,
+              3.599730800000001
+            ],
+            [
+              98.6728211,
+              3.5996213000000004
+            ],
+            [
+              98.6727454,
+              3.599611999999999
+            ],
+            [
+              98.6727493,
+              3.599580200000001
+            ]
+          ],
+          [
+            [
+              98.6726844,
+              3.599823199999998
+            ],
+            [
+              98.6726799,
+              3.5998604999999997
+            ],
+            [
+              98.6725805,
+              3.5998485999999996
+            ],
+            [
+              98.6725823,
+              3.5998338000000003
+            ],
+            [
+              98.6725991,
+              3.5998357999999993
+            ],
+            [
+              98.6726018,
+              3.5998134000000004
+            ],
+            [
+              98.6726844,
+              3.599823199999998
+            ]
+          ],
+          [
+            [
+              98.6726919,
+              3.5997183999999995
+            ],
+            [
+              98.6726173,
+              3.5997086999999994
+            ],
+            [
+              98.6726225,
+              3.599668799999999
+            ],
+            [
+              98.6726971,
+              3.599678499999999
+            ],
+            [
+              98.6726919,
+              3.5997183999999995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/60828387",
+        "id_b": "way/1044417482",
+        "area_m2": 313.44530834372347,
+        "name_a": "Istana Maimun",
+        "name_b": "RSU Martha Friska Multatuli",
+        "category_a": "Ruang Terbuka",
+        "category_b": "Kesehatan",
+        "fraction_a": 0.008351413221939394,
+        "fraction_b": 0.05815804559955703,
+        "geometry_relation": "partial_overlap",
+        "source_a": "https://www.openstreetmap.org/way/60828387",
+        "source_b": "https://www.openstreetmap.org/way/1044417482",
+        "same_category": false,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                98.68328609842646,
+                3.5761898879332294
+              ],
+              [
+                98.683303,
+                3.5761235999999994
+              ],
+              [
+                98.68326428830653,
+                3.5761129281290276
+              ],
+              [
+                98.68328609842646,
+                3.5761898879332294
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                98.6830012,
+                3.5757862
+              ],
+              [
+                98.6829818,
+                3.5759255
+              ],
+              [
+                98.68315886824303,
+                3.575938086893718
+              ],
+              [
+                98.6830659,
+                3.5759171000000003
+              ],
+              [
+                98.6831155,
+                3.5756893999999995
+              ],
+              [
+                98.6830131640296,
+                3.575669550723672
+              ],
+              [
+                98.6830012,
+                3.5757862
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                98.68321654753058,
+                3.5759694366008787
+              ],
+              [
+                98.6832174,
+                3.5759512999999994
+              ],
+              [
+                98.68317261844126,
+                3.575941190898472
+              ],
+              [
+                98.68321654753058,
+                3.5759694366008787
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/265390904",
+        "id_b": "way/945460297",
+        "area_m2": 520.0782837941795,
+        "name_a": "",
+        "name_b": "Fakultas Kedokteran Universitas Muhammadiyah Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.13862634577565563,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/265390904",
+        "source_b": "https://www.openstreetmap.org/way/945460297",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6955569,
+              3.567358800000001
+            ],
+            [
+              98.6955566,
+              3.5672659999999996
+            ],
+            [
+              98.6950998,
+              3.567267700000001
+            ],
+            [
+              98.6951002,
+              3.5673604000000005
+            ],
+            [
+              98.6955569,
+              3.567358800000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/265390906",
+        "id_b": "way/945460297",
+        "area_m2": 410.67704270438117,
+        "name_a": "",
+        "name_b": "Fakultas Kedokteran Universitas Muhammadiyah Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.10946555450985049,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/265390906",
+        "source_b": "https://www.openstreetmap.org/way/945460297",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6954152,
+              3.5671314999999995
+            ],
+            [
+              98.6954165,
+              3.5672481999999994
+            ],
+            [
+              98.6955188,
+              3.5672475000000006
+            ],
+            [
+              98.6955195,
+              3.567133199999999
+            ],
+            [
+              98.6955164,
+              3.5669236
+            ],
+            [
+              98.6954141,
+              3.5669244000000004
+            ],
+            [
+              98.6954152,
+              3.5671314999999995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/265390910",
+        "id_b": "way/945460297",
+        "area_m2": 653.1283189004971,
+        "name_a": "",
+        "name_b": "Fakultas Kedokteran Universitas Muhammadiyah Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.17409069940633098,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/265390910",
+        "source_b": "https://www.openstreetmap.org/way/945460297",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.69509390000002,
+              3.5673608999999997
+            ],
+            [
+              98.6950934,
+              3.567266
+            ],
+            [
+              98.6950753,
+              3.5672661
+            ],
+            [
+              98.69507420000001,
+              3.5671238
+            ],
+            [
+              98.695074,
+              3.5670104
+            ],
+            [
+              98.6951912,
+              3.5670098
+            ],
+            [
+              98.6951907,
+              3.5669237000000003
+            ],
+            [
+              98.6949782,
+              3.5669248999999996
+            ],
+            [
+              98.69498,
+              3.567120299999999
+            ],
+            [
+              98.6949805,
+              3.5673614000000002
+            ],
+            [
+              98.69509390000002,
+              3.5673608999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267123671",
+        "id_b": "way/1029504980",
+        "area_m2": 368.7292403384697,
+        "name_a": "",
+        "name_b": "UPT Puskesmas Teladan",
+        "category_a": "Kesehatan",
+        "category_b": "Kesehatan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.17088968820165704,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267123671",
+        "source_b": "https://www.openstreetmap.org/way/1029504980",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6930951,
+              3.5632821999999997
+            ],
+            [
+              98.6931131,
+              3.5632171
+            ],
+            [
+              98.6931596,
+              3.5630494
+            ],
+            [
+              98.6930398,
+              3.5630162999999997
+            ],
+            [
+              98.6929953,
+              3.5631766
+            ],
+            [
+              98.6929752,
+              3.5632490999999997
+            ],
+            [
+              98.6930951,
+              3.5632821999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267124981",
+        "id_b": "way/945330536",
+        "area_m2": 676.8846425478423,
+        "name_a": "Universitas Islam Sumatera Utara",
+        "name_b": "Universitas Islam Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.04370698939361668,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267124981",
+        "source_b": "https://www.openstreetmap.org/way/945330536",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6941687,
+              3.5627591999999995
+            ],
+            [
+              98.6941775,
+              3.5627319
+            ],
+            [
+              98.6943154,
+              3.562775999999999
+            ],
+            [
+              98.6943283,
+              3.5627358
+            ],
+            [
+              98.69435890000001,
+              3.5627455999999995
+            ],
+            [
+              98.6943697,
+              3.5627121999999996
+            ],
+            [
+              98.69381640000002,
+              3.5625352000000006
+            ],
+            [
+              98.693784,
+              3.5626360999999993
+            ],
+            [
+              98.6941687,
+              3.5627591999999995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267126503",
+        "id_b": "way/945330536",
+        "area_m2": 1024.882278839109,
+        "name_a": "",
+        "name_b": "Universitas Islam Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.9999999999999998,
+        "fraction_b": 0.06617747851733916,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267126503",
+        "source_b": "https://www.openstreetmap.org/way/945330536",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6942819,
+              3.5626469000000003
+            ],
+            [
+              98.694317,
+              3.5625301
+            ],
+            [
+              98.6940014,
+              3.5624356000000006
+            ],
+            [
+              98.694056,
+              3.5622541999999995
+            ],
+            [
+              98.6939227,
+              3.5622143000000004
+            ],
+            [
+              98.6938331,
+              3.5625124999999995
+            ],
+            [
+              98.6942819,
+              3.5626469000000003
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267126538",
+        "id_b": "way/945330536",
+        "area_m2": 817.9251714072052,
+        "name_a": "",
+        "name_b": "Universitas Islam Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.052814090532331846,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267126538",
+        "source_b": "https://www.openstreetmap.org/way/945330536",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6941174,
+              3.5620393999999993
+            ],
+            [
+              98.6942675,
+              3.562084299999999
+            ],
+            [
+              98.6943102,
+              3.5619416999999998
+            ],
+            [
+              98.6940426,
+              3.5618617999999995
+            ],
+            [
+              98.6939412,
+              3.5622001000000005
+            ],
+            [
+              98.6940587,
+              3.5622351999999995
+            ],
+            [
+              98.6941174,
+              3.5620393999999993
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267126549",
+        "id_b": "way/945330536",
+        "area_m2": 467.0421104249627,
+        "name_a": "",
+        "name_b": "Universitas Islam Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.030157287200194383,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267126549",
+        "source_b": "https://www.openstreetmap.org/way/945330536",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6942535,
+              3.5625007
+            ],
+            [
+              98.6943714,
+              3.562101
+            ],
+            [
+              98.6942838,
+              3.5620752999999996
+            ],
+            [
+              98.6941659,
+              3.562475
+            ],
+            [
+              98.6942535,
+              3.5625007
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267126550",
+        "id_b": "way/945330536",
+        "area_m2": 235.76051141587118,
+        "name_a": "",
+        "name_b": "Universitas Islam Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.01522324710027501,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267126550",
+        "source_b": "https://www.openstreetmap.org/way/945330536",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6943764,
+              3.5626828999999995
+            ],
+            [
+              98.6944419,
+              3.5624892
+            ],
+            [
+              98.6943529,
+              3.5624592000000006
+            ],
+            [
+              98.6942874,
+              3.5626528999999993
+            ],
+            [
+              98.6943764,
+              3.5626828999999995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267138154",
+        "id_b": "way/1029504979",
+        "area_m2": 383.05074987382164,
+        "name_a": "",
+        "name_b": "Sekolah Dasar Negeri 060820 & 064030",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.9999999999999999,
+        "fraction_b": 0.12097429243502054,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267138154",
+        "source_b": "https://www.openstreetmap.org/way/1029504979",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6933944,
+              3.5634645
+            ],
+            [
+              98.6933797,
+              3.5635191
+            ],
+            [
+              98.6934745,
+              3.563544399999999
+            ],
+            [
+              98.6935404,
+              3.5632988000000005
+            ],
+            [
+              98.6934472,
+              3.5632739
+            ],
+            [
+              98.69342260000002,
+              3.5633654999999997
+            ],
+            [
+              98.6933609,
+              3.5633490000000005
+            ],
+            [
+              98.6933342,
+              3.5634484000000004
+            ],
+            [
+              98.6933944,
+              3.5634645
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267138155",
+        "id_b": "way/1029504980",
+        "area_m2": 456.19781689284946,
+        "name_a": "",
+        "name_b": "UPT Puskesmas Teladan",
+        "category_a": "Kesehatan",
+        "category_b": "Kesehatan",
+        "fraction_a": 0.9948039960631763,
+        "fraction_b": 0.2114275033233976,
+        "geometry_relation": "partial_overlap",
+        "source_a": "https://www.openstreetmap.org/way/267138155",
+        "source_b": "https://www.openstreetmap.org/way/1029504980",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.69345563168326,
+              3.5632434535429818
+            ],
+            [
+              98.69346723867119,
+              3.5632076700489455
+            ],
+            [
+              98.6934715,
+              3.5630246
+            ],
+            [
+              98.6933011,
+              3.5630207
+            ],
+            [
+              98.69329600000002,
+              3.5632398000000003
+            ],
+            [
+              98.69345563168326,
+              3.5632434535429818
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267138155",
+        "id_b": "way/1029504979",
+        "area_m2": 2.3827866212649367,
+        "name_a": "",
+        "name_b": "Sekolah Dasar Negeri 060820 & 064030",
+        "category_a": "Kesehatan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.005196003936943407,
+        "fraction_b": 0.0007525267229632407,
+        "geometry_relation": "partial_overlap",
+        "source_a": "https://www.openstreetmap.org/way/267138155",
+        "source_b": "https://www.openstreetmap.org/way/1029504979",
+        "same_category": false,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.69346640000002,
+              3.5632437000000006
+            ],
+            [
+              98.69346723867119,
+              3.5632076700489455
+            ],
+            [
+              98.69345563168326,
+              3.5632434535429818
+            ],
+            [
+              98.69346640000002,
+              3.5632437000000006
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267138156",
+        "id_b": "way/1029504979",
+        "area_m2": 374.7320359581349,
+        "name_a": "SD Negeri 064030 Kecamatan Medan Kota",
+        "name_b": "Sekolah Dasar Negeri 060820 & 064030",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.11834709347965743,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267138156",
+        "source_b": "https://www.openstreetmap.org/way/1029504979",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6935645,
+              3.5632640999999996
+            ],
+            [
+              98.6936177,
+              3.5629559
+            ],
+            [
+              98.6935215,
+              3.5629394000000003
+            ],
+            [
+              98.6934683,
+              3.5632475
+            ],
+            [
+              98.6935645,
+              3.5632640999999996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267138157",
+        "id_b": "way/1029504979",
+        "area_m2": 90.33699644811907,
+        "name_a": "",
+        "name_b": "Sekolah Dasar Negeri 060820 & 064030",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.02853004263695096,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267138157",
+        "source_b": "https://www.openstreetmap.org/way/1029504979",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6937419,
+              3.5635152
+            ],
+            [
+              98.6937448,
+              3.5634447
+            ],
+            [
+              98.6936406,
+              3.5634403999999997
+            ],
+            [
+              98.6936377,
+              3.5635109
+            ],
+            [
+              98.6937419,
+              3.5635152
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267138158",
+        "id_b": "way/1029504979",
+        "area_m2": 587.3919150185559,
+        "name_a": "SD Negeri 060820",
+        "name_b": "Sekolah Dasar Negeri 060820 & 064030",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.1855088949044708,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/267138158",
+        "source_b": "https://www.openstreetmap.org/way/1029504979",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6937449,
+              3.5634291
+            ],
+            [
+              98.69375570000001,
+              3.5629934
+            ],
+            [
+              98.6936459,
+              3.5629907
+            ],
+            [
+              98.6936352,
+              3.5634264
+            ],
+            [
+              98.6937449,
+              3.5634291
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/267138168",
+        "id_b": "way/1029504979",
+        "area_m2": 218.4856440809997,
+        "name_a": "",
+        "name_b": "Sekolah Dasar Negeri 060820 & 064030",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.9284080983026477,
+        "fraction_b": 0.06900168243663586,
+        "geometry_relation": "partial_overlap",
+        "source_a": "https://www.openstreetmap.org/way/267138168",
+        "source_b": "https://www.openstreetmap.org/way/1029504979",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6935517,
+              3.5635253999999996
+            ],
+            [
+              98.693552,
+              3.5636163
+            ],
+            [
+              98.69374688984313,
+              3.5636156534477297
+            ],
+            [
+              98.69374858292606,
+              3.563524840144854
+            ],
+            [
+              98.6935517,
+              3.5635253999999996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/289102197",
+        "id_b": "way/428002227",
+        "area_m2": 1030.4790439295323,
+        "name_a": "Politeknik Negeri Medan",
+        "name_b": "Universitas Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.0008781188752588486,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/289102197",
+        "source_b": "https://www.openstreetmap.org/way/428002227",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6537631,
+              3.5633984999999995
+            ],
+            [
+              98.6537748,
+              3.5631722999999997
+            ],
+            [
+              98.6534047,
+              3.5631532999999993
+            ],
+            [
+              98.653393,
+              3.5633794999999995
+            ],
+            [
+              98.6537631,
+              3.5633984999999995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/292396616",
+        "id_b": "way/960596315",
+        "area_m2": 352.0478605673475,
+        "name_a": "Studio II Teknik Arsitektur ITM",
+        "name_b": "",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.06083080294092758,
+        "fraction_b": 1.0,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/292396616",
+        "source_b": "https://www.openstreetmap.org/way/960596315",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7048886,
+              3.5682248999999997
+            ],
+            [
+              98.7048764,
+              3.5679831
+            ],
+            [
+              98.7047581,
+              3.5679890000000003
+            ],
+            [
+              98.7047703,
+              3.5682308
+            ],
+            [
+              98.7048886,
+              3.5682248999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/292914793",
+        "id_b": "way/428002227",
+        "area_m2": 7210.207959937764,
+        "name_a": "Fakultas Kedokteran",
+        "name_b": "Universitas Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.006144151830608125,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/292914793",
+        "source_b": "https://www.openstreetmap.org/way/428002227",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.65957150000001,
+              3.5670107
+            ],
+            [
+              98.65956990000001,
+              3.5667776999999994
+            ],
+            [
+              98.6594441,
+              3.566778499999999
+            ],
+            [
+              98.6594409,
+              3.5663289000000002
+            ],
+            [
+              98.659653,
+              3.566327499999999
+            ],
+            [
+              98.6596572,
+              3.5669248000000002
+            ],
+            [
+              98.659896,
+              3.566923199999999
+            ],
+            [
+              98.6598943,
+              3.5666715
+            ],
+            [
+              98.6597906,
+              3.5666722999999987
+            ],
+            [
+              98.6597864,
+              3.5660769
+            ],
+            [
+              98.6592393,
+              3.566080699999999
+            ],
+            [
+              98.6592443,
+              3.5667906999999994
+            ],
+            [
+              98.6591474,
+              3.5667914000000005
+            ],
+            [
+              98.6591466,
+              3.566686100000001
+            ],
+            [
+              98.65901290000001,
+              3.5666870999999993
+            ],
+            [
+              98.659014,
+              3.5668338999999993
+            ],
+            [
+              98.6588507,
+              3.5668351
+            ],
+            [
+              98.6588487,
+              3.5665611000000004
+            ],
+            [
+              98.6586643,
+              3.5665623
+            ],
+            [
+              98.6586674,
+              3.5670151999999993
+            ],
+            [
+              98.6588196,
+              3.567014999999999
+            ],
+            [
+              98.65957150000001,
+              3.5670107
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/300185201",
+        "id_b": "way/1040556924",
+        "area_m2": 889.605386005188,
+        "name_a": "Fakultas Hukum dan Fisipol",
+        "name_b": "Universitas Muhammadiyah Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.026279967055202486,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/300185201",
+        "source_b": "https://www.openstreetmap.org/way/1040556924",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.67564730000001,
+              3.614728399999999
+            ],
+            [
+              98.6752293,
+              3.6146228999999988
+            ],
+            [
+              98.675188,
+              3.6147859000000007
+            ],
+            [
+              98.675606,
+              3.6148913
+            ],
+            [
+              98.67564730000001,
+              3.614728399999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/331856258",
+        "id_b": "way/331856260",
+        "area_m2": 126.01626475677503,
+        "name_a": "",
+        "name_b": "Yayasan Perguruan Jenderal Sudirman",
+        "category_a": "Ruang Terbuka",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.02973756051312859,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/331856258",
+        "source_b": "https://www.openstreetmap.org/way/331856260",
+        "same_category": false,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7108476,
+              3.5874227
+            ],
+            [
+              98.710639,
+              3.5874300000000003
+            ],
+            [
+              98.7106407,
+              3.5874792
+            ],
+            [
+              98.7108493,
+              3.5874717999999994
+            ],
+            [
+              98.7108476,
+              3.5874227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/331856259",
+        "id_b": "way/331856260",
+        "area_m2": 428.7376162621737,
+        "name_a": "",
+        "name_b": "Yayasan Perguruan Jenderal Sudirman",
+        "category_a": "Ruang Terbuka",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.10117432723830544,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/331856259",
+        "source_b": "https://www.openstreetmap.org/way/331856260",
+        "same_category": false,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.7106614,
+              3.5872581
+            ],
+            [
+              98.7108421,
+              3.5872524
+            ],
+            [
+              98.7108361,
+              3.587059499999999
+            ],
+            [
+              98.7107504,
+              3.5870621
+            ],
+            [
+              98.7106552,
+              3.5870651
+            ],
+            [
+              98.7106614,
+              3.5872581
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/427989426",
+        "id_b": "way/1499692482",
+        "area_m2": 148.8009140345112,
+        "name_a": "Taman Beringin",
+        "name_b": "",
+        "category_a": "Ruang Terbuka",
+        "category_b": "Ruang Terbuka",
+        "fraction_a": 0.014028798121178927,
+        "fraction_b": 1.0,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/427989426",
+        "source_b": "https://www.openstreetmap.org/way/1499692482",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.66909830000002,
+              3.575989299999999
+            ],
+            [
+              98.6692354,
+              3.5758416
+            ],
+            [
+              98.6691913,
+              3.5758007000000003
+            ],
+            [
+              98.6690542,
+              3.5759484
+            ],
+            [
+              98.66909830000002,
+              3.575989299999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002221",
+        "id_b": "way/428002227",
+        "area_m2": 13238.168418855226,
+        "name_a": "Fakultas Ilmu Sosial dan Ilmu Politik",
+        "name_b": "Universitas Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.011280855861099197,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002221",
+        "source_b": "https://www.openstreetmap.org/way/428002227",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.65792070000002,
+              3.5565618
+            ],
+            [
+              98.6570475,
+              3.5565637999999997
+            ],
+            [
+              98.6561893,
+              3.5565657
+            ],
+            [
+              98.65619070000001,
+              3.5571885999999995
+            ],
+            [
+              98.6579222,
+              3.5571845000000004
+            ],
+            [
+              98.65792070000002,
+              3.5565618
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002227",
+        "id_b": "way/549775817",
+        "area_m2": 1029.2172602932483,
+        "name_a": "Universitas Sumatera Utara",
+        "name_b": "Gedung Kuliah Bersama",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.0008770436510376081,
+        "fraction_b": 1.0,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002227",
+        "source_b": "https://www.openstreetmap.org/way/549775817",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6583084,
+              3.5579646
+            ],
+            [
+              98.6582071,
+              3.5579639
+            ],
+            [
+              98.65820760000001,
+              3.5578939
+            ],
+            [
+              98.6581502,
+              3.5578934999999996
+            ],
+            [
+              98.6581498,
+              3.5579520999999996
+            ],
+            [
+              98.6580338,
+              3.5579513
+            ],
+            [
+              98.6580318,
+              3.558248499999999
+            ],
+            [
+              98.6583065,
+              3.5582503
+            ],
+            [
+              98.6583084,
+              3.5579646
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002227",
+        "id_b": "way/549722008",
+        "area_m2": 2416.0215409865614,
+        "name_a": "Universitas Sumatera Utara",
+        "name_b": "Fakultas Hukum Universitas Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.0020588037482859754,
+        "fraction_b": 0.9999999999999997,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002227",
+        "source_b": "https://www.openstreetmap.org/way/549722008",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.659731,
+              3.5586705
+            ],
+            [
+              98.6600717,
+              3.5583223999999998
+            ],
+            [
+              98.6601097,
+              3.5581824
+            ],
+            [
+              98.6601551,
+              3.558015299999999
+            ],
+            [
+              98.6599437,
+              3.5579579999999997
+            ],
+            [
+              98.6599174,
+              3.5580547
+            ],
+            [
+              98.6599986,
+              3.558076700000001
+            ],
+            [
+              98.6599456,
+              3.5582715999999994
+            ],
+            [
+              98.65986770000002,
+              3.558334
+            ],
+            [
+              98.659803,
+              3.5582535999999996
+            ],
+            [
+              98.6596892,
+              3.5583448999999994
+            ],
+            [
+              98.6597687,
+              3.5584436999999998
+            ],
+            [
+              98.6596827,
+              3.5585124999999995
+            ],
+            [
+              98.6594802,
+              3.5585508999999997
+            ],
+            [
+              98.6594446,
+              3.5584977000000007
+            ],
+            [
+              98.6593142,
+              3.558532
+            ],
+            [
+              98.6593757,
+              3.5587641
+            ],
+            [
+              98.659731,
+              3.5586705
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002227",
+        "id_b": "way/629309163",
+        "area_m2": 223.8741500140129,
+        "name_a": "Universitas Sumatera Utara",
+        "name_b": "Fakultas Ilmu Budaya Universitas Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.0001907735222447465,
+        "fraction_b": 1.0,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002227",
+        "source_b": "https://www.openstreetmap.org/way/629309163",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6599712,
+              3.5599923999999996
+            ],
+            [
+              98.6599745,
+              3.5598768000000005
+            ],
+            [
+              98.659817,
+              3.559872199999999
+            ],
+            [
+              98.6598136,
+              3.5599878999999994
+            ],
+            [
+              98.6599712,
+              3.5599923999999996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002227",
+        "id_b": "way/549776856",
+        "area_m2": 4987.992470988715,
+        "name_a": "Universitas Sumatera Utara",
+        "name_b": "Fakultas Vokasi",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.004250499186981757,
+        "fraction_b": 0.9999999999999998,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002227",
+        "source_b": "https://www.openstreetmap.org/way/549776856",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6538388,
+              3.5582373000000005
+            ],
+            [
+              98.6538421,
+              3.5580563999999995
+            ],
+            [
+              98.6541393,
+              3.5580616999999997
+            ],
+            [
+              98.6541341,
+              3.5583464000000005
+            ],
+            [
+              98.6537581,
+              3.5583396
+            ],
+            [
+              98.6537543,
+              3.5585478
+            ],
+            [
+              98.6543022,
+              3.5585575999999994
+            ],
+            [
+              98.654306,
+              3.5583488
+            ],
+            [
+              98.654712,
+              3.5583560999999997
+            ],
+            [
+              98.654715,
+              3.5581897999999996
+            ],
+            [
+              98.6543051,
+              3.5581823999999997
+            ],
+            [
+              98.6543103,
+              3.557896599999999
+            ],
+            [
+              98.6537945,
+              3.5578872999999995
+            ],
+            [
+              98.6537913,
+              3.5580662999999992
+            ],
+            [
+              98.6533195,
+              3.5580577999999994
+            ],
+            [
+              98.6533164,
+              3.5582278999999994
+            ],
+            [
+              98.6538388,
+              3.5582373000000005
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002227",
+        "id_b": "way/629324375",
+        "area_m2": 763.8910657414021,
+        "name_a": "Universitas Sumatera Utara",
+        "name_b": "Fakultas Kedokteran Gigi Universitas Sumatera Utara",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.0006509469235892525,
+        "fraction_b": 1.0,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002227",
+        "source_b": "https://www.openstreetmap.org/way/629324375",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6584347,
+              3.5637249999999994
+            ],
+            [
+              98.6582578,
+              3.5637271
+            ],
+            [
+              98.6582592,
+              3.5638454999999998
+            ],
+            [
+              98.65842420000001,
+              3.5638435000000004
+            ],
+            [
+              98.6584268,
+              3.5640636000000008
+            ],
+            [
+              98.6585529,
+              3.5640621999999995
+            ],
+            [
+              98.6585503,
+              3.5638419999999997
+            ],
+            [
+              98.6585489,
+              3.5637236999999993
+            ],
+            [
+              98.6584347,
+              3.5637249999999994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002227",
+        "id_b": "way/560413694",
+        "area_m2": 850.7188446343991,
+        "name_a": "Universitas Sumatera Utara",
+        "name_b": "Magister Manajemen USU",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.0007249368916452709,
+        "fraction_b": 0.9999999999999999,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002227",
+        "source_b": "https://www.openstreetmap.org/way/560413694",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6582214,
+              3.5646104999999992
+            ],
+            [
+              98.6582535,
+              3.5645569999999993
+            ],
+            [
+              98.6582589,
+              3.5643267999999995
+            ],
+            [
+              98.6581919,
+              3.5642572000000006
+            ],
+            [
+              98.6579674,
+              3.5642525999999997
+            ],
+            [
+              98.6579648,
+              3.5643814
+            ],
+            [
+              98.658102,
+              3.5643842000000006
+            ],
+            [
+              98.6580974,
+              3.5646079999999993
+            ],
+            [
+              98.6582214,
+              3.5646104999999992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002227",
+        "id_b": "way/1089391323",
+        "area_m2": 2269.5704597889035,
+        "name_a": "Universitas Sumatera Utara",
+        "name_b": "Fakultas Psikologi",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.0019340060054698451,
+        "fraction_b": 0.9999999999999998,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002227",
+        "source_b": "https://www.openstreetmap.org/way/1089391323",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6582814,
+              3.5668393
+            ],
+            [
+              98.6582774,
+              3.5667195
+            ],
+            [
+              98.658277,
+              3.5666183
+            ],
+            [
+              98.6581731,
+              3.566622999999999
+            ],
+            [
+              98.6581778,
+              3.5667194000000007
+            ],
+            [
+              98.6580128,
+              3.5667254
+            ],
+            [
+              98.6580054,
+              3.5665681000000005
+            ],
+            [
+              98.6582551,
+              3.5665595999999997
+            ],
+            [
+              98.65824980000001,
+              3.5663883
+            ],
+            [
+              98.6577191,
+              3.566404800000001
+            ],
+            [
+              98.6577245,
+              3.5665761
+            ],
+            [
+              98.6579397,
+              3.5665700000000005
+            ],
+            [
+              98.6579417,
+              3.5667280999999997
+            ],
+            [
+              98.6576923,
+              3.5667233999999994
+            ],
+            [
+              98.6576963,
+              3.5668572
+            ],
+            [
+              98.6582814,
+              3.5668393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/428002227",
+        "id_b": "way/1330877388",
+        "area_m2": 5898.076970213086,
+        "name_a": "Universitas Sumatera Utara",
+        "name_b": "TAMAN RUSA USU",
+        "category_a": "Pendidikan",
+        "category_b": "Ruang Terbuka",
+        "fraction_a": 0.0050260242998476775,
+        "fraction_b": 1.0,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/428002227",
+        "source_b": "https://www.openstreetmap.org/way/1330877388",
+        "same_category": false,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6575444,
+              3.5670348999999995
+            ],
+            [
+              98.6575336,
+              3.5667294
+            ],
+            [
+              98.6559241,
+              3.5667559
+            ],
+            [
+              98.6559213,
+              3.5670447999999997
+            ],
+            [
+              98.6575444,
+              3.5670348999999995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/671002119",
+        "id_b": "way/671002133",
+        "area_m2": 1455.9343942945115,
+        "name_a": "Institut Teknologi Medan",
+        "name_b": "SMK DWIWARNA",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 0.0968967740468813,
+        "fraction_b": 0.8590980991631966,
+        "geometry_relation": "partial_overlap",
+        "source_a": "https://www.openstreetmap.org/way/671002119",
+        "source_b": "https://www.openstreetmap.org/way/671002133",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6967784,
+              3.5676069000000004
+            ],
+            [
+              98.69681060000003,
+              3.567606628651744
+            ],
+            [
+              98.6968106,
+              3.5675803
+            ],
+            [
+              98.6968132,
+              3.5675803
+            ],
+            [
+              98.6968112,
+              3.5673216999999995
+            ],
+            [
+              98.6968025,
+              3.5671894999999996
+            ],
+            [
+              98.6967798,
+              3.567189499999999
+            ],
+            [
+              98.6967739,
+              3.5672405000000005
+            ],
+            [
+              98.6966904,
+              3.5672414
+            ],
+            [
+              98.696692,
+              3.5675115999999996
+            ],
+            [
+              98.6959469,
+              3.5675116
+            ],
+            [
+              98.6959469000001,
+              3.5676124765285344
+            ],
+            [
+              98.6967784,
+              3.5676069000000004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/783795177",
+        "id_b": "way/1028878735",
+        "area_m2": 2101.826280100915,
+        "name_a": "RS Hermina Medan",
+        "name_b": "RS Hermina Medan",
+        "category_a": "Kesehatan",
+        "category_b": "Kesehatan",
+        "fraction_a": 1.0000000000000002,
+        "fraction_b": 0.3515192765238964,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/783795177",
+        "source_b": "https://www.openstreetmap.org/way/1028878735",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6282557,
+              3.5954270999999993
+            ],
+            [
+              98.6282431,
+              3.5951254000000006
+            ],
+            [
+              98.6276766,
+              3.595149100000001
+            ],
+            [
+              98.6276892,
+              3.5954508
+            ],
+            [
+              98.6282557,
+              3.5954270999999993
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/907968663",
+        "id_b": "way/1564519606",
+        "area_m2": 307.92401049346483,
+        "name_a": "Stasiun Medan",
+        "name_b": "",
+        "category_a": "Transportasi",
+        "category_b": "Transportasi",
+        "fraction_a": 0.13426133370708204,
+        "fraction_b": 0.9914658117350313,
+        "geometry_relation": "partial_overlap",
+        "source_a": "https://www.openstreetmap.org/way/907968663",
+        "source_b": "https://www.openstreetmap.org/way/1564519606",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.68001155575035,
+              3.5902818355575548
+            ],
+            [
+              98.67954130000001,
+              3.591471999999999
+            ],
+            [
+              98.6795596,
+              3.5914791999999993
+            ],
+            [
+              98.68002972294245,
+              3.5902890216265755
+            ],
+            [
+              98.68001155575035,
+              3.5902818355575548
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/962097304",
+        "id_b": "way/1026671819",
+        "area_m2": 918.4052722984231,
+        "name_a": "SMA Santo Thomas 1 Medan",
+        "name_b": "SMP Swasta Santo Thomas 1 Medan",
+        "category_a": "Pendidikan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.07361379079292138,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/962097304",
+        "source_b": "https://www.openstreetmap.org/way/1026671819",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6683009,
+              3.5889907999999995
+            ],
+            [
+              98.6685388,
+              3.5887406000000004
+            ],
+            [
+              98.6683799,
+              3.5885963999999997
+            ],
+            [
+              98.6681407,
+              3.5888341
+            ],
+            [
+              98.6683009,
+              3.5889907999999995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/995458680",
+        "id_b": "way/1040556924",
+        "area_m2": 123.26173153837739,
+        "name_a": "Klinik Pratama Umsu",
+        "name_b": "Universitas Muhammadiyah Sumatera Utara",
+        "category_a": "Kesehatan",
+        "category_b": "Pendidikan",
+        "fraction_a": 1.0,
+        "fraction_b": 0.0036412934262258162,
+        "geometry_relation": "containment",
+        "source_a": "https://www.openstreetmap.org/way/995458680",
+        "source_b": "https://www.openstreetmap.org/way/1040556924",
+        "same_category": false,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              98.6762407,
+              3.6142529999999997
+            ],
+            [
+              98.6762715,
+              3.6141538999999994
+            ],
+            [
+              98.6761791,
+              3.6141253
+            ],
+            [
+              98.6761482,
+              3.614224300000001
+            ],
+            [
+              98.6762407,
+              3.6142529999999997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_a": "way/1044794048",
+        "id_b": "way/1044794049",
+        "area_m2": 5.256849597641447,
+        "name_a": "",
+        "name_b": "",
+        "category_a": "Ruang Terbuka",
+        "category_b": "Ruang Terbuka",
+        "fraction_a": 0.004502636386337345,
+        "fraction_b": 0.001115825336036883,
+        "geometry_relation": "partial_overlap",
+        "source_a": "https://www.openstreetmap.org/way/1044794048",
+        "source_b": "https://www.openstreetmap.org/way/1044794049",
+        "same_category": true,
+        "status": "review_required"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                98.6884221,
+                3.7807734
+              ],
+              [
+                98.6882705,
+                3.7808250999999995
+              ],
+              [
+                98.68842661891695,
+                3.780774202297043
+              ],
+              [
+                98.6884221,
+                3.7807734
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                98.6881767,
+                3.7809079999999997
+              ],
+              [
+                98.68817381870137,
+                3.780915891455719
+              ],
+              [
+                98.6882705,
+                3.7808250999999995
+              ],
+              [
+                98.6881767,
+                3.7809079999999997
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

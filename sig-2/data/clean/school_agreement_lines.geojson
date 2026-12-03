@@ -1,0 +1,665 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/577459297",
+        "npsn": "10210550",
+        "school": "UPT SD NEGERI 060812",
+        "group": "Tabel Pemko",
+        "reference_id": "01jsjzh3mr7pm0s6c0scm43n1g:xl/worksheets/sheet1.xml:30",
+        "reference_file": "bulk/resource_01jsjzh3mr7pm0s6c0scm43n1g.xlsx",
+        "reference_period": "43907.365995369997",
+        "osm_lon": 98.6914091,
+        "osm_lat": 3.5491351,
+        "reference_lon": 98.691873449884,
+        "reference_lat": 3.5435678295433,
+        "dx_m": 51.368114228127524,
+        "dy_m": -615.4003756802413,
+        "distance_m": 617.5405294770021,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6914091,
+            3.5491351
+          ],
+          [
+            98.691873449884,
+            3.5435678295433
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/2725910280",
+        "npsn": "10259233",
+        "school": "UPT SMP NEGERI 3 MEDAN",
+        "group": "BKAD",
+        "reference_id": "133",
+        "reference_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "reference_period": "Publikasi 2025; survei tidak diketahui",
+        "osm_lon": 98.7002248,
+        "osm_lat": 3.5651884,
+        "reference_lon": 98.70021626600004,
+        "reference_lat": 3.565261020000037,
+        "dx_m": -0.9451961948070675,
+        "dy_m": 8.027421778824646,
+        "distance_m": 8.082876731821784,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.7002248,
+            3.5651884
+          ],
+          [
+            98.70021626600004,
+            3.565261020000037
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/4328838392",
+        "npsn": "10210861",
+        "school": "SMAN 8 MEDAN",
+        "group": "Tabel Pemko",
+        "reference_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:125",
+        "reference_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "reference_period": "",
+        "osm_lon": 98.6980425,
+        "osm_lat": 3.5890561,
+        "reference_lon": 98.69822412474878,
+        "reference_lat": 3.589359452219728,
+        "dx_m": 20.182249314326327,
+        "dy_m": 33.52466619067127,
+        "distance_m": 39.13088844610562,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6980425,
+            3.5890561
+          ],
+          [
+            98.69822412474878,
+            3.589359452219728
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/4548009824",
+        "npsn": "10209884",
+        "school": "UPT SD NEGERI 064974",
+        "group": "BKAD",
+        "reference_id": "77",
+        "reference_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "reference_period": "Publikasi 2025; survei tidak diketahui",
+        "osm_lon": 98.7311234,
+        "osm_lat": 3.5954053,
+        "reference_lon": 98.73114683400007,
+        "reference_lat": 3.595361268000033,
+        "dx_m": 2.6011157511384226,
+        "dy_m": -4.867870567657519,
+        "distance_m": 5.519236089739842,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.7311234,
+            3.5954053
+          ],
+          [
+            98.73114683400007,
+            3.595361268000033
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/4548036099",
+        "npsn": "10210961",
+        "school": "UPT SMP NEGERI 12 MEDAN",
+        "group": "BKAD",
+        "reference_id": "249",
+        "reference_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "reference_period": "Publikasi 2025; survei tidak diketahui",
+        "osm_lon": 98.6897249,
+        "osm_lat": 3.5899912,
+        "reference_lon": 98.68960994500009,
+        "reference_lat": 3.589863650000041,
+        "dx_m": -12.771649218804669,
+        "dy_m": -14.094539152632933,
+        "distance_m": 19.020280168633075,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6897249,
+            3.5899912
+          ],
+          [
+            98.68960994500009,
+            3.589863650000041
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/4548046887",
+        "npsn": "10210985",
+        "school": "UPT SMP NEGERI 7 MEDAN",
+        "group": "Tabel Pemko",
+        "reference_id": "01jrs4p12ymbpvsw1ayz14fzqb:xl/worksheets/sheet1.xml:93",
+        "reference_file": "bulk/resource_01jrs4p12ymbpvsw1ayz14fzqb.xlsx",
+        "reference_period": "",
+        "osm_lon": 98.6692556,
+        "osm_lat": 3.5947106,
+        "reference_lon": 98.66700054892124,
+        "reference_lat": 3.6146955349186953,
+        "dx_m": -249.63729241478723,
+        "dy_m": 2209.151679853676,
+        "distance_m": 2223.211623387325,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6692556,
+            3.5947106
+          ],
+          [
+            98.66700054892124,
+            3.6146955349186953
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/5627652621",
+        "npsn": "10210986",
+        "school": "UPT SMP NEGERI 36 MEDAN",
+        "group": "BKAD",
+        "reference_id": "254",
+        "reference_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "reference_period": "Publikasi 2025; survei tidak diketahui",
+        "osm_lon": 98.6906359,
+        "osm_lat": 3.5495616,
+        "reference_lon": 98.69023344100003,
+        "reference_lat": 3.550318302000051,
+        "dx_m": -44.67092303809477,
+        "dy_m": 83.6577004326391,
+        "distance_m": 94.83724061123125,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6906359,
+            3.5495616
+          ],
+          [
+            98.69023344100003,
+            3.550318302000051
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/6332412035",
+        "npsn": "10210950",
+        "school": "UPT SMP NEGERI 30 MEDAN",
+        "group": "BKAD",
+        "reference_id": "63",
+        "reference_file": "bulk/geoportal_PENDIDIKAN_PT_50K.zip",
+        "reference_period": "Publikasi 2025; survei tidak diketahui",
+        "osm_lon": 98.6149996,
+        "osm_lat": 3.5537491,
+        "reference_lon": 98.61521341000008,
+        "reference_lat": 3.553597272000047,
+        "dx_m": 23.739805033663288,
+        "dy_m": -16.7924695147085,
+        "distance_m": 29.07860683455724,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6149996,
+            3.5537491
+          ],
+          [
+            98.61521341000008,
+            3.553597272000047
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/9467717230",
+        "npsn": "10260626",
+        "school": "TK SUTOMO 2",
+        "group": "Tabel Pemko",
+        "reference_id": "01jwz636bbr2yyfte0pthad0eb:xl/worksheets/sheet1.xml:8",
+        "reference_file": "bulk/resource_01jwz636bbr2yyfte0pthad0eb.xlsx",
+        "reference_period": "43917.342210647999",
+        "osm_lon": 98.6650434,
+        "osm_lat": 3.6307961,
+        "reference_lon": 98.6650911788286,
+        "reference_lat": 3.6304483228732387,
+        "dx_m": 5.29184859484667,
+        "dy_m": -38.44398984441068,
+        "distance_m": 38.8064945171286,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6650434,
+            3.6307961
+          ],
+          [
+            98.6650911788286,
+            3.6304483228732387
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/9776282499",
+        "npsn": "10210141",
+        "school": "SMP MARKUS",
+        "group": "Tabel Pemko",
+        "reference_id": "01jydfr76r5jk067nbr70qp1h7:xl/worksheets/sheet1.xml:15",
+        "reference_file": "bulk/resource_01jydfr76r5jk067nbr70qp1h7.xlsx",
+        "reference_period": "",
+        "osm_lon": 98.6457789,
+        "osm_lat": 3.6096308,
+        "reference_lon": 98.645349046021,
+        "reference_lat": 3.6135925840209,
+        "dx_m": -47.567885920987464,
+        "dy_m": 437.9405909458292,
+        "distance_m": 440.51636174945213,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6457789,
+            3.6096308
+          ],
+          [
+            98.645349046021,
+            3.6135925840209
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/9805546567",
+        "npsn": "10220889",
+        "school": "SMP SWASTA AL - ULUM",
+        "group": "Tabel Pemko",
+        "reference_id": "01jy0n0q5sgw551sszwn5b4vna:xl/worksheets/sheet1.xml:6",
+        "reference_file": "bulk/resource_01jy0n0q5sgw551sszwn5b4vna.xlsx",
+        "reference_period": "43892",
+        "osm_lon": 98.6949882,
+        "osm_lat": 3.5752253,
+        "reference_lon": 98.69513089602107,
+        "reference_lat": 3.575386499803119,
+        "dx_m": 15.853934504266363,
+        "dy_m": 17.813109612849075,
+        "distance_m": 23.846469620154334,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6949882,
+            3.5752253
+          ],
+          [
+            98.69513089602107,
+            3.575386499803119
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13345244104",
+        "npsn": "10209820",
+        "school": "UPT SD NEGERI 060950",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:6",
+        "reference_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "reference_period": "2/2020",
+        "osm_lon": 98.6779869,
+        "osm_lat": 3.727101,
+        "reference_lon": 98.67891892289897,
+        "reference_lat": 3.7242819074958273,
+        "dx_m": 103.38108185160672,
+        "dy_m": -311.6502766320482,
+        "distance_m": 328.349726678188,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6779869,
+            3.727101
+          ],
+          [
+            98.67891892289897,
+            3.7242819074958273
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13345244105",
+        "npsn": "10209808",
+        "school": "UPT SD NEGERI 060948",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:4",
+        "reference_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "reference_period": "4/2020",
+        "osm_lon": 98.6777602,
+        "osm_lat": 3.727451,
+        "reference_lon": 98.66393926337734,
+        "reference_lat": 3.6403626048435105,
+        "dx_m": -1538.345739082608,
+        "dy_m": -9625.875554190017,
+        "distance_m": 9748.024815197517,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6777602,
+            3.727451
+          ],
+          [
+            98.66393926337734,
+            3.6403626048435105
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13347820265",
+        "npsn": "10209821",
+        "school": "UPT SD NEGERI 060951",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:7",
+        "reference_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "reference_period": "2/2020",
+        "osm_lon": 98.6800763,
+        "osm_lat": 3.7222986,
+        "reference_lon": 98.66614590833764,
+        "reference_lat": 3.6907160812790303,
+        "dx_m": -1548.195734553854,
+        "dy_m": -3490.4499536296353,
+        "distance_m": 3818.3963795399595,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6800763,
+            3.7222986
+          ],
+          [
+            98.66614590833764,
+            3.6907160812790303
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13347965167",
+        "npsn": "10209841",
+        "school": "UPT SD NEGERI 065002",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:11",
+        "reference_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "reference_period": "4/2020",
+        "osm_lon": 98.6783376,
+        "osm_lat": 3.7420379,
+        "reference_lon": 98.70050640570582,
+        "reference_lat": 3.6051704473857678,
+        "dx_m": 2456.5780272676493,
+        "dy_m": -15129.666809913237,
+        "distance_m": 15327.80458457911,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6783376,
+            3.7420379
+          ],
+          [
+            98.70050640570582,
+            3.6051704473857678
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13380375166",
+        "npsn": "10210156",
+        "school": "UPT SD NEGERI 067269",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:19",
+        "reference_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "reference_period": "3/2020",
+        "osm_lon": 98.6913456,
+        "osm_lat": 3.6805816,
+        "reference_lon": 98.69238508057036,
+        "reference_lat": 3.6814047838716237,
+        "dx_m": 115.46421162906336,
+        "dy_m": 90.95177497848636,
+        "distance_m": 146.9837050113323,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6913456,
+            3.6805816
+          ],
+          [
+            98.69238508057036,
+            3.6814047838716237
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13380375167",
+        "npsn": "10210145",
+        "school": "UPT SD NEGERI 067268",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:15",
+        "reference_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "reference_period": "4/2020",
+        "osm_lon": 98.691358,
+        "osm_lat": 3.6808964,
+        "reference_lon": 98.69241726707754,
+        "reference_lat": 3.681436903962052,
+        "dx_m": 117.65066213341197,
+        "dy_m": 59.70464962365804,
+        "distance_m": 131.93302652146667,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.691358,
+            3.6808964
+          ],
+          [
+            98.69241726707754,
+            3.681436903962052
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13602982184",
+        "npsn": "10210478",
+        "school": "SD SWASTA DR.WAHIDIN SUDIROHUSODO",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:30",
+        "reference_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "reference_period": "4/2020",
+        "osm_lon": 98.6613578,
+        "osm_lat": 3.7113648,
+        "reference_lon": 98.6668906094061,
+        "reference_lat": 3.685874182361665,
+        "dx_m": 613.3344013672904,
+        "dy_m": -2817.8775585828116,
+        "distance_m": 2883.8538491166987,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6613578,
+            3.7113648
+          ],
+          [
+            98.6668906094061,
+            3.685874182361665
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13680962458",
+        "npsn": "69797319",
+        "school": "TK SANTO MICHAEL",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv7axj5sp9knrstzpv6669a:xl/worksheets/sheet1.xml:38",
+        "reference_file": "bulk/resource_01jxv7axj5sp9knrstzpv6669a.xlsx",
+        "reference_period": "02/2015",
+        "osm_lon": 98.6801584,
+        "osm_lat": 3.7187259,
+        "reference_lon": 98.6649757244415,
+        "reference_lat": 3.6815478651793927,
+        "dx_m": -1687.4964615693898,
+        "dy_m": -4108.906994478602,
+        "distance_m": 4441.932124322072,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6801584,
+            3.7187259
+          ],
+          [
+            98.6649757244415,
+            3.6815478651793927
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/13680962459",
+        "npsn": "10259320",
+        "school": "SD SWASTA SANTO MICHAEL",
+        "group": "Tabel Pemko",
+        "reference_id": "01jxv8z59t4qct9n911e9w81yw:xl/worksheets/sheet1.xml:42",
+        "reference_file": "bulk/resource_01jxv8z59t4qct9n911e9w81yw.xlsx",
+        "reference_period": "2/2020",
+        "osm_lon": 98.6801558,
+        "osm_lat": 3.718705,
+        "reference_lon": 98.66250002104877,
+        "reference_lat": 3.6502486519075203,
+        "dx_m": -1963.4337703696801,
+        "dy_m": -7566.1987229203805,
+        "distance_m": 7816.804672329359,
+        "used_in_agreement": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.6801558,
+            3.718705
+          ],
+          [
+            98.66250002104877,
+            3.6502486519075203
+          ]
+        ]
+      }
+    }
+  ]
+}

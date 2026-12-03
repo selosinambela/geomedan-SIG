@@ -1,0 +1,64 @@
+{
+  "attribute_rules": [
+    "category_domain",
+    "source_identity",
+    "timestamp_format",
+    "timestamp_before_acquisition",
+    "identity_format"
+  ],
+  "attribute_issue_count": 0,
+  "duplicate_candidates": 50,
+  "overlap_investigated": 40,
+  "overlap_geometry_relations": {
+    "containment": 33,
+    "partial_overlap": 7
+  },
+  "overlap_semantically_resolved": 0,
+  "decision": "Semua pasangan diperkaya bukti geometri dan sumber; keputusan identitas/izin overlap memerlukan penelaah.",
+  "boundary": {
+    "status": "Dibandingkan dengan layanan resmi BIG; tidak merupakan pengesahan hukum batas",
+    "source_url": "https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KABKOTA_AR/MapServer/0/query?where=NAMOBJ+%3D+%27Kota+Medan%27+OR+NAMOBJ+%3D+%27Medan%27&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=false&f=geojson",
+    "edition": "Geodatabase data batas wilayah administrasi nasional edisi Juni 2026",
+    "sha256": "fee60bc67282d9c6571ef31c3893f4cca6042e12dbec547b3b898d9c251e8c2a",
+    "official_attributes": {
+      "OBJECTID": 1297,
+      "NAMOBJ": "Kota Medan",
+      "FCODE": "BA03050040",
+      "REMARK": " ",
+      "METADATA": "TASWIL5000020260612KABKOTA",
+      "SRS_ID": "4326",
+      "KDBBPS": " ",
+      "KDCBPS": " ",
+      "KDCPUM": " ",
+      "KDEBPS": " ",
+      "KDEPUM": " ",
+      "KDPBPS": " ",
+      "KDPKAB": "12.71",
+      "KDPPUM": "12",
+      "LUASWH": 279.238626628,
+      "TIPADM": 5,
+      "WADMKC": " ",
+      "WADMKD": " ",
+      "WADMKK": "Kota Medan",
+      "WADMPR": "Sumatera Utara",
+      "WIADKC": " ",
+      "WIADKK": " ",
+      "WIADPR": " ",
+      "WIADKD": "0",
+      "Shape_Length": 1.735414542210639,
+      "Shape_Area": 0.022729978339830672
+    },
+    "osm_area_km2": 278.34737596175995,
+    "big_area_km2": 279.0247945923883,
+    "intersection_over_union": 0.9967042705484395,
+    "symmetric_difference_km2": 0.9199899579860035,
+    "hausdorff_m": 471.47803937309004,
+    "outside_reference_ids": [],
+    "crossing_reference_ids": [
+      "way/228919083",
+      "way/288138764",
+      "way/288729547"
+    ],
+    "note": "Hausdorff adalah jarak maksimum geometris antarbatas, bukan RMSE/CE90 fasilitas. Snapshot 921 objek tetap dipertahankan."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "assets/audit-lanjutan.js": "ed6c1684e0eced459c1cfcdaeeaab6f651c6e34c8873c85402f4fd49d6719eab",
+  "outputs/audit_lanjutan/area_sekolah_pembanding.geojson": "7e1f98f17363391453a6f589784faffa0695afe655ddf5a6de0ddbc26e207718",
+  "outputs/audit_lanjutan/grafik_residual.png": "32f821da9e837133496ba3d9b29fc7e9eaafa725d2b59906232d7b9207bcdc6a",
+  "outputs/audit_lanjutan/grafik_selisih.png": "88bf3985c52fe37ab226000b196fa9362c95722a8253468a5f2a6858e74203dc",
+  "outputs/audit_lanjutan/klasifikasi_104.csv": "c46c44f2a8ed5b78b177628a7825aead6db2a910edb9ee1af9d94260bc075c05",
+  "outputs/audit_lanjutan/klasifikasi_104.geojson": "c79e6e53a1d5eff086c37f9d1b2922be66032efb5a8e6fa2a3efb724c149ac43",
+  "outputs/audit_lanjutan/lampiran_evaluasi.pdf": "680c36198b1e8618cbc40685b58c05b17d47928e80ce262f30cb1cd02462c77e",
+  "outputs/audit_lanjutan/peta_selisih.png": "bdee36d340aedf2324dfabb820c6f3f68cc7ca76cb91d2add3e392e256beeedc",
+  "outputs/audit_lanjutan/posisi_bkad_50.geojson": "f820170ca829a50910dea0c2961160d282de020cf2bcee7f83e978730d2db7af",
+  "outputs/audit_lanjutan/posisi_pemko_50.geojson": "6c553fe3202658e316b64785709383d2e1365b479bace45d7fffd5d3c9c7dc48",
+  "outputs/audit_lanjutan/posisi_rel_50.csv": "fd51ef0d1021535119935caffff438e49f09c5a578282334f3b9f88441782592",
+  "outputs/audit_lanjutan/posisi_rel_50.geojson": "e9e0d60d51a74526b0da765cc26fe2bc86dd3d1dc4954cdbcc7a8850f5971071",
+  "outputs/audit_lanjutan/posisi_rel_semua.csv": "1bc000847f01531394d876f61f5034a0ec4d35d2ec3b5c52ac7fc06534b3a55f",
+  "outputs/audit_lanjutan/ringkasan.json": "5d7938fbb96711045cae3d6306116b0e9fd9b3512bfa562a30bbf54c99d72acf",
+  "outputs/audit_lanjutan/titik_terhadap_area.csv": "25526aa29b3fe80fe322f3326a2dd9d225ed98c9bf083e62b1f5ff5cfdbeae00",
+  "outputs/audit_lanjutan/titik_terhadap_area.geojson": "ca34ae8e21f124e187066801424c8fa1b6a31ec1c43ddd573eea5f4e07ad9111",
+  "outputs/laporan_lengkap.pdf": "897e032d5cb3c9ce0de6e820ccf05102834be27fc96a1e2e73e23cd5a5c52130",
+  "qgis/audit-lanjutan.gpkg": "e4702399999175abfd83e20367c6a9a97352042321f92af842f0d9b7195f9c78"
+}

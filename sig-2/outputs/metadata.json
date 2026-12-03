@@ -1,0 +1,657 @@
+{
+  "title": "GeoMedan SIG 2.0 — Evaluasi Akurasi dan Kualitas Data Spasial Fasilitas Publik Kota Medan",
+  "generated_at": "2026-12-03T04:54:08.573030+00:00",
+  "run_id": "3051aa05f475",
+  "dataset_sha256": "1d9e6e39fa0d32fa31b009be76c89d3eed5dbcbe3d9361ecd70c842651b026c3",
+  "analysis_code_sha256": "41ad322cb33f8289bf0731aca2e648d0366da55e95765d06f98a59578af72c06",
+  "source": {
+    "source_url": "https://overpass-api.de/api/interpreter",
+    "acquired_at": "2026-12-02T13:31:27.066380+00:00",
+    "osm_base": "2026-12-02T13:29:40Z",
+    "query": "[out:json][timeout:180];(nwr[\"amenity\"~\"^(school|kindergarten|college|university)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"amenity\"~\"^(hospital|clinic|doctors|dentist|pharmacy)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"healthcare\"~\"^(hospital|clinic|doctor|dentist|pharmacy|centre)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"amenity\"~\"^(bus_station|ferry_terminal)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"railway\"~\"^(station|halt)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"highway\"~\"^(bus_stop)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"public_transport\"~\"^(station|platform)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"aeroway\"~\"^(aerodrome|terminal)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"leisure\"~\"^(park|garden|playground|recreation_ground)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"landuse\"~\"^(recreation_ground)$\"](3.4799395,98.5926323,3.8013181,98.7472107);nwr[\"place\"~\"^(square)$\"](3.4799395,98.5926323,3.8013181,98.7472107););out meta geom;",
+    "sha256": "1d9e6e39fa0d32fa31b009be76c89d3eed5dbcbe3d9361ecd70c842651b026c3",
+    "license": "ODbL-1.0",
+    "crs": "EPSG:4326",
+    "failed_attempts": []
+  },
+  "boundary": {
+    "name": "Kota Medan",
+    "admin_level": "5",
+    "source_url": "https://www.openstreetmap.org/relation/8484616",
+    "tags": {
+      "admin_level": "5",
+      "boundary": "administrative",
+      "name": "Kota Medan",
+      "name:ar": "ميدان",
+      "name:en": "City of Medan",
+      "name:ko": "므단",
+      "name:uk": "Медан",
+      "ref": "12.71",
+      "type": "boundary",
+      "wikidata": "Q5972",
+      "wikipedia": "id:Kota Medan"
+    },
+    "license": "ODbL-1.0",
+    "area_km2": 278.34737596175995,
+    "authority_status": "Batas administratif OSM, belum disahkan terhadap batas resmi Pemko/BIG"
+  },
+  "category_rules": {
+    "Pendidikan": {
+      "amenity": [
+        "school",
+        "kindergarten",
+        "college",
+        "university"
+      ]
+    },
+    "Kesehatan": {
+      "amenity": [
+        "hospital",
+        "clinic",
+        "doctors",
+        "dentist",
+        "pharmacy"
+      ],
+      "healthcare": [
+        "hospital",
+        "clinic",
+        "doctor",
+        "dentist",
+        "pharmacy",
+        "centre"
+      ]
+    },
+    "Transportasi": {
+      "amenity": [
+        "bus_station",
+        "ferry_terminal"
+      ],
+      "railway": [
+        "station",
+        "halt"
+      ],
+      "highway": [
+        "bus_stop"
+      ],
+      "public_transport": [
+        "station",
+        "platform"
+      ],
+      "aeroway": [
+        "aerodrome",
+        "terminal"
+      ]
+    },
+    "Ruang Terbuka": {
+      "leisure": [
+        "park",
+        "garden",
+        "playground",
+        "recreation_ground"
+      ],
+      "landuse": [
+        "recreation_ground"
+      ],
+      "place": [
+        "square"
+      ]
+    }
+  },
+  "thresholds": {
+    "oa_pct": 85,
+    "kappa": 0.8,
+    "ce90_m": 2.5,
+    "map_scale": 5000,
+    "completeness_pct": 95,
+    "invalid_geometry": 0,
+    "sliver_screen_m2": 1,
+    "overlap_screen_m2": 1,
+    "basis": "Contoh ambang materi dosen; usulan desain studi, bukan sertifikasi standar OSM."
+  },
+  "quality_protocol": [
+    {
+      "dimension": "Akurasi",
+      "criterion": "CE90 ≤2,5 m (bersyarat); OA ≥85%; Kappa ≥0,80",
+      "method": "50 titik fisik homolog dan 100 poligon berlabel independen; periksa ketidakpastian dan cakupan referensi"
+    },
+    {
+      "dimension": "Presisi",
+      "criterion": "Usulan studi: SD pengukuran berulang ≤1 m per sumbu",
+      "method": "Minimal dua sesi independen pada titik fisik tetap. Batas 1 m memberi CE90 sekitar 2,146 m hanya pada error normal sirkular tanpa bias; presisi tidak membuktikan akurasi"
+    },
+    {
+      "dimension": "Kelengkapan",
+      "criterion": "≥95% pada setiap atribut wajib: nama dan tag kategori",
+      "method": "Laporkan setiap atribut serta gabungan; atribut pilihan terpisah; inventaris kota memerlukan denominator resmi"
+    },
+    {
+      "dimension": "Konsistensi",
+      "criterion": "0 overlap/sliver yang dikonfirmasi melanggar aturan layer",
+      "method": "Tinjau semua kandidat; kontainmen kampus dapat sah; gap tidak berlaku pada fasilitas diskret"
+    },
+    {
+      "dimension": "Validitas",
+      "criterion": "0 geometri invalid; 0 pelanggaran domain kategori, format ID, sumber dan urutan waktu",
+      "method": "GEOS dan pemeriksaan atribut otomatis; kebenaran isi tetap memerlukan referensi"
+    },
+    {
+      "dimension": "Ketepatan waktu",
+      "criterion": "Usulan studi: bukti kondisi dalam 12 bulan dari snapshot, atau bukti eksplisit tidak berubah",
+      "method": "Tanggal akses/edit bukan tanggal pengamatan. Catat tanggal pengamatan, perubahan dan alasan temporal_match"
+    },
+    {
+      "dimension": "Keunikan",
+      "criterion": "0 duplikasi entitas yang dikonfirmasi, setelah semua kandidat ditinjau",
+      "method": "Cocokkan identitas instansi/alamat, node dan area; simpan keputusan tanpa menghapus data mentah"
+    }
+  ],
+  "counts": {
+    "total": 921,
+    "raw": 1023,
+    "excluded": 102,
+    "points": 353,
+    "polygons": 568,
+    "lines": 0,
+    "multipolygons": 2,
+    "categories": {
+      "Pendidikan": 507,
+      "Kesehatan": 288,
+      "Transportasi": 61,
+      "Ruang Terbuka": 65
+    },
+    "clipped": 3,
+    "repaired": 0,
+    "category_conflicts": 0
+  },
+  "raw_invalid": 0,
+  "completeness": {
+    "required_source_attributes": [
+      "name",
+      "minimal satu tag kategori sesuai kamus"
+    ],
+    "attributes": [
+      {
+        "key": "name",
+        "label": "Nama",
+        "required": true,
+        "filled": 836,
+        "total": 921,
+        "ratio_pct": 90.77090119435397,
+        "status": "Belum memenuhi"
+      },
+      {
+        "key": "category_tag",
+        "label": "Tag kategori",
+        "required": true,
+        "filled": 921,
+        "total": 921,
+        "ratio_pct": 100.0,
+        "status": "Memenuhi"
+      },
+      {
+        "key": "street",
+        "label": "Alamat jalan",
+        "required": false,
+        "filled": 76,
+        "total": 921,
+        "ratio_pct": 8.251900108577633,
+        "status": "Deskriptif; bukan syarat wajib"
+      },
+      {
+        "key": "operator",
+        "label": "Pengelola",
+        "required": false,
+        "filled": 30,
+        "total": 921,
+        "ratio_pct": 3.257328990228013,
+        "status": "Deskriptif; bukan syarat wajib"
+      },
+      {
+        "key": "access",
+        "label": "Akses",
+        "required": false,
+        "filled": 1,
+        "total": 921,
+        "ratio_pct": 0.10857763300760044,
+        "status": "Deskriptif; bukan syarat wajib"
+      },
+      {
+        "key": "contact",
+        "label": "Telepon atau website",
+        "required": false,
+        "filled": 38,
+        "total": 921,
+        "ratio_pct": 4.125950054288817,
+        "status": "Deskriptif; bukan syarat wajib"
+      }
+    ],
+    "name_ratio_pct": 90.77090119435397,
+    "decision": "Belum memenuhi per atribut wajib",
+    "filled": 1757,
+    "expected": 1842,
+    "ratio_pct": 95.38545059717698,
+    "name_filled": 836,
+    "name_missing": 85,
+    "category_tag_filled": 921,
+    "note": "Kelengkapan atribut sumber, bukan kelengkapan inventaris fasilitas Kota Medan. Tag kategori lengkap karena filter akuisisi.",
+    "by_category": {
+      "Pendidikan": {
+        "total": 507,
+        "named": 479
+      },
+      "Kesehatan": {
+        "total": 288,
+        "named": 281
+      },
+      "Transportasi": {
+        "total": 61,
+        "named": 50
+      },
+      "Ruang Terbuka": {
+        "total": 65,
+        "named": 26
+      }
+    }
+  },
+  "investigation": {
+    "attribute_rules": [
+      "category_domain",
+      "source_identity",
+      "timestamp_format",
+      "timestamp_before_acquisition",
+      "identity_format"
+    ],
+    "attribute_issue_count": 0,
+    "duplicate_candidates": 50,
+    "overlap_investigated": 40,
+    "overlap_geometry_relations": {
+      "containment": 33,
+      "partial_overlap": 7
+    },
+    "overlap_semantically_resolved": 0,
+    "decision": "Semua pasangan diperkaya bukti geometri dan sumber; keputusan identitas/izin overlap memerlukan penelaah.",
+    "boundary": {
+      "status": "Dibandingkan dengan layanan resmi BIG; tidak merupakan pengesahan hukum batas",
+      "source_url": "https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KABKOTA_AR/MapServer/0/query?where=NAMOBJ+%3D+%27Kota+Medan%27+OR+NAMOBJ+%3D+%27Medan%27&outFields=%2A&returnGeometry=true&outSR=4326&returnZ=false&f=geojson",
+      "edition": "Geodatabase data batas wilayah administrasi nasional edisi Juni 2026",
+      "sha256": "fee60bc67282d9c6571ef31c3893f4cca6042e12dbec547b3b898d9c251e8c2a",
+      "official_attributes": {
+        "OBJECTID": 1297,
+        "NAMOBJ": "Kota Medan",
+        "FCODE": "BA03050040",
+        "REMARK": " ",
+        "METADATA": "TASWIL5000020260612KABKOTA",
+        "SRS_ID": "4326",
+        "KDBBPS": " ",
+        "KDCBPS": " ",
+        "KDCPUM": " ",
+        "KDEBPS": " ",
+        "KDEPUM": " ",
+        "KDPBPS": " ",
+        "KDPKAB": "12.71",
+        "KDPPUM": "12",
+        "LUASWH": 279.238626628,
+        "TIPADM": 5,
+        "WADMKC": " ",
+        "WADMKD": " ",
+        "WADMKK": "Kota Medan",
+        "WADMPR": "Sumatera Utara",
+        "WIADKC": " ",
+        "WIADKK": " ",
+        "WIADPR": " ",
+        "WIADKD": "0",
+        "Shape_Length": 1.735414542210639,
+        "Shape_Area": 0.022729978339830672
+      },
+      "osm_area_km2": 278.34737596175995,
+      "big_area_km2": 279.0247945923883,
+      "intersection_over_union": 0.9967042705484395,
+      "symmetric_difference_km2": 0.9199899579860035,
+      "hausdorff_m": 471.47803937309004,
+      "outside_reference_ids": [],
+      "crossing_reference_ids": [
+        "way/228919083",
+        "way/288138764",
+        "way/288729547"
+      ],
+      "note": "Hausdorff adalah jarak maksimum geometris antarbatas, bukan RMSE/CE90 fasilitas. Snapshot 921 objek tetap dipertahankan."
+    }
+  },
+  "bulk_references": {
+    "catalog_datasets": 1239,
+    "catalog_resources": 2986,
+    "screening": {
+      "object_records": 1402,
+      "resources": 38,
+      "categories": {
+        "Kesehatan": 174,
+        "Pendidikan": 1228
+      },
+      "coordinates_available": 799,
+      "coordinate_issues": 13,
+      "aggregate_or_unsupported": [
+        {
+          "resource_id": "01jps7m8nm6aw4jja1djh4jewm",
+          "name": "Data Sekolah Sekota Medan.",
+          "reason": "No object name header; aggregate or unsupported table"
+        },
+        {
+          "resource_id": "01k47aty6rdgqxam2mrjgcsb7h",
+          "name": "Data Sekolah Dikecamatan Medan Labuhan",
+          "reason": "No object name header; aggregate or unsupported table"
+        },
+        {
+          "resource_id": "01kbbswwzk053yvwsdc1f12xeq",
+          "name": "Daftar Rumah Sakit Di Luar Kota Medan Yang Melayani Warga Kota Medan Desember 2022 - April 2024.",
+          "reason": "No object name header; aggregate or unsupported table"
+        }
+      ],
+      "matched_osm_candidates": 542,
+      "matched_sample_candidates": 65,
+      "accepted_position": 0,
+      "note": "Rows across resources can repeat the same institution; counts are reference records, not unique facilities. Matches are not validation."
+    },
+    "geometry": {
+      "PENDIDIKAN_PT_50K": {
+        "features": 260,
+        "crs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+        "processing": "EPSG authority lat/lon axes swapped to GeoJSON lon/lat; original ZIP retained; no rounding or geometry repair",
+        "invalid_geometry": 0,
+        "types": {
+          "Point": 260
+        },
+        "classes": null,
+        "position_eligible": false,
+        "reason": "No survey date/accuracy/physical point definition; education layer designated 50K. Publication 2025-01-01 is not survey date."
+      },
+      "RTH_KOTA_MEDAN_AR": {
+        "features": 1074,
+        "crs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+        "processing": "EPSG authority lat/lon axes swapped to GeoJSON lon/lat; original ZIP retained; no rounding or geometry repair",
+        "invalid_geometry": 0,
+        "types": {
+          "Polygon": 1071,
+          "MultiPolygon": 3
+        },
+        "classes": {
+          "Pemakaman": 142,
+          "Taman Kota": 328,
+          "Rimba Kota": 89,
+          "Taman Kelurahan": 235,
+          "Taman Kecamatan": 67,
+          "Kawasan Perlindungan Setempat": 212,
+          "Jalur Hijau": 1
+        },
+        "position_eligible": false,
+        "reason": "No survey date/accuracy/physical point definition; education layer designated 50K. Publication 2025-01-01 is not survey date."
+      }
+    },
+    "reviewed_new_labels": 16,
+    "enriched_objects": 16,
+    "enriched_fields": 29,
+    "rth_samples_with_intersection": 13,
+    "unresolved_discrepancies": [
+      {
+        "id": "way/270038121",
+        "npsn": "10209861",
+        "status": "Merger / Tidak Aktif",
+        "source_file": "bulk/school_current_10209861.html",
+        "source_sha256": "3ea409da09fd1a556b27b557a5c8a2aa9b98f1ba96acb1420c1c3e32ac0feda1",
+        "decision": "Hold. Do not relabel as outside scope: the former campus may remain educational under a successor. Need successor identity and current use."
+      }
+    ],
+    "position_accepted": 0,
+    "limitation": "Institutional document labels do not validate footprint, current licence or surveyed position. Bulk coordinates have no documented accuracy/homology; no position score is calculated.",
+    "scope_decision": "Keep four categories and existing sample. Education-only research would need a revised question, new sampling frame/allocation and explicit approval; it would not fix missing positional truth.",
+    "pair_review": {
+      "overlap_pairs": 40,
+      "duplicate_pairs": 50,
+      "pairs_with_reference_candidates": 17,
+      "confirmed_deletions": 0,
+      "rule": "Independent candidate links are evidence for review, not automatic duplicate or topology decisions."
+    }
+  },
+  "school_audit": {
+    "registry_pages": 63,
+    "registry_institutions": 2985,
+    "scope": {
+      "Poligon": 276,
+      "Titik": 134
+    },
+    "matched": {
+      "Poligon": 104,
+      "Titik": 47
+    },
+    "matched_unique_institutions": 149,
+    "identity_rules": {
+      "Nama unik setelah normalisasi": 151,
+      "Tidak cocok": 253,
+      "Tertahan: lebih dari satu objek OSM sejenis untuk institusi ini": 5,
+      "Nama ambigu": 1
+    },
+    "pairs_before_exact_coordinate_exclusion": 20,
+    "coordinate_sources": {
+      "Tabel Pemko": 15,
+      "BKAD": 5
+    },
+    "agreement_m": {
+      "n": 20,
+      "rmse_x": 948.3034010563927,
+      "rmse_y": 4590.145763564659,
+      "rmse_2d": 4687.079844767498,
+      "p90_empirical": 7816.804672329359,
+      "mean_dx": -178.38096003438113,
+      "mean_dy": -2039.9726760844874,
+      "bias_m": 2047.7568913506536,
+      "sd_x": 955.5706884272896,
+      "sd_y": 4218.748830686688,
+      "median_m": 237.66671584476015
+    },
+    "spatial_pattern": {
+      "i": 0.29890860434840844,
+      "p_value": 0.002,
+      "expected": -0.05263157894736842,
+      "permutations": 999,
+      "seed": 42,
+      "weights": "symmetric binary 4-NN; no row standardization",
+      "interpretation": "Eksploratif pada pasangan yang dapat dicocokkan; sumber, konsentrasi wilayah dan periode dapat berkontribusi."
+    },
+    "operator_labels": [
+      "NEGERI",
+      "SWASTA"
+    ],
+    "operator_subset": {
+      "n": 3,
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "orientation": "rows=reference; columns=OSM",
+      "oa": 1.0,
+      "pe": 0.5555555555555556,
+      "kappa": 1.0,
+      "pa": [
+        1.0,
+        1.0
+      ],
+      "ua": [
+        1.0,
+        1.0
+      ]
+    },
+    "limitation": "Kecocokan daftar institusi dan selisih titik antarsumber; tidak mengesahkan batas poligon, status operasi lapangan, titik homolog, atau akurasi absolut."
+  },
+  "reference_evidence_sha256": "75579a0193a59924d33350cf56481f13b814170a1653916a0a28aaca325c6693",
+  "topology": {
+    "invalid_clean": 0,
+    "polygon_count": 568,
+    "overlap_candidates": 40,
+    "same_category_overlaps": 34,
+    "sliver_candidates": 0,
+    "duplicate_geometry_groups": 0,
+    "gap_count": null,
+    "gap_status": "Tidak berlaku: fasilitas diskret bukan layer penutup wilayah; ruang antar fasilitas bukan error gap.",
+    "rule": "Overlap >1 m² dan poligon <1 m² adalah kandidat pemeriksaan, bukan otomatis kesalahan. Fasilitas dapat berada dalam kampus/kompleks yang sama."
+  },
+  "reference_registry": [
+    {
+      "id": "medan_geoportal",
+      "url": "https://geoportal.medan.go.id/main/katalog",
+      "agency": "Pemko Medan",
+      "checked_at": "2026-12-02T13:31:27.069784+00:00",
+      "role": "candidate_only",
+      "independent_geometry_verified": false,
+      "accepted_for_metrics": false,
+      "note": "Batas administrasi dan layer instansi; unduhan dan lisensi perlu ditinjau.",
+      "license": "Belum dikonfirmasi; sumber ditautkan, bukan dianggap data terbuka.",
+      "http_status": 200,
+      "sha256": "a8c9aafd4818b6ea50c24205ec168d503c63a6201aecf8017c2c5f7d07718f85",
+      "status": "Halaman diakses; dataset dan ketelitian belum disahkan"
+    },
+    {
+      "id": "medan_bappeda",
+      "url": "https://bappeda.medan.go.id/sipola/index.html",
+      "agency": "Bappeda Kota Medan",
+      "checked_at": "2026-12-02T13:31:27.397799+00:00",
+      "role": "candidate_only",
+      "independent_geometry_verified": false,
+      "accepted_for_metrics": false,
+      "note": "Peta RTRW dan administrasi; bukan bukti ketelitian posisi fasilitas.",
+      "license": "Belum dikonfirmasi; sumber ditautkan, bukan dianggap data terbuka.",
+      "http_status": 200,
+      "sha256": "4785e82a94adb929e4d2f91237b75dd1dd58d67c3ab5ee308c412f3eac771260",
+      "status": "Halaman diakses; dataset dan ketelitian belum disahkan"
+    },
+    {
+      "id": "kemendikdasmen",
+      "url": "https://referensi.data.kemendikdasmen.go.id/pendidikan/dikdas/076000/2",
+      "agency": "Kemendikdasmen",
+      "checked_at": "2026-12-02T13:31:27.783459+00:00",
+      "role": "candidate_only",
+      "independent_geometry_verified": false,
+      "accepted_for_metrics": false,
+      "note": "Daftar satuan pendidikan; kecocokan NPSN, objek, tanggal dan ketelitian perlu verifikasi.",
+      "license": "Belum dikonfirmasi; sumber ditautkan, bukan dianggap data terbuka.",
+      "status": "Akses otomatis gagal",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "big",
+      "url": "https://tanahair.indonesia.go.id/portal-web",
+      "agency": "Badan Informasi Geospasial",
+      "checked_at": "2026-12-02T13:31:28.014802+00:00",
+      "role": "candidate_only",
+      "independent_geometry_verified": false,
+      "accepted_for_metrics": false,
+      "note": "Kandidat referensi RBI/ortofoto; ketelitian dan izin unduh belum diverifikasi.",
+      "license": "Belum dikonfirmasi; sumber ditautkan, bukan dianggap data terbuka.",
+      "http_status": 200,
+      "sha256": "1e92266945c851a7509d580666e16290751d9d5974b4df2236307d703e1e7e65",
+      "status": "Halaman diakses; dataset dan ketelitian belum disahkan"
+    }
+  ],
+  "reference_search": {
+    "checked_at": "2026-12-02T23:32:51.250044+00:00",
+    "sample_count": 150,
+    "searched_school_samples": 44,
+    "samples_with_candidates": 23,
+    "accepted_for_metrics": 0,
+    "note": "Pencarian berdasarkan nama dapat ambigu. Tanggal akses bukan tanggal survei. Koordinat portal tanpa ketelitian/titik homolog tidak diterima untuk RMSE."
+  },
+  "audit_score": null,
+  "limitations": [
+    "OSM tidak menjamin seluruh fasilitas telah terpetakan; jumlah objek tidak sama dengan jumlah institusi unik.",
+    "Batas OSM dibandingkan dengan referensi BIG bila tersedia; selisih dicatat tanpa mengganti populasi studi. Perbandingan bukan pengesahan hukum batas.",
+    "Definisi kategori memakai tag OSM; akses publik, operasional dan jenis kepemilikan belum selalu tercatat.",
+    "Referensi independen dengan ketelitian posisi dan tahun yang sesuai belum mencukupi; tidak ada klaim lulus akurasi.",
+    "Sampel berstrata mendekati seimbang; OA tanpa bobot hanya berlaku pada sampel yang divalidasi.",
+    "Overlap dan sliver merupakan kandidat QA. Gap bukan aturan yang sesuai untuk fasilitas diskret.",
+    "Timestamp OSM adalah waktu perubahan basis data, bukan bukti kemutakhiran kondisi lapangan."
+  ],
+  "recommendations": [
+    "Tinjau batas terhadap data Pemko/BIG serta dokumentasikan versi dan izin penggunaan.",
+    "Verifikasi 100 poligon sampel menggunakan sumber independen dan definisi kelas yang sama.",
+    "Survei atau pilih 50 titik fisik homolog dengan ketelitian referensi diketahui; catat bukti dan tanggal.",
+    "Periksa nama kosong, konflik kategori, pasangan overlap dan kelompok geometri identik sebelum koreksi.",
+    "Terapkan protokol presisi dan ketepatan waktu yang diusulkan, lengkapi bukti referensi, jalankan ulang pipeline, lalu perbarui kesimpulan dan publikasi."
+  ],
+  "qgis": {
+    "qgis_version": "3.44.13-Solothurn",
+    "project": "qgis/GeoMedan-SIG-2.qgz",
+    "geopackage": "qgis/geomedan.gpkg",
+    "layers": {
+      "boundary": 1,
+      "polygons": 568,
+      "points": 353,
+      "sample_polygons": 100,
+      "sample_points": 50,
+      "topology_overlaps": 40,
+      "boundary_reference": 1,
+      "boundary_difference": 1,
+      "reference_education": 260,
+      "reference_rth": 1074,
+      "school_register_polygons": 104,
+      "school_agreement_lines": 20
+    },
+    "crs": "EPSG:32647",
+    "layout_pdf": "outputs/peta-fasilitas.pdf"
+  },
+  "checklist": [
+    {
+      "item": "Kriteria dan toleransi",
+      "status": "Terdokumentasi",
+      "evidence": "Kriteria tujuh dimensi tersedia. Presisi 1 m dan jendela waktu 12 bulan adalah usulan operasional studi, bukan standar resmi yang disahkan."
+    },
+    {
+      "item": "Sampling 50 titik + 100 poligon",
+      "status": "Tersedia",
+      "evidence": "50 titik asli dan 100 poligon asli; seed 42; titik homolog perlu ditinjau."
+    },
+    {
+      "item": "Ground truth independen",
+      "status": "Belum selesai",
+      "evidence": "17/100 label poligon dan 0/50 pasangan posisi diterima. Kandidat tidak dihitung."
+    },
+    {
+      "item": "RMSE dan CE90",
+      "status": "Belum terukur",
+      "evidence": "0 pasangan posisi sah; tanpa pasangan tidak ada nilai aktual."
+    },
+    {
+      "item": "OA, PA, UA dan Kappa",
+      "status": "Parsial",
+      "evidence": "17 label ditelaah; statistik hanya mendeskripsikan subset. Kelengkapan bukti dan bias nonrespons membatasi inferensi."
+    },
+    {
+      "item": "Completeness dan topologi",
+      "status": "Sebagian",
+      "evidence": "Nama terisi 90.77% (ambang 95%); 40 kandidat overlap. Gap tidak berlaku pada fasilitas diskret."
+    },
+    {
+      "item": "Bias dan korelasi spasial",
+      "status": "Belum terukur",
+      "evidence": "Tanpa pasangan posisi homolog tidak ada residual, bias, interval ataupun Moran I aktual."
+    },
+    {
+      "item": "Tabel, grafik dan peta",
+      "status": "Sebagian",
+      "evidence": "Sebaran dan hasil QA aktual tersedia; peta error posisi belum dapat diisi tanpa referensi."
+    },
+    {
+      "item": "Keterbatasan dan rekomendasi",
+      "status": "Tersedia",
+      "evidence": "Dicatat di laporan, metadata, dan situs berdasarkan kondisi aktual."
+    },
+    {
+      "item": "Laporan, metadata dan publikasi",
+      "status": "Sebagian",
+      "evidence": "Laporan, QGIS, metadata, website dan paket Pages tersedia lokal; publikasi daring belum diverifikasi."
+    }
+  ]
+}

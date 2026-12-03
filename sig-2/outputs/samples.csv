@@ -1,0 +1,151 @@
+﻿kind,id,category,name,lon,lat,source_url,stratum_population,stratum_sample,inclusion_probability,seed
+position,node/9781068686,Kesehatan,"Praktek Dr. Risman F. Kaban, SpOG",98.6595172,3.5495956,https://www.openstreetmap.org/node/9781068686,144,16,0.1111111111111111,42
+position,node/14067456715,Pendidikan,SDN 060815,98.6925861,3.5721342,https://www.openstreetmap.org/node/14067456715,155,16,0.1032258064516129,42
+position,node/10991755083,Ruang Terbuka,Taman Bermain,98.6764466,3.576796,https://www.openstreetmap.org/node/10991755083,2,2,1.0,42
+position,node/7913372797,Transportasi,Medan,98.679854,3.591048,https://www.openstreetmap.org/node/7913372797,52,16,0.3076923076923077,42
+position,node/2921473440,Kesehatan,Dr. Amri Mubarok Hasibuan,98.6992318,3.5649926,https://www.openstreetmap.org/node/2921473440,144,16,0.1111111111111111,42
+position,node/9800497923,Pendidikan,Taman Kanak-Kanak Letjen Haryono,98.6129125,3.5921546,https://www.openstreetmap.org/node/9800497923,155,16,0.1032258064516129,42
+position,node/12299718595,Ruang Terbuka,Taman Sri deli,98.6865565,3.5762146,https://www.openstreetmap.org/node/12299718595,2,2,1.0,42
+position,node/11666853870,Transportasi,Halte Terminal Pinang Baris,98.6105293,3.5889516,https://www.openstreetmap.org/node/11666853870,52,16,0.3076923076923077,42
+position,node/9807670530,Kesehatan,"Dr. Amir, SpKJ",98.6865125,3.5695912,https://www.openstreetmap.org/node/9807670530,144,16,0.1111111111111111,42
+position,node/9805692600,Pendidikan,Bimbingan Belajar Eureka,98.6822782,3.5756136,https://www.openstreetmap.org/node/9805692600,155,16,0.1032258064516129,42
+position,node/10270743096,Transportasi,,98.673418,3.6963806,https://www.openstreetmap.org/node/10270743096,52,16,0.3076923076923077,42
+position,node/9776407349,Kesehatan,Kimia Farma,98.6603862,3.5906889,https://www.openstreetmap.org/node/9776407349,144,16,0.1111111111111111,42
+position,node/2725913942,Pendidikan,Stt Harapan,98.6948849,3.56819,https://www.openstreetmap.org/node/2725913942,155,16,0.1032258064516129,42
+position,node/9801758280,Transportasi,Halte Medan Mall,98.6870445,3.5878224,https://www.openstreetmap.org/node/9801758280,52,16,0.3076923076923077,42
+position,node/9780827923,Kesehatan,Praktek Drg. D. Etymurti M,98.6866343,3.5446229,https://www.openstreetmap.org/node/9780827923,144,16,0.1111111111111111,42
+position,node/4548041623,Pendidikan,SMK Negeri 1 Medan,98.6870306,3.586752,https://www.openstreetmap.org/node/4548041623,155,16,0.1032258064516129,42
+position,node/2170570714,Transportasi,Terminal Terpadu Amplas,98.7182474,3.5391556,https://www.openstreetmap.org/node/2170570714,52,16,0.3076923076923077,42
+position,node/7428850497,Kesehatan,Apotek K24,98.645142,3.5980114,https://www.openstreetmap.org/node/7428850497,144,16,0.1111111111111111,42
+position,node/9805340911,Pendidikan,SMP Muhammadiyah 7 Medan,98.6827115,3.6062366,https://www.openstreetmap.org/node/9805340911,155,16,0.1032258064516129,42
+position,node/13586572210,Transportasi,Helvetia,98.6313567,3.6024031,https://www.openstreetmap.org/node/13586572210,52,16,0.3076923076923077,42
+position,node/13691709633,Kesehatan,Klink Romauli ZR,98.6645225,3.7175504,https://www.openstreetmap.org/node/13691709633,144,16,0.1111111111111111,42
+position,node/9780654914,Pendidikan,TK Islam,98.6952335,3.5611778,https://www.openstreetmap.org/node/9780654914,155,16,0.1032258064516129,42
+position,node/12299728929,Transportasi,Terminal amplas,98.7181893,3.5391183,https://www.openstreetmap.org/node/12299728929,52,16,0.3076923076923077,42
+position,node/13609535000,Kesehatan,Cipta Sehat,98.6591044,3.7057179,https://www.openstreetmap.org/node/13609535000,144,16,0.1111111111111111,42
+position,node/4330501017,Pendidikan,asrama al azhar,98.6539767,3.5276114,https://www.openstreetmap.org/node/4330501017,155,16,0.1032258064516129,42
+position,node/11670308723,Transportasi,Halte SM Raja,98.7445754,3.5318438,https://www.openstreetmap.org/node/11670308723,52,16,0.3076923076923077,42
+position,node/9468196104,Kesehatan,Apotek New Harapan,98.6691646,3.6276873,https://www.openstreetmap.org/node/9468196104,144,16,0.1111111111111111,42
+position,node/9805542679,Pendidikan,SMA Muhammadiyah 1 Majelis Pendidikan Dasar Dan Menengah Muhammadiyah Kota Medan,98.696868,3.5741118,https://www.openstreetmap.org/node/9805542679,155,16,0.1032258064516129,42
+position,node/11242557638,Transportasi,BTN bus to Kutacane - 100000Rp - leave when full,98.6624567,3.5645399,https://www.openstreetmap.org/node/11242557638,52,16,0.3076923076923077,42
+position,node/9776396509,Kesehatan,Inti,98.6671266,3.5869733,https://www.openstreetmap.org/node/9776396509,144,16,0.1111111111111111,42
+position,node/4283487789,Pendidikan,SD St. Antonius II,98.6636747,3.5807987,https://www.openstreetmap.org/node/4283487789,155,16,0.1032258064516129,42
+position,node/577452683,Transportasi,Terminal Sambu,98.6843833,3.5888083,https://www.openstreetmap.org/node/577452683,52,16,0.3076923076923077,42
+position,node/9807736668,Kesehatan,Dr. Beaute Kota Matsum III,98.6880853,3.5746451,https://www.openstreetmap.org/node/9807736668,144,16,0.1111111111111111,42
+position,node/577459206,Pendidikan,STM 4,98.6906688,3.5514588,https://www.openstreetmap.org/node/577459206,155,16,0.1032258064516129,42
+position,node/11043261306,Transportasi,Local buses to Berastagi,98.6535319,3.5397376,https://www.openstreetmap.org/node/11043261306,52,16,0.3076923076923077,42
+position,node/9648346863,Kesehatan,Bintang I,98.6934552,3.6900778,https://www.openstreetmap.org/node/9648346863,144,16,0.1111111111111111,42
+position,node/9778329089,Pendidikan,Universitas Sari Mutiara Medan,98.6430055,3.5980799,https://www.openstreetmap.org/node/9778329089,155,16,0.1032258064516129,42
+position,node/6813348786,Transportasi,PT. Bintang Utara 1968 Harjosari I,98.7098936,3.5377997,https://www.openstreetmap.org/node/6813348786,52,16,0.3076923076923077,42
+position,node/3230002508,Kesehatan,Rumah Sakit Umum Melati,98.6782751,3.6006524,https://www.openstreetmap.org/node/3230002508,144,16,0.1111111111111111,42
+position,node/9467717231,Pendidikan,SD-SMP Sutomo 2,98.6650809,3.6306194,https://www.openstreetmap.org/node/9467717231,155,16,0.1032258064516129,42
+position,node/4908742230,Transportasi,Medan-Banda Aceh,98.6270549,3.5920999,https://www.openstreetmap.org/node/4908742230,52,16,0.3076923076923077,42
+position,node/9781068690,Kesehatan,Apotek Citra Aganta,98.6601582,3.5518644,https://www.openstreetmap.org/node/9781068690,144,16,0.1111111111111111,42
+position,node/9780827928,Pendidikan,TK SD SMP SMA Wage Rudolf Supratman 2,98.6872619,3.5457821,https://www.openstreetmap.org/node/9780827928,155,16,0.1032258064516129,42
+position,node/10270743097,Transportasi,,98.6798199,3.7077687,https://www.openstreetmap.org/node/10270743097,52,16,0.3076923076923077,42
+position,node/9776374585,Kesehatan,Apotek Dety,98.6444002,3.5947324,https://www.openstreetmap.org/node/9776374585,144,16,0.1111111111111111,42
+position,node/9803203500,Pendidikan,Bimbel SSC Iskandar Muda 2,98.6610759,3.5748423,https://www.openstreetmap.org/node/9803203500,155,16,0.1032258064516129,42
+position,node/9803490757,Transportasi,Halte Ramayana Pringgan,98.6609982,3.5801716,https://www.openstreetmap.org/node/9803490757,52,16,0.3076923076923077,42
+position,node/9800866124,Kesehatan,Praktek Kasih Ibu Tanjung Rejo,98.6427161,3.5763176,https://www.openstreetmap.org/node/9800866124,144,16,0.1111111111111111,42
+position,node/9781068700,Pendidikan,Universitas MBP Medan,98.6621135,3.5596144,https://www.openstreetmap.org/node/9781068700,155,16,0.1032258064516129,42
+position,node/797213042,Transportasi,Airport Arrivals,98.6778635,3.5682821,https://www.openstreetmap.org/node/797213042,52,16,0.3076923076923077,42
+classification,relation/8780690,Kesehatan,Puskesmas Glugur Darat,,,https://www.openstreetmap.org/relation/8780690,144,31,0.2152777777777778,42
+classification,way/961904112,Pendidikan,Sekolah Budi Murni Medan,,,https://www.openstreetmap.org/way/961904112,352,30,0.08522727272727272,42
+classification,way/1399479079,Ruang Terbuka,,,,https://www.openstreetmap.org/way/1399479079,63,30,0.47619047619047616,42
+classification,way/1526903918,Transportasi,,,,https://www.openstreetmap.org/way/1526903918,9,9,1.0,42
+classification,way/959706645,Kesehatan,Klinik Medica,,,https://www.openstreetmap.org/way/959706645,144,31,0.2152777777777778,42
+classification,way/1456025639,Pendidikan,SD Negeri 067261,,,https://www.openstreetmap.org/way/1456025639,352,30,0.08522727272727272,42
+classification,way/339191129,Ruang Terbuka,,,,https://www.openstreetmap.org/way/339191129,63,30,0.47619047619047616,42
+classification,way/204977937,Transportasi,Pangkalan Udara Soewondo,,,https://www.openstreetmap.org/way/204977937,9,9,1.0,42
+classification,way/267138155,Kesehatan,,,,https://www.openstreetmap.org/way/267138155,144,31,0.2152777777777778,42
+classification,way/1040541158,Pendidikan,SMP Negeri 45 Medan,,,https://www.openstreetmap.org/way/1040541158,352,30,0.08522727272727272,42
+classification,way/437300941,Ruang Terbuka,,,,https://www.openstreetmap.org/way/437300941,63,30,0.47619047619047616,42
+classification,way/907968663,Transportasi,Stasiun Medan,,,https://www.openstreetmap.org/way/907968663,9,9,1.0,42
+classification,way/1052882246,Kesehatan,Toko Obat Murni,,,https://www.openstreetmap.org/way/1052882246,144,31,0.2152777777777778,42
+classification,way/289102197,Pendidikan,Politeknik Negeri Medan,,,https://www.openstreetmap.org/way/289102197,352,30,0.08522727272727272,42
+classification,way/1342068523,Ruang Terbuka,,,,https://www.openstreetmap.org/way/1342068523,63,30,0.47619047619047616,42
+classification,way/631930722,Transportasi,PO Medan Jaya Harjosari II,,,https://www.openstreetmap.org/way/631930722,9,9,1.0,42
+classification,way/971856776,Kesehatan,Klinik Helvetia III,,,https://www.openstreetmap.org/way/971856776,144,31,0.2152777777777778,42
+classification,way/288595703,Pendidikan,Yayasan Madrasah Diniyah,,,https://www.openstreetmap.org/way/288595703,352,30,0.08522727272727272,42
+classification,way/242781995,Ruang Terbuka,,,,https://www.openstreetmap.org/way/242781995,63,30,0.47619047619047616,42
+classification,way/670863686,Transportasi,HALTE,,,https://www.openstreetmap.org/way/670863686,9,9,1.0,42
+classification,way/629323755,Kesehatan,Puskesmas Padang Bulan,,,https://www.openstreetmap.org/way/629323755,144,31,0.2152777777777778,42
+classification,way/275294003,Pendidikan,Pesantren Ar-Raudatul Hasanah,,,https://www.openstreetmap.org/way/275294003,352,30,0.08522727272727272,42
+classification,way/28896327,Ruang Terbuka,Lapangan Merdeka,,,https://www.openstreetmap.org/way/28896327,63,30,0.47619047619047616,42
+classification,way/1564499661,Transportasi,,,,https://www.openstreetmap.org/way/1564499661,9,9,1.0,42
+classification,way/961788761,Kesehatan,Dr Adrian Khu,,,https://www.openstreetmap.org/way/961788761,144,31,0.2152777777777778,42
+classification,way/1460004798,Pendidikan,SMP Negeri 32 Medan,,,https://www.openstreetmap.org/way/1460004798,352,30,0.08522727272727272,42
+classification,way/265390915,Ruang Terbuka,Taman Teladan,,,https://www.openstreetmap.org/way/265390915,63,30,0.47619047619047616,42
+classification,way/1012463935,Transportasi,City Railway Station,,,https://www.openstreetmap.org/way/1012463935,9,9,1.0,42
+classification,way/631695399,Kesehatan,RS Umum Muhammadiyah,,,https://www.openstreetmap.org/way/631695399,144,31,0.2152777777777778,42
+classification,way/1455930330,Pendidikan,SD Negeri 064009,,,https://www.openstreetmap.org/way/1455930330,352,30,0.08522727272727272,42
+classification,way/1044794048,Ruang Terbuka,,,,https://www.openstreetmap.org/way/1044794048,63,30,0.47619047619047616,42
+classification,way/1564519606,Transportasi,,,,https://www.openstreetmap.org/way/1564519606,9,9,1.0,42
+classification,way/288596702,Kesehatan,Apotek Bangka Farma,,,https://www.openstreetmap.org/way/288596702,144,31,0.2152777777777778,42
+classification,way/650851297,Pendidikan,Universitas Prima Indonesia,,,https://www.openstreetmap.org/way/650851297,352,30,0.08522727272727272,42
+classification,way/1446646603,Ruang Terbuka,Taman Kompleks Perumahan Pegawai Pemdasu,,,https://www.openstreetmap.org/way/1446646603,63,30,0.47619047619047616,42
+classification,way/960013354,Transportasi,Pool Bus Kurnia Sei Sikambing B,,,https://www.openstreetmap.org/way/960013354,9,9,1.0,42
+classification,way/650635042,Kesehatan,,,,https://www.openstreetmap.org/way/650635042,144,31,0.2152777777777778,42
+classification,way/1455701764,Pendidikan,SD Negeri 067265,,,https://www.openstreetmap.org/way/1455701764,352,30,0.08522727272727272,42
+classification,way/288596135,Ruang Terbuka,,,,https://www.openstreetmap.org/way/288596135,63,30,0.47619047619047616,42
+classification,way/1052345515,Kesehatan,RS Murni Teguh,,,https://www.openstreetmap.org/way/1052345515,144,31,0.2152777777777778,42
+classification,way/959683084,Pendidikan,Mikroskil Robotic Centre-Kampus B,,,https://www.openstreetmap.org/way/959683084,352,30,0.08522727272727272,42
+classification,way/1054988235,Ruang Terbuka,,,,https://www.openstreetmap.org/way/1054988235,63,30,0.47619047619047616,42
+classification,way/630769784,Kesehatan,UPT Puskesmas Tegal Sari,,,https://www.openstreetmap.org/way/630769784,144,31,0.2152777777777778,42
+classification,way/630373631,Pendidikan,MDA Muhammadiyah 27 Medan,,,https://www.openstreetmap.org/way/630373631,352,30,0.08522727272727272,42
+classification,way/1057832145,Ruang Terbuka,Katamso Land,,,https://www.openstreetmap.org/way/1057832145,63,30,0.47619047619047616,42
+classification,way/650842022,Kesehatan,RSIA Sri Ratu,,,https://www.openstreetmap.org/way/650842022,144,31,0.2152777777777778,42
+classification,way/1040760659,Pendidikan,SD Negeri 060799,,,https://www.openstreetmap.org/way/1040760659,352,30,0.08522727272727272,42
+classification,way/1040558133,Ruang Terbuka,Taman Maharani,,,https://www.openstreetmap.org/way/1040558133,63,30,0.47619047619047616,42
+classification,way/636180036,Kesehatan,RS Umum Ridos Medan Tenggara,,,https://www.openstreetmap.org/way/636180036,144,31,0.2152777777777778,42
+classification,way/1040556927,Pendidikan,SMP Negeri 25 Medan,,,https://www.openstreetmap.org/way/1040556927,352,30,0.08522727272727272,42
+classification,way/337026960,Ruang Terbuka,Lapangan Gajah Mada,,,https://www.openstreetmap.org/way/337026960,63,30,0.47619047619047616,42
+classification,way/288728180,Kesehatan,Apotik Harapan,,,https://www.openstreetmap.org/way/288728180,144,31,0.2152777777777778,42
+classification,way/1455767185,Pendidikan,SD Negeri 060953,,,https://www.openstreetmap.org/way/1455767185,352,30,0.08522727272727272,42
+classification,way/675937664,Ruang Terbuka,,,,https://www.openstreetmap.org/way/675937664,63,30,0.47619047619047616,42
+classification,way/794617391,Kesehatan,Apotek K24,,,https://www.openstreetmap.org/way/794617391,144,31,0.2152777777777778,42
+classification,way/267277055,Pendidikan,Prime One School Medan,,,https://www.openstreetmap.org/way/267277055,352,30,0.08522727272727272,42
+classification,relation/7148314,Ruang Terbuka,Taman Ahmad Yani,,,https://www.openstreetmap.org/relation/7148314,63,30,0.47619047619047616,42
+classification,way/636495118,Kesehatan,Klinik Pratama Kurnia Mega Mas,,,https://www.openstreetmap.org/way/636495118,144,31,0.2152777777777778,42
+classification,way/288593823,Pendidikan,Taman Pendidikan Islam,,,https://www.openstreetmap.org/way/288593823,352,30,0.08522727272727272,42
+classification,way/267277057,Ruang Terbuka,Taman Asrama Haji,,,https://www.openstreetmap.org/way/267277057,63,30,0.47619047619047616,42
+classification,way/636495839,Kesehatan,Puskesmas Sukaramai,,,https://www.openstreetmap.org/way/636495839,144,31,0.2152777777777778,42
+classification,way/636710926,Pendidikan,SMK Swasta Imelda,,,https://www.openstreetmap.org/way/636710926,352,30,0.08522727272727272,42
+classification,way/288138764,Ruang Terbuka,Kebun Binatang Medan,,,https://www.openstreetmap.org/way/288138764,63,30,0.47619047619047616,42
+classification,way/961515385,Kesehatan,Klinik Adisma Husada,,,https://www.openstreetmap.org/way/961515385,144,31,0.2152777777777778,42
+classification,way/960632624,Pendidikan,TK - SD - SMP - Perguruan Katolik Assisi,,,https://www.openstreetmap.org/way/960632624,352,30,0.08522727272727272,42
+classification,way/331856258,Ruang Terbuka,,,,https://www.openstreetmap.org/way/331856258,63,30,0.47619047619047616,42
+classification,way/782914980,Kesehatan,RSU Royal Prima,,,https://www.openstreetmap.org/way/782914980,144,31,0.2152777777777778,42
+classification,way/1040550840,Pendidikan,SMA Swasta Hangtuah,,,https://www.openstreetmap.org/way/1040550840,352,30,0.08522727272727272,42
+classification,way/326373072,Ruang Terbuka,,,,https://www.openstreetmap.org/way/326373072,63,30,0.47619047619047616,42
+classification,way/636709106,Kesehatan,,,,https://www.openstreetmap.org/way/636709106,144,31,0.2152777777777778,42
+classification,way/680498834,Pendidikan,,,,https://www.openstreetmap.org/way/680498834,352,30,0.08522727272727272,42
+classification,way/549866241,Ruang Terbuka,,,,https://www.openstreetmap.org/way/549866241,63,30,0.47619047619047616,42
+classification,way/962164958,Kesehatan,Rumah Sakit Materna,,,https://www.openstreetmap.org/way/962164958,144,31,0.2152777777777778,42
+classification,way/267138157,Pendidikan,,,,https://www.openstreetmap.org/way/267138157,352,30,0.08522727272727272,42
+classification,way/1399479080,Ruang Terbuka,,,,https://www.openstreetmap.org/way/1399479080,63,30,0.47619047619047616,42
+classification,relation/8759835,Kesehatan,RS Tni Angkatan ara dr Abdul Malik Mdn,,,https://www.openstreetmap.org/relation/8759835,144,31,0.2152777777777778,42
+classification,way/993846922,Pendidikan,SMK Farmasi Pharmaca,,,https://www.openstreetmap.org/way/993846922,352,30,0.08522727272727272,42
+classification,way/427989438,Ruang Terbuka,Taman Tjong Yong Hian,,,https://www.openstreetmap.org/way/427989438,63,30,0.47619047619047616,42
+classification,way/636711524,Kesehatan,Dental Police,,,https://www.openstreetmap.org/way/636711524,144,31,0.2152777777777778,42
+classification,way/630152919,Pendidikan,SD Negeri 060856 Medan Perjuangan,,,https://www.openstreetmap.org/way/630152919,352,30,0.08522727272727272,42
+classification,way/1042974510,Ruang Terbuka,Warna Warna,,,https://www.openstreetmap.org/way/1042974510,63,30,0.47619047619047616,42
+classification,way/782970770,Kesehatan,Rumah Sakit Santa Elisabeth Medan,,,https://www.openstreetmap.org/way/782970770,144,31,0.2152777777777778,42
+classification,way/270038121,Pendidikan,SDN IMPRES 064992,,,https://www.openstreetmap.org/way/270038121,352,30,0.08522727272727272,42
+classification,way/1393445376,Ruang Terbuka,,,,https://www.openstreetmap.org/way/1393445376,63,30,0.47619047619047616,42
+classification,way/633353469,Kesehatan,Klinik Jenda Malem,,,https://www.openstreetmap.org/way/633353469,144,31,0.2152777777777778,42
+classification,way/632603621,Pendidikan,TK Jabal Rahmah Mulia,,,https://www.openstreetmap.org/way/632603621,352,30,0.08522727272727272,42
+classification,way/817165718,Ruang Terbuka,Taman Raga Ria,,,https://www.openstreetmap.org/way/817165718,63,30,0.47619047619047616,42
+classification,way/288721154,Kesehatan,Rumah Sakit Setia Budi,,,https://www.openstreetmap.org/way/288721154,144,31,0.2152777777777778,42
+classification,way/959683079,Pendidikan,STMIK-STIE Mikroskil,,,https://www.openstreetmap.org/way/959683079,352,30,0.08522727272727272,42
+classification,way/674862364,Ruang Terbuka,Taman Lingkaran Biru,,,https://www.openstreetmap.org/way/674862364,63,30,0.47619047619047616,42
+classification,way/636709546,Kesehatan,Bambu Dua Clinic,,,https://www.openstreetmap.org/way/636709546,144,31,0.2152777777777778,42
+classification,way/289693005,Pendidikan,Perguruan WR. Supratman,,,https://www.openstreetmap.org/way/289693005,352,30,0.08522727272727272,42
+classification,way/1330877388,Ruang Terbuka,TAMAN RUSA USU,,,https://www.openstreetmap.org/way/1330877388,63,30,0.47619047619047616,42
+classification,way/1044794043,Kesehatan,RS Eshmun,,,https://www.openstreetmap.org/way/1044794043,144,31,0.2152777777777778,42
+classification,way/1026671819,Pendidikan,SMP Swasta Santo Thomas 1 Medan,,,https://www.openstreetmap.org/way/1026671819,352,30,0.08522727272727272,42
+classification,way/674893888,Ruang Terbuka,,,,https://www.openstreetmap.org/way/674893888,63,30,0.47619047619047616,42
+classification,way/961782713,Kesehatan,Laboratorium RSU Bunda Thamrin Medan,,,https://www.openstreetmap.org/way/961782713,144,31,0.2152777777777778,42
+classification,way/229238534,Pendidikan,Yayasan Timbul Jaya,,,https://www.openstreetmap.org/way/229238534,352,30,0.08522727272727272,42
+classification,way/288596118,Ruang Terbuka,,,,https://www.openstreetmap.org/way/288596118,63,30,0.47619047619047616,42
+classification,way/962091719,Kesehatan,Royal Maternity General Hospital,,,https://www.openstreetmap.org/way/962091719,144,31,0.2152777777777778,42

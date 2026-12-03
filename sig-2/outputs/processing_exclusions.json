@@ -1,0 +1,411 @@
+[
+  {
+    "id": "node/577453673",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/577502936",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/2325416329",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/2375708370",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/3894572271",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/3925959902",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/3925965723",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/3926050290",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/3926061061",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/4547857384",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/4547857497",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/4547857500",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/4547857502",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/4547857503",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/4548005200",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/4958630375",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/5220077924",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/5747558571",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/5747559256",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/5747559259",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/7428122528",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/9776282488",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/9776349928",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/9776349929",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/9776349930",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/9843284318",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/11670308722",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/13633007622",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/13726972072",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "node/14089933402",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/228651289",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/228651292",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/228651659",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/228769590",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/228769842",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/288136481",
+    "reason": "Tagged outer member of accepted multipolygon",
+    "represented_by": "relation/3822013"
+  },
+  {
+    "id": "way/288679927",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/337644522",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/337644523",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/434363181",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/439387645",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/439387659",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/458865887",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/505616639",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/509628484",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/509628499",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/549050384",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/549625384",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/550702568",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/630082563",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/630438622",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/635957427",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/636865438",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/637152072",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/637153515",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/637153522",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/637383882",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/637385130",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/637386387",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/651104099",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/738097682",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/738099563",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/738122743",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/740052167",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/856603778",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/868242869",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/869902536",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/869902540",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/869902551",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/869902552",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/972166300",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/993791187",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1040550839",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1042974511",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1042974512",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1043794484",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1044801256",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1044801257",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1046508651",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1052346725",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1052346726",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1054988224",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1054988225",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1054988230",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1063450814",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584489",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584490",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584491",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584492",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584493",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584494",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584501",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584502",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584503",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584504",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584505",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584506",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584507",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1264584508",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1344860958",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1399914171",
+    "reason": "Outside administrative polygon"
+  },
+  {
+    "id": "way/1560545446",
+    "reason": "Outside administrative polygon"
+  }
+]

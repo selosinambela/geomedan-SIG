@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "beranda",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "peta",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "metodologi",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "evaluasi",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "kesimpulan",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "route": "dokumentasi",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "beranda",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "peta",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "metodologi",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "evaluasi",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "kesimpulan",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "route": "dokumentasi",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        320,
+        640
+      ],
+      "route": "beranda",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        320,
+        640
+      ],
+      "route": "peta",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        320,
+        640
+      ],
+      "route": "metodologi",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        320,
+        640
+      ],
+      "route": "evaluasi",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        320,
+        640
+      ],
+      "route": "kesimpulan",
+      "status": "PASS"
+    },
+    {
+      "viewport": [
+        320,
+        640
+      ],
+      "route": "dokumentasi",
+      "status": "PASS"
+    }
+  ],
+  "page_errors": [],
+  "mode": "offline inline DOM test; browser URL navigation blocked by environment; images verified as local files"
+}

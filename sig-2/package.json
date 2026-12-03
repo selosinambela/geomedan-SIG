@@ -1,0 +1,14 @@
+{
+  "name": "geomedan-sig-2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Reproducible GIS quality evaluation for Medan public facilities",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build-site.mjs",
+    "test": "node tools/test_core.js && node tools/verify_site.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
